@@ -2,10 +2,11 @@ const fs = require('fs');
 const path = require('path');
 const puppeteer = require('/home/mihai/projects/valet/azarix/node_modules/puppeteer-core');
 
-const ROOT = path.join(__dirname, 'final');
-const OUT = path.join(ROOT, 'visuals');
+const SHOTS = path.join(__dirname, '..', 'screenshots');
+const OUT = path.join(__dirname, '..', 'visuals');
 fs.mkdirSync(OUT, { recursive: true });
-const img = (p) => `file://${path.join(ROOT, p)}`;
+// Templates still say raw/ and cards/ (the original working folders); both now live flat in screenshots/
+const img = (p) => `file://${path.join(SHOTS, path.basename(p))}`;
 
 const base = (w, h, body) => `<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -99,6 +100,42 @@ const VISUALS = {
     </div>
     <div class="abs card" style="left:640px; top:80px; width:680px;"><img src="${img('cards/insights-cardReaction_Breakdown.png')}"></div>
     <div class="abs card" style="left:80px; top:500px; width:900px;"><img src="${img('cards/insights-cardTop_Contributors.png')}"></div>`],
+
+  // Phone crops (served below 640px through <picture>). No baked-in headline: the page renders it
+  // as HTML above the image. Cards stack full width so they show at roughly twice the desktop scale.
+  'feature-recognition-m': [440, 700, `
+    <div class="abs card" style="left:12px; top:16px; width:416px;"><img src="${img('cards/dashboard-cardfor_staying_on_the_call.png')}"></div>
+    <div class="abs card" style="left:12px; top:160px; width:416px;"><img src="${img('cards/dashboard-cardThree_years_of.png')}"></div>
+    <div class="abs card crop" style="left:70px; top:310px; width:300px; height:293px;">
+      <img src="${img('cards/dashboard-cardespresso_machine.png')}" style="margin-top:-648px">
+    </div>
+    <div class="abs" style="left:70px; top:625px; width:300px; font-size:15px; line-height:1.45; color:#475569;">
+      <strong style="color:#0f172a">Gift funds</strong> for birthdays and anniversaries, hidden from the person they're for.
+    </div>`],
+
+  // The heartbeat keeps its last four weeks (the dip and the recovery) so the chart stays legible;
+  // its title is cropped off with the left half, so it is restated in the card's own style.
+  'feature-pulse-m': [440, 440, `
+    <div class="abs card" style="left:12px; top:16px; width:416px;"><img src="${img('cards/dashboard-cardThis_week.png')}"></div>
+    <div class="abs card crop" style="left:12px; top:170px; width:416px; height:244px;">
+      <img src="${img('cards/team-pulse-cardTeam_heartbeat.png')}" style="width:742px; max-width:none; margin-left:-326px;">
+      <div class="abs" style="left:16px; top:19px; font-size:12px; font-weight:600; color:#64748b; background:#fff; padding-right:8px;">Team heartbeat</div>
+    </div>`],
+
+  // Team calendar cropped to the name column and the first half of the month, around "today"
+  'feature-time-off-m': [440, 462, `
+    <div class="abs card crop" style="left:12px; top:16px; width:416px; height:430px;">
+      <img src="${img('raw/planner-clickTeam_Calendar.png')}"
+           style="width:900px; max-width:none; margin-left:-209px; margin-top:-184px;">
+    </div>`],
+
+  // Top Contributors loses the empty middle of the row: names on the left, engagement on the right
+  'feature-insights-m': [440, 710, `
+    <div class="abs card" style="left:12px; top:16px; width:416px;"><img src="${img('cards/insights-cardReaction_Breakdown.png')}"></div>
+    <div class="abs card" style="left:12px; top:285px; width:416px; height:401px; display:flex;">
+      <div class="crop" style="width:260px;"><img src="${img('cards/insights-cardTop_Contributors.png')}" style="width:887px; max-width:none;"></div>
+      <div class="crop" style="width:156px;"><img src="${img('cards/insights-cardTop_Contributors.png')}" style="width:887px; max-width:none; margin-left:-731px;"></div>
+    </div>`],
 
   // Social card
   'og-image': [1200, 630, `

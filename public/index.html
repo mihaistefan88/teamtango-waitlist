@@ -924,6 +924,46 @@
             margin: 0 0 1rem;
         }
 
+        /* Desktop visuals carry their headline in the image; phones get a headline-free crop
+           (see the <picture> sources) and this caption instead, so the text stays readable. */
+        .showcase-caption {
+            display: none;
+        }
+
+        @media (max-width: 640px) {
+            .showcase figure {
+                margin-bottom: 2.5rem;
+            }
+
+            .showcase-caption {
+                display: block;
+                padding: 0 0.25rem;
+                margin-bottom: 0.75rem;
+            }
+
+            .showcase-caption .eyebrow {
+                font-size: 0.875rem;
+                font-weight: 600;
+                color: var(--orange-700);
+            }
+
+            .showcase-caption h3 {
+                margin-top: 0.25rem;
+                font-size: 1.5rem;
+                line-height: 1.15;
+                font-weight: 800;
+                letter-spacing: -0.02em;
+                color: var(--slate-900);
+            }
+
+            .showcase-caption p {
+                margin-top: 0.5rem;
+                font-size: 1rem;
+                line-height: 1.5;
+                color: var(--slate-600);
+            }
+        }
+
         /* ============ Responsive ============ */
 
         @media (max-width: 640px) {
@@ -1215,20 +1255,52 @@
         <section class="showcase" aria-labelledby="showcase-heading">
             <h2 class="showcase-heading" id="showcase-heading">Inside the app</h2>
             <figure>
-                <img src="/img/feature-recognition.webp?v=2" width="1600" height="1143" loading="lazy"
-                     alt="Recognition: kudos and work-anniversary posts on the team wall, and a gift fund collecting contributions for a teammate's anniversary">
+                <figcaption class="showcase-caption">
+                    <p class="eyebrow">Recognition</p>
+                    <h3>Kudos that don't scroll away.</h3>
+                    <p>Thank someone in a sentence. It stays on the team wall, counts toward Insights, and lands in Slack, Teams or Mattermost too.</p>
+                </figcaption>
+                <picture>
+                    <source media="(max-width: 640px)" srcset="/img/feature-recognition-m.webp?v=1" width="880" height="1400">
+                    <img src="/img/feature-recognition.webp?v=2" width="1600" height="1143" loading="lazy"
+                         alt="Recognition: kudos and work-anniversary posts on the team wall, and a gift fund collecting contributions for a teammate's anniversary">
+                </picture>
             </figure>
             <figure>
-                <img src="/img/feature-pulse.webp?v=2" width="1600" height="1006" loading="lazy"
-                     alt="Team Pulse: one anonymous question a week, answered with a slider, and the team heartbeat chart trending over time">
+                <figcaption class="showcase-caption">
+                    <p class="eyebrow">Team Pulse</p>
+                    <h3>Know how the team is really doing.</h3>
+                    <p>One anonymous question a week, three taps to answer. Energy, connection and impact, trended over time.</p>
+                </figcaption>
+                <picture>
+                    <source media="(max-width: 640px)" srcset="/img/feature-pulse-m.webp?v=1" width="880" height="880">
+                    <img src="/img/feature-pulse.webp?v=2" width="1600" height="1006" loading="lazy"
+                         alt="Team Pulse: one anonymous question a week, answered with a slider, and the team heartbeat chart trending over time">
+                </picture>
             </figure>
             <figure>
-                <img src="/img/feature-time-off.webp?v=2" width="1600" height="1029" loading="lazy"
-                     alt="Time off: the team availability calendar showing who is on vacation, sick or personal leave, grouped by department">
+                <figcaption class="showcase-caption">
+                    <p class="eyebrow">Time off</p>
+                    <h3>Who's out, at a glance.</h3>
+                    <p>Requests, approvals and balances, with public holidays per country built in.</p>
+                </figcaption>
+                <picture>
+                    <source media="(max-width: 640px)" srcset="/img/feature-time-off-m.webp?v=1" width="880" height="924">
+                    <img src="/img/feature-time-off.webp?v=2" width="1600" height="1029" loading="lazy"
+                         alt="Time off: the team availability calendar showing who is on vacation, sick or personal leave, grouped by department">
+                </picture>
             </figure>
             <figure>
-                <img src="/img/feature-insights.webp?v=2" width="1600" height="1143" loading="lazy"
-                     alt="Insights: reaction breakdown across the team and a ranked list of top contributors by engagement">
+                <figcaption class="showcase-caption">
+                    <p class="eyebrow">Insights</p>
+                    <h3>See engagement, not just activity.</h3>
+                    <p>Who's being recognised, how the team reacts, and when people post. No spreadsheets.</p>
+                </figcaption>
+                <picture>
+                    <source media="(max-width: 640px)" srcset="/img/feature-insights-m.webp?v=1" width="880" height="1420">
+                    <img src="/img/feature-insights.webp?v=2" width="1600" height="1143" loading="lazy"
+                         alt="Insights: reaction breakdown across the team and a ranked list of top contributors by engagement">
+                </picture>
             </figure>
         </section>
 
