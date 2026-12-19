@@ -5,170 +5,134 @@
   <link>https://teamtango.io/changelog</link>
   <description>What we've shipped in TeamTango, the team engagement platform.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 16 Oct 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 22:00:00 +0000</lastBuildDate>
   <atom:link href="https://teamtango.io/feed.xml" rel="self" type="application/rss+xml"/>
 
+  <item>
+    <title>Group cards</title>
+    <link>https://teamtango.io/changelog#2026-12-19-group-cards</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-12-19-group-cards</guid>
+    <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+    <description>Colleagues sign one card together for a teammate: an anniversary, a farewell, a new baby, a wedding, get well soon or a simple thank you. The card stays hidden from the person it's for until its delivery date, then lands on the wall, or reaches them privately if you'd rather keep it between the signers.</description>
+  </item>
+  <item>
+    <title>Clubs</title>
+    <link>https://teamtango.io/changelog#2026-12-19-clubs</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-12-19-clubs</guid>
+    <pubDate>Sat, 19 Dec 2026 17:50:00 +0000</pubDate>
+    <description>Opt-in interest groups for the things people share outside work. Anyone can start a club or join one. Each club has its own wall and hosts its own events, and profiles show the clubs a person belongs to.</description>
+  </item>
+  <item>
+    <title>Values awards</title>
+    <link>https://teamtango.io/changelog#2026-12-19-values-awards</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-12-19-values-awards</guid>
+    <pubDate>Sat, 19 Dec 2026 17:40:00 +0000</pubDate>
+    <description>Each month, admins open nominations for your company values. Anyone can nominate a colleague in one sentence, and nominations stay private until the award is announced. The winner's post on the wall carries every nomination they received, and a badge goes on their profile.</description>
+  </item>
+  <item>
+    <title>Team rituals</title>
+    <link>https://teamtango.io/changelog#2026-12-19-team-rituals</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-12-19-team-rituals</guid>
+    <pubDate>Sat, 19 Dec 2026 17:30:00 +0000</pubDate>
+    <description>Team admins can switch on two rituals. A weekly prompt thread, like "Friday wins", gives the team one place to share. Coffee pairing matches people from different teams for a 15-minute chat every other week. Nobody gets more than one ritual nudge a week, and any ritual can be skipped.</description>
+  </item>
+  <item>
+    <title>Welcome week for new joiners</title>
+    <link>https://teamtango.io/changelog#2026-12-19-welcome-week</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-12-19-welcome-week</guid>
+    <pubDate>Sat, 19 Dec 2026 17:20:00 +0000</pubDate>
+    <description>New joiners can introduce themselves with three optional questions. Their welcome post shows a card with their role, manager and intro, plus a "Say hi" button. A buddy can be picked for them, and short check-ins on day 7 and day 30 go to their manager only.</description>
+  </item>
+  <item>
+    <title>Manager moments</title>
+    <link>https://teamtango.io/changelog#2026-12-19-manager-moments</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-12-19-manager-moments</guid>
+    <pubDate>Sat, 19 Dec 2026 17:10:00 +0000</pubDate>
+    <description>Every Monday, managers get a "Your team this week" card on the wall and one email: a short list of people on their team worth a moment of attention this week, each with a reason and a suggested action.</description>
+  </item>
+  <item>
+    <title>Kudos rewards</title>
+    <link>https://teamtango.io/changelog#2026-12-19-kudos-rewards</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-12-19-kudos-rewards</guid>
+    <pubDate>Sat, 19 Dec 2026 17:00:00 +0000</pubDate>
+    <description>An optional points system for kudos. Admins set a monthly allowance, people add points when they give kudos, and points can be redeemed from a rewards catalog or turned into a gift fund contribution. It stays off until an admin switches it on.</description>
+  </item>
+  <item>
+    <title>Sign in with Google</title>
+    <link>https://teamtango.io/changelog#2026-12-19-google-sign-in</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-12-19-google-sign-in</guid>
+    <pubDate>Sat, 19 Dec 2026 16:50:00 +0000</pubDate>
+    <description>Sign up and log in with your Google account, no separate password needed.</description>
+  </item>
+  <item>
+    <title>Redesigned emails</title>
+    <link>https://teamtango.io/changelog#2026-12-19-email-design</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-12-19-email-design</guid>
+    <pubDate>Sat, 19 Dec 2026 16:40:00 +0000</pubDate>
+    <description>Every email TeamTango sends, from invitations to the weekly digest, now shares one warm, card-style design.</description>
+  </item>
+  <item>
+    <title>Polls on the wall</title>
+    <link>https://teamtango.io/changelog#2026-12-18-polls</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-12-18-polls</guid>
+    <pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
+    <description>Ask the team a question with two to six options, allow more than one answer if you like, set a closing date, and watch the results come in live.</description>
+  </item>
+  <item>
+    <title>Global search</title>
+    <link>https://teamtango.io/changelog#2026-12-18-global-search</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-12-18-global-search</guid>
+    <pubDate>Fri, 18 Dec 2026 17:50:00 +0000</pubDate>
+    <description>Press Cmd+K to search posts, people, comments and events from one box.</description>
+  </item>
+  <item>
+    <title>Company values and recognition history</title>
+    <link>https://teamtango.io/changelog#2026-12-18-values-recognition-history</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-12-18-values-recognition-history</guid>
+    <pubDate>Fri, 18 Dec 2026 17:40:00 +0000</pubDate>
+    <description>Tag kudos with one of your company values, like #ownership or #customer-first. Every profile now shows the recognition that person has received.</description>
+  </item>
+  <item>
+    <title>Org chart</title>
+    <link>https://teamtango.io/changelog#2026-12-18-org-chart</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-12-18-org-chart</guid>
+    <pubDate>Fri, 18 Dec 2026 17:30:00 +0000</pubDate>
+    <description>See who reports to whom as an outline, as a chart, or focused on one person and their team. Profiles now show each person's manager.</description>
+  </item>
+  <item>
+    <title>Push notifications</title>
+    <link>https://teamtango.io/changelog#2026-12-18-push-notifications</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-12-18-push-notifications</guid>
+    <pubDate>Fri, 18 Dec 2026 17:20:00 +0000</pubDate>
+    <description>Get kudos, mentions and time-off updates as push notifications on your phone or desktop, even when TeamTango isn't open.</description>
+  </item>
+  <item>
+    <title>Delete your account and download your data</title>
+    <link>https://teamtango.io/changelog#2026-12-18-account-data</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-12-18-account-data</guid>
+    <pubDate>Fri, 18 Dec 2026 17:10:00 +0000</pubDate>
+    <description>Download a copy of your data, or delete your account, yourself from settings.</description>
+  </item>
+  <item>
+    <title>Smoother setup and workspace branding</title>
+    <link>https://teamtango.io/changelog#2026-12-18-setup-and-branding</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-12-18-setup-and-branding</guid>
+    <pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
+    <description>New workspaces can switch on birthday, anniversary, new-joiner and weekly-digest automations right in setup, and new members get an optional profile photo step. Workspaces can add a description and upload a logo. Your calendar feed now covers every workspace you belong to, and Automations, Integrations and Help are one click away in the sidebar.</description>
+  </item>
+  <item>
+    <title>Sharing, reminders, a calendar feed and admin controls</title>
+    <link>https://teamtango.io/changelog#2026-10-16-sharing-reminders-admin</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-10-16-sharing-reminders-admin</guid>
+    <pubDate>Fri, 16 Oct 2026 11:00:00 +0000</pubDate>
+    <description>Posts get shareable links, comments support @mentions, and everyone following a thread hears about new replies. The dashboard adds "Upcoming celebrations" and "Out this week", profiles and the People list get a "Give kudos" button, and events send reminders. Subscribe to your time off and events from the calendar app you already use. You can change your password and sign out of every device, and admins can deactivate and reactivate members, transfer ownership, and review an audit log. On phones, TeamTango has a bottom tab bar and can be installed like an app.</description>
+  </item>
   <item>
     <title>Fixes across time off, Insights and profiles</title>
     <link>https://teamtango.io/changelog#2026-10-16-fixes-time-off-insights-profiles</link>
     <guid isPermaLink="true">https://teamtango.io/changelog#2026-10-16-fixes-time-off-insights-profiles</guid>
     <pubDate>Fri, 16 Oct 2026 10:00:00 +0000</pubDate>
     <description>Time off that spans two months now shows in both on the team calendar, and time-off dates load reliably on the calendar and request lists. Insights ranks Top Contributors by the same engagement score shown next to each person, and "Challenge" is now the one name for challenge posts everywhere. Profiles show department and location separately, each with its own icon. On phones, the post composer's toolbar fits the screen and event attendee avatars no longer cut off each other's initials.</description>
-  </item>
-  <item>
-    <title>Gift funds stay a surprise</title>
-    <link>https://teamtango.io/changelog#2026-08-16-gift-fund-surprise</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-08-16-gift-fund-surprise</guid>
-    <pubDate>Sun, 16 Aug 2026 10:00:00 +0000</pubDate>
-    <description>A gift fund is now invisible to the person it's for, wherever it would otherwise show up. Their own birthday is also left out of the upcoming-birthdays lists they see, so gift planning stays a secret.</description>
-  </item>
-  <item>
-    <title>Mattermost channels</title>
-    <link>https://teamtango.io/changelog#2026-07-13-mattermost</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-07-13-mattermost</guid>
-    <pubDate>Mon, 13 Jul 2026 10:00:00 +0000</pubDate>
-    <description>Mattermost joins Slack and Microsoft Teams as a chat destination: pick a channel and the events to send, and TeamTango posts them there.</description>
-  </item>
-  <item>
-    <title>Your workspace is ready the moment you sign up</title>
-    <link>https://teamtango.io/changelog#2026-07-13-signup-workspace</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-07-13-signup-workspace</guid>
-    <pubDate>Mon, 13 Jul 2026 09:00:00 +0000</pubDate>
-    <description>Signing up now creates your workspace straight away. Setup is two short steps — name it, invite your team — and people you invite join your workspace instead of getting one of their own.</description>
-  </item>
-  <item>
-    <title>Automations</title>
-    <link>https://teamtango.io/changelog#2026-06-21-automations</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-06-21-automations</guid>
-    <pubDate>Sun, 21 Jun 2026 17:00:00 +0000</pubDate>
-    <description>TeamTango can now post birthdays, work anniversaries, and new joiners to the wall on its own, and send a weekly digest email. Each automation is off until an admin switches it on.</description>
-  </item>
-  <item>
-    <title>Slack, Microsoft Teams, and webhooks</title>
-    <link>https://teamtango.io/changelog#2026-06-21-integrations</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-06-21-integrations</guid>
-    <pubDate>Sun, 21 Jun 2026 16:00:00 +0000</pubDate>
-    <description>Send new posts, kudos, celebrations, time-off updates, events, and new joiners to a Slack or Microsoft Teams channel — or to any service through signed webhooks with automatic retries.</description>
-  </item>
-  <item>
-    <title>Notifications</title>
-    <link>https://teamtango.io/changelog#2026-06-21-notifications</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-06-21-notifications</guid>
-    <pubDate>Sun, 21 Jun 2026 15:00:00 +0000</pubDate>
-    <description>A notification bell that updates live, emails for the things that need your attention, and preferences so everyone chooses what reaches their inbox.</description>
-  </item>
-  <item>
-    <title>Real-time feed</title>
-    <link>https://teamtango.io/changelog#2026-06-21-realtime</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-06-21-realtime</guid>
-    <pubDate>Sun, 21 Jun 2026 14:00:00 +0000</pubDate>
-    <description>New posts, reactions, comments, and pins appear for everyone the moment they happen — no refresh needed.</description>
-  </item>
-  <item>
-    <title>AI post categorization</title>
-    <link>https://teamtango.io/changelog#2026-06-21-ai-categorization</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-06-21-ai-categorization</guid>
-    <pubDate>Sun, 21 Jun 2026 13:00:00 +0000</pubDate>
-    <description>Write your post and TeamTango suggests whether it's a highlight, kudos, or challenge. You can always change the suggestion before posting.</description>
-  </item>
-  <item>
-    <title>Team calendar and company holidays</title>
-    <link>https://teamtango.io/changelog#2026-06-21-team-calendar</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-06-21-team-calendar</guid>
-    <pubDate>Sun, 21 Jun 2026 12:00:00 +0000</pubDate>
-    <description>A wallchart of who's off, person by person and day by day. Teams spread across countries see each person's own public holidays, and admins can add company-wide days off.</description>
-  </item>
-  <item>
-    <title>Run gift funds end to end</title>
-    <link>https://teamtango.io/changelog#2026-06-21-gift-funds</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-06-21-gift-funds</guid>
-    <pubDate>Sun, 21 Jun 2026 11:00:00 +0000</pubDate>
-    <description>Create and close gift funds right from the dashboard widget, not just contribute to them.</description>
-  </item>
-  <item>
-    <title>Profiles, avatars, and in-app help</title>
-    <link>https://teamtango.io/changelog#2026-06-21-profiles-help</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-06-21-profiles-help</guid>
-    <pubDate>Sun, 21 Jun 2026 10:00:00 +0000</pubDate>
-    <description>Everyone gets a profile page with an uploadable avatar, @mentions link to it, and a new Help page covers getting started, common questions, and keyboard shortcuts.</description>
-  </item>
-
-  <item>
-    <title>Team Pulse runs on live data</title>
-    <link>https://teamtango.io/changelog#2026-06-10-team-pulse</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-06-10-team-pulse</guid>
-    <pubDate>Wed, 10 Jun 2026 10:00:00 +0000</pubDate>
-    <description>The dashboard stat cards — kudos sent, posts created, engagements, participation rate — now compute from your team's real activity, with week-over-week trends.</description>
-  </item>
-  <item>
-    <title>Events page</title>
-    <link>https://teamtango.io/changelog#2026-06-10-events</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-06-10-events</guid>
-    <pubDate>Wed, 10 Jun 2026 09:00:00 +0000</pubDate>
-    <description>Create team events, RSVP with one tap, and see what's upcoming, happening right now, or already wrapped — complete with attendee lists and live status.</description>
-  </item>
-  <item>
-    <title>Anonymous pulse check-ins</title>
-    <link>https://teamtango.io/changelog#2026-06-10-pulse-checkins</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-06-10-pulse-checkins</guid>
-    <pubDate>Wed, 10 Jun 2026 08:00:00 +0000</pubDate>
-    <description>Short, rotating check-in questions on how the team is doing, answered right from the wall. Results stay anonymous: no breakdown is shown until at least three people have answered.</description>
-  </item>
-  <item>
-    <title>Comments, plus events and gift funds on the dashboard</title>
-    <link>https://teamtango.io/changelog#2026-06-09-comments</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-06-09-comments</guid>
-    <pubDate>Tue, 09 Jun 2026 10:00:00 +0000</pubDate>
-    <description>Every wall post now supports threaded comments. The dashboard gained an Upcoming Events widget and a Gift Fund widget with inline contributions.</description>
-  </item>
-  <item>
-    <title>Time-off overhaul</title>
-    <link>https://teamtango.io/changelog#2026-05-17-time-off</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-05-17-time-off</guid>
-    <pubDate>Sun, 17 May 2026 10:00:00 +0000</pubDate>
-    <description>Working-day-aware request calculations, public holidays for 250+ countries with regional support, per-person work schedules and country overrides, half-day requests, and annual leave allowances with live balances.</description>
-  </item>
-  <item>
-    <title>People section, rebuilt</title>
-    <link>https://teamtango.io/changelog#2026-05-16-people</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-05-16-people</guid>
-    <pubDate>Sat, 16 May 2026 10:00:00 +0000</pubDate>
-    <description>A single searchable directory with multi-select filters for department, team, role, and status — plus bulk actions and inline invitation management.</description>
-  </item>
-  <item>
-    <title>New design system</title>
-    <link>https://teamtango.io/changelog#2026-04-18-design</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2026-04-18-design</guid>
-    <pubDate>Sat, 18 Apr 2026 10:00:00 +0000</pubDate>
-    <description>A cleaner, calmer TeamTango: refreshed typography, softer color palette, redesigned dashboard, stat cards with inline charts, and a reworked reactions row.</description>
-  </item>
-  <item>
-    <title>Post editing and celebrations</title>
-    <link>https://teamtango.io/changelog#2025-12-14-post-editing</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2025-12-14-post-editing</guid>
-    <pubDate>Sun, 14 Dec 2025 10:00:00 +0000</pubDate>
-    <description>Edit or delete your posts after publishing, and a new Celebrate post type with birthday tracking for teammates.</description>
-  </item>
-  <item>
-    <title>Workspace invitations and onboarding</title>
-    <link>https://teamtango.io/changelog#2025-10-16-invitations</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2025-10-16-invitations</guid>
-    <pubDate>Thu, 16 Oct 2025 10:00:00 +0000</pubDate>
-    <description>Invite teammates by email and walk new workspaces through a guided setup: departments, teams, and people in minutes.</description>
-  </item>
-  <item>
-    <title>Time-off requests</title>
-    <link>https://teamtango.io/changelog#2025-10-07-time-off-v1</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2025-10-07-time-off-v1</guid>
-    <pubDate>Tue, 07 Oct 2025 10:00:00 +0000</pubDate>
-    <description>The first version of time off: request leave, get it approved, and see your team's availability.</description>
-  </item>
-  <item>
-    <title>Waitlist opens</title>
-    <link>https://teamtango.io/changelog#2025-10-05-waitlist</link>
-    <guid isPermaLink="true">https://teamtango.io/changelog#2025-10-05-waitlist</guid>
-    <pubDate>Sun, 05 Oct 2025 10:00:00 +0000</pubDate>
-    <description>TeamTango development kicks off in earnest and the waitlist goes live at teamtango.io.</description>
   </item>
 </channel>
 </rss>
