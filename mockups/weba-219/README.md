@@ -102,5 +102,12 @@ them once the seeded instance on `:5181` is running.
 1. **Which variant** (or the recommended A + C blocks + B as `/how-it-works`).
 2. **Waitlist or "Start free"** for the primary CTA. Public signup already works in the app
    (Google sign-in, instant workspace); the mockups use waitlist copy.
-3. **Pricing**: publish a price, "free during early access", or no pricing page yet.
+3. **Pricing**: publish a price, "free during early access", or no pricing page yet. Today
+   `llms.txt` says "announced at launch". These mockup lines are **placeholder copy until you
+   confirm them**:
+   - "Free during early access · No credit card" (A hero, A and B closing CTAs, C facts table)
+   - "We onboard teams in small batches" (A and B closing CTAs)
+   - `"price": "0"` in C's schema sample
+   - "Built for 10–500 people" / "teams of 10 to 500" (A, C): a positioning choice, not a fact
+     from the product
 4. Hosting region / GDPR wording for the data FAQ (needs a true statement).
