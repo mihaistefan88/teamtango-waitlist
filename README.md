@@ -9,6 +9,8 @@ teamtango-waitlist/
 ├── server.js            # Express 5 server — API + static serving of public/
 ├── public/              # Everything web-served lives here (and ONLY here)
 │   ├── index.html       # The landing page (feed-style layout, app design system)
+│   ├── privacy.html     # Privacy policy (covers app.teamtango.io + this site; linked from Google OAuth Branding)
+│   ├── terms.html       # Terms of service
 │   ├── robots.txt       # All crawlers + AI bots explicitly allowed
 │   ├── sitemap.xml
 │   ├── llms.txt         # AI answer-engine summary of the product

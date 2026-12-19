@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Privacy Policy | TeamTango</title>
+    <meta name="title" content="Privacy Policy | TeamTango">
+    <meta name="description" content="How TeamTango collects, uses, stores and protects personal data, which services process it, and how to export or delete your data.">
+    <meta name="author" content="TeamTango">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#f8fcff">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://teamtango.io/privacy">
+    <meta property="og:site_name" content="TeamTango">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="TeamTango Privacy Policy">
+    <meta property="og:description" content="How TeamTango handles personal data.">
+    <meta property="og:image" content="https://teamtango.io/og-image.png">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="canonical" href="https://teamtango.io/privacy">
+
+    <link rel="preconnect" href="https://fonts.bunny.net">
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700" rel="stylesheet">
+
+    <!-- Privacy-friendly analytics (umami, self-hosted) -->
+    <script defer src="https://analytics.webarch.ro/script.js" data-website-id="ed2d1e4b-2423-433c-a028-f5c64a91d345"></script>
+
+    <style>
+        :root {
+            --orange-100: #ffedd5;
+            --orange-400: #fba468;
+            --orange-500: #f97316;
+            --orange-700: #c2410c;
+            --slate-200: #eef2f6;
+            --slate-300: #d3d9e2;
+            --slate-400: #a7b1be;
+            --slate-500: #7b8798;
+            --slate-600: #5b6273;
+            --slate-800: #272e40;
+            --slate-900: #0f172b;
+            --radius: 1.25rem;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { overflow-x: hidden; scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+            background-image: linear-gradient(to bottom, #f8fcff 0%, #edf3fa 100%);
+            background-attachment: fixed;
+            color: var(--slate-900);
+            min-height: 100vh;
+        }
+        .page { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 2rem; }
+
+        .nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 3rem; }
+        .nav-logo { display: flex; align-items: center; text-decoration: none; }
+        .nav-logo img { width: 2.25rem; height: 2.25rem; }
+        .nav-logo span { margin-left: 0.625rem; font-size: 1.125rem; font-weight: 600; color: var(--slate-800); }
+        .button {
+            padding: 0.625rem 1.25rem; font-size: 0.9375rem; font-weight: 500;
+            color: white; background-color: var(--orange-400); border: none;
+            border-radius: var(--radius); text-decoration: none;
+            transition: background-color 200ms ease;
+        }
+        .button:hover { background-color: var(--orange-500); }
+
+        .header { text-align: center; margin-bottom: 2.5rem; }
+        .header h1 { font-size: 2.5rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0.75rem; }
+        .header p { font-size: 0.9375rem; color: var(--slate-500); }
+
+        .doc {
+            background-color: white;
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius);
+            padding: 2.25rem 2.25rem 1.5rem;
+        }
+        .doc h2 { font-size: 1.1875rem; font-weight: 600; margin: 2rem 0 0.625rem; }
+        .doc h2:first-child { margin-top: 0; }
+        .doc h3 { font-size: 1rem; font-weight: 600; margin: 1.25rem 0 0.5rem; }
+        .doc p, .doc li { font-size: 0.9375rem; color: var(--slate-600); line-height: 1.7; }
+        .doc p { margin-bottom: 0.75rem; }
+        .doc ul { padding-left: 1.25rem; margin-bottom: 0.75rem; }
+        .doc li { margin-bottom: 0.375rem; }
+        .doc strong { color: var(--slate-800); font-weight: 600; }
+        .doc a { color: var(--orange-700); }
+        .table-wrap { overflow-x: auto; margin-bottom: 1rem; }
+        .doc table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+        .doc th, .doc td { text-align: left; vertical-align: top; padding: 0.625rem 0.75rem; border-bottom: 1px solid var(--slate-200); color: var(--slate-600); line-height: 1.55; }
+        .doc th { color: var(--slate-800); font-weight: 600; background-color: #f8fafc; }
+        .todo { background-color: var(--orange-100); color: var(--orange-700); padding: 0 0.25rem; border-radius: 0.25rem; }
+
+        footer { text-align: center; font-size: 0.75rem; color: var(--slate-400); margin-top: 3rem; line-height: 1.8; }
+        footer a { color: var(--slate-500); }
+
+        @media (max-width: 640px) {
+            .header h1 { font-size: 1.875rem; }
+            .doc { padding: 1.5rem 1.25rem 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <nav class="nav" aria-label="Main navigation">
+            <a class="nav-logo" href="/">
+                <img src="/teamtango-logo.png" alt="TeamTango logo" width="36" height="36">
+                <span>TeamTango</span>
+            </a>
+            <a class="button" href="https://app.teamtango.io">Sign in</a>
+        </nav>
+
+        <header class="header">
+            <h1>Privacy Policy</h1>
+            <p>Last updated: December 19, 2026</p>
+        </header>
+
+        <article class="doc">
+            <h2>Who we are</h2>
+            <p>TeamTango is a team engagement platform made by <strong>MYWEBARCH SERVICES SRL</strong>, a Romanian company (fiscal code 34389566, registered office: <span class="todo">[registered address]</span>). This policy covers the TeamTango app at <a href="https://app.teamtango.io">app.teamtango.io</a> and this website, <a href="https://teamtango.io">teamtango.io</a>.</p>
+            <p>For anything about your data, write to <a href="mailto:contact@webarch.ro">contact@webarch.ro</a>.</p>
+
+            <h2>Our role</h2>
+            <p>A TeamTango workspace is run by an organization, usually your employer. For the content and HR data inside a workspace (posts, kudos, time off, org structure), the organization that owns the workspace decides what is collected and why. It is the <strong>controller</strong> of that data, and we process it on its behalf as its <strong>processor</strong>. If you are a member of a workspace and want to know how your organization uses TeamTango, ask your workspace administrator first.</p>
+            <p>We are the controller for account data we need to run the service ourselves (sign-in, security, service emails) and for the waitlist on this website.</p>
+
+            <h2>What we collect</h2>
+            <h3>Your account</h3>
+            <ul>
+                <li>Name, email address and a password, stored only as a one-way hash.</li>
+                <li>If you sign in with Google: your Google account ID, email address, whether Google has verified it, your name and your profile photo URL. We ask Google only for the basic <code>openid</code>, <code>email</code> and <code>profile</code> scopes. We never see your Google password and get no access to your Gmail, Drive, Calendar or contacts.</li>
+                <li>Profile details you or your administrator add, such as job title, department, team, manager, location, birthday, start date, avatar and work schedule.</li>
+            </ul>
+            <h3>What you do in a workspace</h3>
+            <ul>
+                <li>Posts, kudos, comments, reactions, poll votes, mentions and uploaded images.</li>
+                <li>Time-off requests, balances and approval decisions.</li>
+                <li>Pulse check-in answers. Results are shown to the workspace only in aggregate, and only once enough people have answered.</li>
+                <li>Events and RSVPs, gift funds and contributions, kudos points and rewards.</li>
+                <li>Notifications, notification preferences and, if you turn them on, browser push subscriptions.</li>
+                <li>An audit log of administrative actions in the workspace.</li>
+            </ul>
+            <h3>Technical data</h3>
+            <ul>
+                <li>IP address and browser details in server logs, and the time of requests, used for security and rate limiting.</li>
+                <li>Error reports when something breaks. These are collected by our own self-hosted Sentry server, with the option that attaches personal data turned off.</li>
+            </ul>
+            <h3>The waitlist on this website</h3>
+            <ul>
+                <li>The email address you enter, the time you joined and your IP address (to stop automated sign-ups).</li>
+                <li>Anonymous visit statistics from our self-hosted Umami analytics. Umami sets no cookies and does not track you across sites.</li>
+            </ul>
+
+            <h2>Why we use it</h2>
+            <ul>
+                <li><strong>To provide the service</strong> you or your organization signed up for (contract): accounts, sign-in, the workspace features and the emails they send.</li>
+                <li><strong>To keep it secure and working</strong> (legitimate interest): rate limiting, abuse prevention, error monitoring and backups.</li>
+                <li><strong>To tell you about the launch</strong> if you joined the waitlist (consent). You can withdraw that consent at any time.</li>
+            </ul>
+            <p>We do not sell personal data, we do not use it for advertising, and we do not use your workspace content to train AI models.</p>
+
+            <h2>Who processes it for us</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>Service</th><th>What for</th><th>Where</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Hetzner Online GmbH</td><td>Servers that run the app and store the database, uploaded files and backups</td><td>EU (Finland and Germany)</td></tr>
+                        <tr><td>Resend</td><td>Sending emails: invitations, password resets, notifications, digests</td><td>United States</td></tr>
+                        <tr><td>Google</td><td>"Sign in with Google", only if you choose it</td><td>Global</td></tr>
+                        <tr><td>OpenRouter</td><td>When auto-categorise is on in the post composer, the text of your draft post is sent to an AI model to suggest a post type. Nothing else about you is sent. Turn the toggle off to keep drafts on our servers.</td><td>United States</td></tr>
+                        <tr><td>Your browser's push service (for example Google, Mozilla or Apple)</td><td>Delivering push notifications, only if you enable them</td><td>Depends on your browser</td></tr>
+                        <tr><td>bunny.net and Font Awesome</td><td>Serving fonts and icons. They receive your IP address as part of loading the files.</td><td>EU and United States</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>Where data goes outside the EU, the transfer relies on the European Commission's Standard Contractual Clauses or the EU-US Data Privacy Framework, as offered by each provider.</p>
+            <p>A workspace administrator can also connect Slack, Microsoft Teams, Mattermost or a webhook. TeamTango then sends the events they choose, such as new posts or kudos, to that service. Those integrations are set up and controlled by your organization.</p>
+
+            <h2>How long we keep it</h2>
+            <ul>
+                <li><strong>Account and workspace data</strong> is kept while your account or the workspace exists.</li>
+                <li><strong>When you delete your account</strong>, your profile is erased and replaced with "Deleted user". Your memberships, time off, pulse answers, reactions, notifications and push subscriptions are deleted. Posts, kudos and comments stay in the workspace credited to "Deleted user", unless you choose to delete them too when you delete your account.</li>
+                <li><strong>When a workspace is deleted</strong>, its content is deleted with it.</li>
+                <li><strong>Backups</strong> are kept for 14 days, so deleted data disappears from them within 14 days.</li>
+                <li><strong>Waitlist emails</strong> are kept until you ask us to remove yours, or until the waitlist is no longer needed.</li>
+            </ul>
+
+            <h2>Cookies and local storage</h2>
+            <p>The app uses no advertising or tracking cookies. It keeps your sign-in token and basic profile in your browser's local storage so you stay signed in, and sets one short-lived cookie (10 minutes) during Google sign-in to protect it against forgery. This website sets no cookies.</p>
+
+            <h2>Your rights</h2>
+            <p>Under the GDPR you can ask to access, correct, delete or export your personal data, to restrict or object to how it is processed, and to withdraw consent. In the app, <strong>Settings &rsaquo; Account</strong> lets you download all your data as a file and delete your account yourself. For anything else, write to <a href="mailto:contact@webarch.ro">contact@webarch.ro</a>. If your request is about a workspace's content, we may refer it to the organization that runs that workspace.</p>
+            <p>You can also complain to a data protection authority. In Romania that is the ANSPDCP (<a href="https://www.dataprotection.ro">dataprotection.ro</a>).</p>
+
+            <h2>Security</h2>
+            <p>Traffic is encrypted with HTTPS, passwords are hashed, every request is checked against the workspace you belong to, and administrative actions are logged. No system is perfectly secure, and if a breach affects your data we will tell you and the authorities as the law requires.</p>
+
+            <h2>Children</h2>
+            <p>TeamTango is a workplace tool and is not meant for anyone under 16.</p>
+
+            <h2>Changes</h2>
+            <p>If we change this policy, we will update the date at the top. For significant changes we will also tell account holders by email or in the app.</p>
+        </article>
+
+        <footer>
+            <p><a href="/">Home</a> &middot; <a href="/roadmap">Roadmap</a> &middot; <a href="/changelog">Changelog</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a></p>
+            <p>&copy; 2026 TeamTango. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
