@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variant B · A week at work — TeamTango</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="mockup.css">
+<style>
+  body { background: #fffaf5; }
+  .nav { background: rgba(255,250,245,.9); }
+  .serif { font-family: 'Fraunces', Georgia, serif; letter-spacing: -.02em; font-weight: 700; }
+  .hero { padding: 80px 0 40px; }
+  .hero .wrap { display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: center; }
+  .hero h1 { font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: clamp(42px, 6vw, 76px); letter-spacing: -.03em; }
+  .hero h1 em { font-style: italic; color: var(--orange-500); margin-right: .12em; }
+  .hero .lead { margin: 24px 0 32px; max-width: 520px; }
+  .stack { position: relative; height: 560px; }
+  .stack .phone { position: absolute; width: 270px; }
+  .stack .p1 { right: 170px; top: 0; transform: rotate(-4deg); }
+  .stack .p2 { right: 0; top: 60px; transform: rotate(3deg); }
+  .stack .ui-post { position: absolute; left: -10px; bottom: 30px; width: 300px; box-shadow: 0 24px 50px -20px rgba(15,23,43,.3); }
+  .days { position: sticky; top: 68px; z-index: 10; background: #fffaf5; border-bottom: 1px solid var(--orange-200); }
+  .days .wrap { display: flex; gap: 6px; overflow-x: auto; padding-top: 12px; padding-bottom: 12px; }
+  .days a { flex: none; padding: 8px 16px; border-radius: 999px; font-weight: 600; font-size: 14px; color: var(--slate-600); white-space: nowrap; }
+  .days a.on { background: var(--slate-900); color: #fff; }
+  .day { padding: 96px 0; border-bottom: 1px solid var(--orange-100); }
+  .day .wrap { display: grid; grid-template-columns: 1fr 1.25fr; gap: 64px; align-items: center; }
+  .day:nth-child(even) .wrap > :first-child { order: 2; }
+  .day .when { font-size: 14px; font-weight: 700; color: var(--orange-500); text-transform: uppercase; letter-spacing: .12em; }
+  .day h2 { font-family: 'Fraunces', Georgia, serif; font-weight: 700; margin: 10px 0 16px; }
+  .day .lead { margin-bottom: 18px; }
+  .day .who { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+  .day .feat { font-size: 14px; color: var(--slate-600); margin-top: 18px; }
+  .day .feat a { color: var(--orange-700); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+  .visual { position: relative; }
+  .visual .card img { border-radius: var(--radius); }
+  .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+  .roles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .roles .card { padding: 30px; }
+  .roles h3 { margin: 16px 0 8px; }
+  .roles ul { list-style: none; color: var(--slate-600); font-size: 15px; }
+  .roles li { padding: 5px 0; }
+  .roles li i { color: var(--orange-500); width: 20px; }
+  .quote { text-align: center; max-width: 820px; margin: 0 auto; }
+  .quote blockquote { font-family: 'Fraunces', Georgia, serif; font-size: clamp(26px, 3vw, 36px); line-height: 1.3; }
+  .final { text-align: center; background: var(--orange-400); color: #fff; border-radius: 36px; padding: 72px 24px; }
+  .final h2 { font-family: 'Fraunces', Georgia, serif; }
+  .final .capture { margin: 28px auto 0; border: 0; }
+  .final .btn-primary { background: var(--slate-900); }
+  @media (max-width: 860px) {
+    .hero .wrap, .day .wrap { grid-template-columns: 1fr; gap: 32px; }
+    .day:nth-child(even) .wrap > :first-child { order: 0; }
+    .stack { height: 470px; }
+    .stack .phone { width: 210px; }
+    .stack .p1 { right: auto; left: 0; } .stack .p2 { right: 0; }
+    .stack .ui-post { display: none; }
+    .roles { grid-template-columns: 1fr; }
+    .day { padding: 56px 0; }
+  }
+</style>
+</head>
+<body>
+<div class="proposal-bar">WEBA-219 design proposal · <b>Variant B — A week at work (story-led)</b> · not live <a href="index.html">all variants</a></div>
+
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="#"><img src="img/logo.png" alt="">TeamTango</a>
+  <ul><li>How it works</li><li>Features<span>▾</span></li><li>For HR</li><li>For managers</li><li>Pricing</li><li>Changelog</li></ul>
+  <span class="spacer"></span>
+  <a class="signin" href="#">Sign in</a>
+  <a class="btn btn-dark" href="#">Join the waitlist</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">Team engagement, without the corporate intranet</p>
+    <h1>The week your team <em>noticed</em> each other.</h1>
+    <p class="lead">TeamTango is where kudos, birthdays, time off and the odd honest check-in live, so the good stuff your team does stops disappearing in chat.</p>
+    <form class="capture" onsubmit="return false"><input type="email" placeholder="you@company.com" aria-label="Work email"><button class="btn btn-primary">Join the waitlist</button></form>
+    <p class="capture-note">Early access is free · Scroll to see a real week in the app ↓</p>
+  </div>
+  <div class="stack">
+    <div class="phone p1"><img src="img/dashboard-scroll900-mobile.webp" alt="TeamTango Team Wall on a phone"></div>
+    <div class="phone p2"><img src="img/team-pulse-mobile.webp" alt="Team Pulse check-in on a phone"></div>
+    <div class="ui-post" style="border-left-color:var(--green-500)"><div class="who"><span class="av g">IC</span><div>Ioana Constantin <small>· 2h</small></div></div><p>Massive thanks to <span class="mention">@Paul Ilie</span> for staying on the call until the import worked. <span class="pill pill-green" style="padding:1px 8px;font-size:12px">#customer-first</span></p></div>
+  </div>
+</div></header>
+
+<div class="days"><div class="wrap">
+  <a class="on" href="#mon">Monday</a><a href="#tue">Tuesday</a><a href="#wed">Wednesday</a><a href="#thu">Thursday</a><a href="#fri">Friday</a><a href="#month">End of month</a>
+</div></div>
+
+<main>
+<section class="day" id="mon"><div class="wrap">
+  <div>
+    <p class="when">Monday · 9:00</p>
+    <h2>Managers start the week knowing who needs a moment.</h2>
+    <p class="lead">Every Monday, each manager gets one card: a short list of people worth attention this week, each with a reason and a suggested action. A birthday on Thursday. A first anniversary. Someone back from two weeks off.</p>
+    <p class="feat">Features: <a href="#">Manager moments</a> · <a href="#">Automated celebrations</a> · <a href="#">Weekly digest</a></p>
+  </div>
+  <div class="visual">
+    <div class="card" style="padding:26px">
+      <div style="display:flex;justify-content:space-between;align-items:center"><h3>Your team this week</h3><span class="pill pill-orange">4 moments</span></div>
+      <div style="margin-top:18px;display:grid;gap:14px">
+        <div class="ui-post" style="border-left-color:var(--orange-400);padding:14px 16px"><div class="who"><span class="av o">EP</span><div>Elena Popa <small>· 2-year anniversary on Wed</small></div></div><p style="font-size:14px;margin-top:6px">Suggested: start a group card</p></div>
+        <div class="ui-post" style="border-left-color:var(--blue-600);padding:14px 16px"><div class="who"><span class="av b">VZ</span><div>Victor Zamfir <small>· back from 2 weeks off</small></div></div><p style="font-size:14px;margin-top:6px">Suggested: a 10-minute catch-up</p></div>
+        <div class="ui-post" style="border-left-color:var(--green-500);padding:14px 16px"><div class="who"><span class="av g">MR</span><div>Maria Radu <small>· day 7 check-in is in</small></div></div><p style="font-size:14px;margin-top:6px">Suggested: read her welcome-week answers</p></div>
+      </div>
+      <p class="ph-note" style="margin-top:14px">HTML mock of the card · replace with screenshot</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="day" id="tue"><div class="wrap">
+  <div>
+    <p class="when">Tuesday · 14:12</p>
+    <h2>A thank-you that doesn't scroll away by lunch.</h2>
+    <p class="lead">Ioana thanks Paul for rescuing a customer import. She tags it <b>#customer-first</b>, adds 20 points from her monthly allowance, and it lands on the wall and in #general on Slack. Three months later it's still on Paul's profile.</p>
+    <p class="feat">Features: <a href="feature-recognition.html">Kudos &amp; values</a> · <a href="#">Rewards</a> · <a href="#">Slack, Teams &amp; Mattermost</a></p>
+  </div>
+  <div class="visual"><div class="card"><img src="img/clean-recognition.webp" alt="Kudos and celebration posts on the TeamTango wall"></div></div>
+</div></section>
+
+<section class="day" id="wed"><div class="wrap">
+  <div>
+    <p class="when">Wednesday · 10:30</p>
+    <h2>Christmas leave, sorted before the coffee cools.</h2>
+    <p class="lead">Victor requests Dec 23 – Jan 2. TeamTango already knows his country's public holidays and his working days, shows the balance it will use, and his manager approves from the notification. The team calendar updates, and so does everyone's Google Calendar.</p>
+    <p class="feat">Features: <a href="#">Time off</a> · <a href="#">Team calendar</a> · <a href="#">Calendar feed</a></p>
+  </div>
+  <div class="visual"><div class="card"><img src="img/clean-time-off.webp" alt="Team time-off calendar"></div></div>
+</div></section>
+
+<section class="day" id="thu"><div class="wrap">
+  <div>
+    <p class="when">Thursday · 16:00</p>
+    <h2>One honest question. No names attached.</h2>
+    <p class="lead">"This week, work felt more like… meaningful stuff, or ticking boxes?" It takes five seconds. Nobody sees a breakdown until at least three people answer, so people actually answer.</p>
+    <p class="feat">Features: <a href="#">Team Pulse</a> · <a href="#">Polls</a></p>
+  </div>
+  <div class="visual duo">
+    <div class="phone"><img src="img/team-pulse-mobile.webp" alt="Team Pulse question on a phone"></div>
+    <div class="ui-post" style="border-left-color:var(--magenta-500);margin-top:40px">
+      <div class="who"><span class="av m">RI</span><div>Radu Ionescu <small>· Poll</small></div></div>
+      <p style="font-weight:600">Where should the winter party be?</p>
+      <div class="poll-opt"><b style="width:58%"></b><span>Bowling + pizza</span><span>58%</span></div>
+      <div class="poll-opt"><b style="width:30%"></b><span>Escape room</span><span>30%</span></div>
+      <div class="poll-opt"><b style="width:12%"></b><span>Cooking class</span><span>12%</span></div>
+      <p class="muted" style="font-size:13px">24 votes · closes Friday</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="day" id="fri"><div class="wrap">
+  <div>
+    <p class="when">Friday · 15:00</p>
+    <h2>Friday wins, a demo day, and a card for Elena.</h2>
+    <p class="lead">The weekly prompt thread asks for one win. Twenty people RSVP to demo day. And 22 colleagues have signed Elena's anniversary card and chipped into her gift fund, all of it hidden from her until Monday.</p>
+    <p class="feat">Features: <a href="#">Team rituals</a> · <a href="#">Events</a> · <a href="#">Group cards &amp; gift funds</a></p>
+  </div>
+  <div class="visual duo">
+    <div class="phone"><img src="img/events-mobile.webp" alt="Events with RSVPs on a phone"></div>
+    <div class="card" style="padding:22px;margin-top:40px">
+      <span class="pill pill-magenta"><i class="fa-solid fa-envelope-open-text"></i> Group card</span>
+      <h3 style="margin-top:12px">Happy 2 years, Elena!</h3>
+      <p class="muted" style="font-size:14px;margin-top:4px">Delivered Monday · hidden from Elena</p>
+      <div style="display:flex;margin-top:14px"><span class="av o">AD</span><span class="av g" style="margin-left:-10px">PI</span><span class="av b" style="margin-left:-10px">VZ</span><span class="av m" style="margin-left:-10px">RI</span><span class="av o" style="margin-left:-10px;background:var(--slate-400)">+18</span></div>
+      <p style="margin-top:14px;font-size:14px;color:var(--slate-700)">"Two years of the calmest code reviews in the company. Thank you!" — Paul</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="day" id="month"><div class="wrap">
+  <div>
+    <p class="when">End of month</p>
+    <h2>Proof that culture is more than a slide.</h2>
+    <p class="lead">Values awards are announced with every nomination the winner received. Insights shows participation, kudos and engagement against last month, so HR can show leadership what changed.</p>
+    <p class="feat">Features: <a href="#">Values awards</a> · <a href="#">Insights</a></p>
+  </div>
+  <div class="visual"><div class="card"><img src="img/clean-insights.webp" alt="Insights with weekly trends and top contributors"></div></div>
+</div></section>
+</main>
+
+<section style="background:#fff"><div class="wrap">
+  <div style="text-align:center;max-width:680px;margin:0 auto 48px"><h2 class="serif">Built for the three people who make culture happen</h2></div>
+  <div class="roles">
+    <div class="card"><span class="icon o"><i class="fa-solid fa-people-group"></i></span><h3>HR &amp; people ops</h3><ul><li><i class="fa-solid fa-check"></i>Leave policies, balances, approvals</li><li><i class="fa-solid fa-check"></i>Celebrations on autopilot</li><li><i class="fa-solid fa-check"></i>Engagement you can report</li></ul></div>
+    <div class="card"><span class="icon g"><i class="fa-solid fa-user-tie"></i></span><h3>Team leads</h3><ul><li><i class="fa-solid fa-check"></i>Monday manager moments</li><li><i class="fa-solid fa-check"></i>Anonymous pulse for the team</li><li><i class="fa-solid fa-check"></i>Who's out this week</li></ul></div>
+    <div class="card"><span class="icon m"><i class="fa-solid fa-face-smile"></i></span><h3>Everyone else</h3><ul><li><i class="fa-solid fa-check"></i>Thank people in one sentence</li><li><i class="fa-solid fa-check"></i>Book time off from a phone</li><li><i class="fa-solid fa-check"></i>Find anyone with Cmd+K</li></ul></div>
+  </div>
+</div></section>
+
+<section><div class="wrap quote">
+  <blockquote class="ph">"[Pilot customer quote goes here once the first teams are live. Do not publish invented quotes.]"</blockquote>
+  <p class="muted" style="margin-top:16px">— Name, role, company · <span class="ph-note">PLACEHOLDER</span></p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="final">
+    <h2>Make next week the one they notice.</h2>
+    <p style="opacity:.9;margin-top:10px;font-size:18px">Early access is free. We're onboarding teams in small batches.</p>
+    <form class="capture" onsubmit="return false"><input type="email" placeholder="you@company.com" aria-label="Work email"><button class="btn btn-primary">Join the waitlist</button></form>
+  </div>
+</div></section>
+
+<footer class="footer"><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="#" style="color:#fff"><img src="img/logo.png" alt="">TeamTango</a><p style="margin-top:12px">Team engagement for small and mid-size teams.</p></div>
+    <div><h4>A week in TeamTango</h4><ul><li>Manager moments</li><li>Kudos &amp; rewards</li><li>Time off</li><li>Team Pulse</li><li>Rituals &amp; events</li></ul></div>
+    <div><h4>For</h4><ul><li>HR &amp; people ops</li><li>Team leads</li><li>Remote teams</li></ul></div>
+    <div><h4>Compare</h4><ul><li>vs Workvivo</li><li>vs Slack</li></ul></div>
+    <div><h4>Company</h4><ul><li>Changelog</li><li>Privacy</li><li>Terms</li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 TeamTango</span><span>teamtango.io</span></div>
+</div></footer>
+</body>
+</html>

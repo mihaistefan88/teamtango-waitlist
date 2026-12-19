@@ -23,6 +23,7 @@ rsync -avz --delete \
   --exclude 'emails.json' \
   --exclude 'deploy.sh' \
   --exclude 'marketing-assets' \
+  --exclude 'mockups' \
   ./ $SERVER:$DEPLOY_PATH/
 
 # Install dependencies and restart on server
