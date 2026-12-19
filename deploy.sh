@@ -48,7 +48,6 @@ curl -s -X POST "https://api.indexnow.org/indexnow" \
     \"keyLocation\": \"https://teamtango.io/$INDEXNOW_KEY.txt\",
     \"urlList\": [
       \"https://teamtango.io/\",
-      \"https://teamtango.io/roadmap\",
       \"https://teamtango.io/changelog\",
       \"https://teamtango.io/vs/workvivo\",
       \"https://teamtango.io/vs/slack\"

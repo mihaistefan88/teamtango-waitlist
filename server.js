@@ -15,6 +15,8 @@ app.set('trust proxy', 1);
 // Middleware
 app.use(cors());
 app.use(bodyParser.json());
+// The public roadmap was retired; keep old links and search results landing somewhere useful
+app.get(['/roadmap', '/roadmap.html'], (req, res) => res.redirect(301, '/changelog'));
 // 301 *.html -> clean URLs (avoid duplicate-content URLs alongside canonicals)
 app.use((req, res, next) => {
     if (req.method === 'GET' && req.path.endsWith('.html')) {
@@ -25,7 +27,7 @@ app.use((req, res, next) => {
 });
 
 // Only the public/ dir is web-served — keeps emails.json and server source private
-// extensions: clean URLs (/roadmap -> roadmap.html)
+// extensions: clean URLs (/changelog -> changelog.html)
 // Assets cache for a year (filenames are stable, content changes with deploys are
 // rare and tolerable); HTML/xml/txt revalidate so content updates show immediately
 app.use(express.static(path.join(__dirname, 'public'), {
