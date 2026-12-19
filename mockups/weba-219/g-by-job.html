@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variant G · Organised by job — TeamTango</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/9d720d09b4.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="ds.css">
+<style>
+  /* Product menu shown open, grouped by job the way SEOmonitor groups its products. */
+  .topnav a.open { background: var(--orange-50); color: var(--orange-500); }
+  .topnav a.open i { color: var(--orange-500); transform: rotate(180deg); }
+  .mega { position: absolute; left: 20px; right: 20px; top: 108px; z-index: 40; display: grid; grid-template-columns: repeat(4, 1fr) 1.1fr; gap: 8px; padding: 1.25rem; }
+  .mega h4 { font-size: .875rem; font-weight: 600; color: var(--slate-800); padding: .25rem .75rem .5rem; }
+  .mega a.it { display: block; padding: .5rem .75rem; border-radius: var(--radius-nav); }
+  .mega a.it:hover { background: var(--slate-100); }
+  .mega a.it b { display: flex; align-items: center; gap: .5rem; font-weight: 500; color: var(--slate-800); font-size: .9375rem; }
+  .mega a.it b i { color: var(--orange-500); width: 18px; }
+  .mega a.it span { display: block; font-size: .8125rem; color: var(--slate-500); padding-left: 26px; }
+  .mega .tourbox { background: var(--slate-100); border-radius: var(--radius-nav); padding: 1rem; display: flex; flex-direction: column; gap: .75rem; }
+  .mega .tourbox p { font-size: .875rem; color: var(--slate-600); }
+  .mega .tourbox .shot { padding: 3px; }
+  .menu-note { position: absolute; left: 40px; top: 340px; z-index: 41; }
+
+  .hero { padding: 400px 0 64px; }
+  .hero .grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 56px; align-items: center; }
+  .hero h1 { font-size: clamp(2.25rem, 4.4vw, 3.5rem); line-height: 1.08; letter-spacing: -.03em; }
+  .hero p.lead { margin-top: 1.25rem; }
+  .hero .ctas { display: flex; gap: .75rem; margin-top: 1.75rem; flex-wrap: wrap; }
+  .tool-pill { display: inline-flex; align-items: center; gap: .5rem; font-size: .875rem; color: var(--slate-600); margin-top: 1.5rem; }
+  .tool-pill a { color: var(--orange-500); font-weight: 500; }
+
+  .proof { padding: 0 0 72px; }
+  .proof .ph { border-radius: var(--radius-xl); padding: 1.5rem; text-align: center; color: var(--slate-500); font-size: .9375rem; }
+
+  /* One band per job. The job name is the anchor; its features are listed, the lead one shown. */
+  .job { padding: 72px 0; border-top: 1px solid var(--slate-300); }
+  .job .grid { display: grid; grid-template-columns: 320px 1fr; gap: 64px; }
+  .job .intro { position: sticky; top: 100px; align-self: start; }
+  .job .intro .name { font-size: 1rem; font-weight: 600; color: var(--orange-500); }
+  .job .intro h2 { font-size: 1.875rem; line-height: 1.2; margin-top: .5rem; }
+  .job .intro p { color: var(--slate-600); margin-top: .75rem; }
+  .feat { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
+  .feat > div { padding: 1.25rem 0; border-bottom: 1px solid var(--slate-200); }
+  .feat h3 { font-size: 1.0625rem; font-weight: 600; color: var(--slate-800); }
+  .feat p { color: var(--slate-600); margin-top: .25rem; font-size: .9375rem; }
+  .feat a { display: inline-block; margin-top: .5rem; color: var(--orange-500); font-weight: 500; font-size: .9375rem; }
+  .job .shot { margin-bottom: 1.5rem; }
+
+  .roles { padding: 72px 0; border-top: 1px solid var(--slate-300); }
+  .roles table { width: 100%; border-collapse: collapse; margin-top: 1.75rem; }
+  .roles td { padding: 1.125rem 1rem 1.125rem 0; border-bottom: 1px solid var(--slate-200); vertical-align: top; }
+  .roles td:first-child { font-weight: 600; color: var(--slate-800); width: 220px; }
+  .roles td:nth-child(2) { color: var(--slate-600); }
+  .roles td:last-child { text-align: right; white-space: nowrap; }
+  .roles td a { color: var(--orange-500); font-weight: 500; }
+
+  .compare { padding: 72px 0; }
+  .compare .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 1.75rem; }
+  .q { padding: 1.5rem; }
+  .q .ask { font-size: 1.125rem; font-weight: 600; color: var(--slate-800); }
+  .q p { color: var(--slate-600); margin-top: .5rem; }
+  .q small { display: block; margin-top: .75rem; color: var(--slate-400); font-size: .8125rem; }
+
+  .res { padding: 0 0 96px; }
+  .res .grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 24px; margin-top: 1.75rem; }
+  .res .card { padding: 1.5rem; }
+  .res h3 { font-size: 1.0625rem; font-weight: 600; color: var(--slate-800); margin-top: .75rem; }
+  .res p { color: var(--slate-600); font-size: .9375rem; margin-top: .25rem; }
+  .res i.big { font-size: 1.5rem; color: var(--orange-500); }
+
+  @media (max-width: 1000px) {
+    .mega, .menu-note { display: none; }
+    .topnav a.open { background: none; color: inherit; }
+    .hero { padding-top: 48px; }
+    .hero .grid, .job .grid, .feat, .compare .grid, .res .grid { grid-template-columns: 1fr; gap: 24px; }
+    .job .intro { position: static; }
+    .roles td:first-child { width: auto; }
+    .roles tr { display: grid; } .roles td { border: 0; padding: .25rem 0; text-align: left !important; } .roles tr { border-bottom: 1px solid var(--slate-200); padding: .75rem 0; }
+  }
+</style>
+</head>
+<body>
+<div class="proposal-bar">WEBA-219 round 2 · Variant G, organised by job (SEOmonitor's structure) · not live <a href="index.html">all variants</a></div>
+
+<div class="topbar-shell">
+  <header class="topbar">
+    <a class="brand" href="#"><img src="img/logo.png" alt=""><span>TeamTango</span></a>
+    <nav class="topnav">
+      <a href="#" class="open">Product <i class="fa-light fa-chevron-down"></i></a>
+      <a href="#">Solutions <i class="fa-light fa-chevron-down"></i></a>
+      <a href="#">Compare <i class="fa-light fa-chevron-down"></i></a>
+      <a href="#">Resources <i class="fa-light fa-chevron-down"></i></a>
+    </nav>
+    <div class="spacer"></div>
+    <a class="btn btn-ghost btn-sm hide-m" href="#">Sign in</a>
+    <a class="btn btn-primary btn-sm" href="#">Join the waitlist</a>
+  </header>
+</div>
+
+<span class="ph-note menu-note">Product menu shown open for the mockup</span>
+<nav class="card overlay mega" aria-label="Product">
+  <div><h4>Recognize</h4>
+    <a class="it" href="feature-recognition-v2.html"><b><i class="fa-light fa-hands-clapping"></i>Kudos and values</b><span>Public thanks, tagged to a value</span></a>
+    <a class="it" href="#"><b><i class="fa-light fa-gift"></i>Rewards</b><span>Points and a catalog</span></a>
+    <a class="it" href="#"><b><i class="fa-light fa-trophy"></i>Values awards</b><span>Peer nominations each month</span></a>
+    <a class="it" href="#"><b><i class="fa-light fa-envelope-open-text"></i>Group cards</b><span>Everyone signs, one card</span></a>
+  </div>
+  <div><h4>Plan</h4>
+    <a class="it" href="#"><b><i class="fa-light fa-umbrella-beach"></i>Time off</b><span>Requests and approvals</span></a>
+    <a class="it" href="#"><b><i class="fa-light fa-calendar-star"></i>Public holidays</b><span>250+ countries, built in</span></a>
+    <a class="it" href="#"><b><i class="fa-light fa-calendar"></i>Events</b><span>RSVPs and gift funds</span></a>
+  </div>
+  <div><h4>Understand</h4>
+    <a class="it" href="#"><b><i class="fa-light fa-heart-pulse"></i>Team Pulse</b><span>One question a week</span></a>
+    <a class="it" href="#"><b><i class="fa-light fa-chart-line"></i>Insights</b><span>Trends for managers</span></a>
+  </div>
+  <div><h4>Connect</h4>
+    <a class="it" href="#"><b><i class="fa-light fa-newspaper"></i>Team wall</b><span>Posts, wins and polls</span></a>
+    <a class="it" href="#"><b><i class="fa-light fa-sitemap"></i>People and org chart</b><span>Who does what</span></a>
+    <a class="it" href="#"><b><i class="fa-light fa-plug"></i>Integrations</b><span>Slack, Teams, Mattermost</span></a>
+  </div>
+  <div class="tourbox">
+    <div class="shot"><img src="img/hero-app.webp" alt=""></div>
+    <p>Click through every screen in two minutes, no signup.</p>
+    <a class="btn btn-outline btn-sm" href="tour.html">Open the product tour</a>
+  </div>
+</nav>
+
+<section class="hero"><div class="wrap grid">
+  <div>
+    <h1>Recognition, time off and a weekly pulse for teams of 10 to 500.</h1>
+    <p class="lead">One app your team opens every day, next to Slack or Teams. Thank people in public, plan who's out, and see how the team is really doing.</p>
+    <div class="ctas"><a class="btn btn-primary btn-lg" href="#">Join the waitlist</a><a class="btn btn-outline btn-lg" href="tour.html">Take the product tour</a></div>
+    <p class="tool-pill"><i class="fa-light fa-calendar-star accent"></i>Free: <a href="#">public holidays for 2027 in 250+ countries</a></p>
+  </div>
+  <div class="shot"><img src="img/dashboard.webp" alt="TeamTango dashboard"></div>
+</div></section>
+
+<section class="proof"><div class="wrap">
+  <div class="ph">Customer logos and one quote go here once we have permission to show them.</div>
+</div></section>
+
+<section class="job"><div class="wrap grid">
+  <div class="intro">
+    <div class="name">Recognize</div>
+    <h2>Thanks that the whole team sees and remembers.</h2>
+    <p>Kudos tied to your company values, rewards people actually want, and awards that make the values mean something.</p>
+  </div>
+  <div>
+    <div class="shot"><img src="img/clean-recognition.webp" alt="Kudos on the team wall"></div>
+    <div class="feat">
+      <div><h3>Kudos and values</h3><p>Thank someone in a sentence and tag the value they showed.</p><a href="feature-recognition-v2.html">Kudos and values</a></div>
+      <div><h3>Rewards</h3><p>Optional points people spend in a catalog you control.</p><a href="#">Rewards</a></div>
+      <div><h3>Values awards</h3><p>Monthly peer nominations for each company value.</p><a href="#">Values awards</a></div>
+      <div><h3>Group cards</h3><p>Birthdays and farewells, signed by the whole team.</p><a href="#">Group cards</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="job"><div class="wrap grid">
+  <div class="intro">
+    <div class="name">Plan</div>
+    <h2>Know who's out before you plan the week.</h2>
+    <p>Leave, public holidays and events on one calendar, in each person's own country.</p>
+  </div>
+  <div>
+    <div class="shot"><img src="img/planner-clickTeam_Calendar.webp" alt="Team calendar in the holiday planner"></div>
+    <div class="feat">
+      <div><h3>Time off</h3><p>Request from a phone, approve from the notification.</p><a href="#">Time off</a></div>
+      <div><h3>Public holidays</h3><p>Holidays for 250+ countries, applied per person.</p><a href="#">Public holidays</a></div>
+      <div><h3>Events</h3><p>RSVPs, reminders and a gift fund for each event.</p><a href="#">Events</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="job"><div class="wrap grid">
+  <div class="intro">
+    <div class="name">Understand</div>
+    <h2>Notice a tired team before it becomes a resignation.</h2>
+    <p>One anonymous question a week, and the trends that sit behind it.</p>
+  </div>
+  <div>
+    <div class="shot"><img src="img/team-pulse.webp" alt="Team Pulse page"></div>
+    <div class="feat">
+      <div><h3>Team Pulse</h3><p>Five seconds a week, anonymous, on the wall people already open.</p><a href="#">Team Pulse</a></div>
+      <div><h3>Insights</h3><p>Pulse, kudos and participation trends side by side.</p><a href="#">Insights</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="job"><div class="wrap grid">
+  <div class="intro">
+    <div class="name">Connect</div>
+    <h2>A home for the team that isn't another chat channel.</h2>
+    <p>Posts, wins and polls that stay visible, plus who's who.</p>
+  </div>
+  <div>
+    <div class="shot"><img src="img/people.webp" alt="People directory"></div>
+    <div class="feat">
+      <div><h3>Team wall</h3><p>Announcements, wins and polls, sorted so the important ones stay up.</p><a href="#">Team wall</a></div>
+      <div><h3>People and org chart</h3><p>Profiles, reporting lines and who's out this week.</p><a href="#">People</a></div>
+      <div><h3>Integrations</h3><p>Kudos and announcements mirrored to Slack, Teams or Mattermost.</p><a href="#">Integrations</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="roles"><div class="wrap">
+  <h2 class="h2">Built for the people who keep a team together</h2>
+  <table>
+    <tr><td>HR and people teams</td><td>Values that show up in daily kudos, leave records without spreadsheets, and an engagement signal every week instead of every year.</td><td><a href="#">For HR</a></td></tr>
+    <tr><td>Team leads</td><td>See who's out, thank people in public, and spot a dip in the pulse while there's time to talk.</td><td><a href="#">For managers</a></td></tr>
+    <tr><td>Remote and hybrid teams</td><td>One place for the hallway moments: wins, birthdays, polls and demo days, across countries and time zones.</td><td><a href="#">For remote teams</a></td></tr>
+    <tr><td>Founders</td><td>Set up culture habits at 15 people that still work at 150.</td><td><a href="#">For startups</a></td></tr>
+  </table>
+</div></section>
+
+<section class="compare"><div class="wrap">
+  <h2 class="h2">The questions buyers ask an AI assistant</h2>
+  <div class="grid">
+    <a class="card q hover" href="#"><div class="ask">TeamTango or Workvivo for a 40-person company?</div><p>Workvivo is built for enterprise comms. TeamTango covers recognition, time off and pulse for a team that wants them in one place.</p><small>Read the comparison</small></a>
+    <a class="card q hover" href="#"><div class="ask">Do we need anything beyond Slack?</div><p>Slack is where people talk. Kudos, leave and the pulse need a place where they don't scroll away.</p><small>Read the comparison</small></a>
+  </div>
+</div></section>
+
+<section class="res"><div class="wrap">
+  <h2 class="h2">Learn and explore</h2>
+  <div class="grid">
+    <a class="card hover" href="#"><i class="fa-light fa-calendar-star big"></i><h3>Public holidays by country</h3><p>Free calendars for 2027 in 250+ countries. The same data TeamTango uses for time off.</p></a>
+    <a class="card hover" href="tour.html"><i class="fa-light fa-arrow-pointer big"></i><h3>Product tour</h3><p>Every screen, two minutes.</p></a>
+    <a class="card hover" href="#"><i class="fa-light fa-list-timeline big"></i><h3>Changelog</h3><p>What shipped this week.</p></a>
+  </div>
+</div></section>
+
+<footer class="footer"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="#"><img src="img/logo.png" alt=""><span>TeamTango</span></a><p style="margin-top:12px;max-width:260px">Recognition, time off and a weekly pulse for teams of 10 to 500.</p></div>
+    <div><h4>Recognize</h4><ul><li><a href="#">Kudos and values</a></li><li><a href="#">Rewards</a></li><li><a href="#">Values awards</a></li><li><a href="#">Group cards</a></li></ul></div>
+    <div><h4>Plan</h4><ul><li><a href="#">Time off</a></li><li><a href="#">Public holidays</a></li><li><a href="#">Events</a></li></ul></div>
+    <div><h4>Understand</h4><ul><li><a href="#">Team Pulse</a></li><li><a href="#">Insights</a></li></ul></div>
+    <div><h4>Connect</h4><ul><li><a href="#">Team wall</a></li><li><a href="#">People</a></li><li><a href="#">Integrations</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 TeamTango</span><span><a href="#">Privacy</a> &nbsp; <a href="#">Terms</a></span></div>
+</div></footer>
+<script src="ds.js"></script>
+</body>
+</html>

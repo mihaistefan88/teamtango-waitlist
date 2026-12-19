@@ -3,6 +3,39 @@
 Static mockups for the new teamtango.io. **Nothing here is deployed:** `deploy.sh` excludes
 `mockups/`, the server only serves `public/`, and every mockup page is `noindex`. Open `index.html` in a browser to click through.
 
+Serve the folder over `http://localhost` (for example `python3 -m http.server`), not `file://`: the
+Font Awesome Pro kit only loads on an allowed host.
+
+## Round 2 (2026-12-20)
+
+Round 1 was rejected: it didn't respect the app's design system and read as a generic SaaS page.
+Round 1 had the right colour tokens but pill buttons, weight-800 headings, drop shadows on
+resting frames, an invented blue, a dark active tab and footer, and solid icons.
+
+Round 2 pages all use **`ds.css`**, which ports the app's components rather than inventing new ones:
+Button (`rounded-xl`, `font-medium`), Card (white, 1px `slate-200`, no shadow), Badge, TabNavigation
+(`orange-400` active, `slate-200` inactive), the sidebar nav item and the header card that flattens
+on scroll (`ds.js`). Inter 400–700 only, `.bg-app-gradient` background, icons `fa-light` at rest and
+`fa-duotone fa-solid` when highlighted, no emoji. To avoid the templated look, there are no eyebrow
+labels, icon-chip grids, checkmark lists, stat strips or numbered markers on non-sequences. Each
+direction is built around one thing from the product itself.
+
+| File | What it is |
+|---|---|
+| `d-team-wall.html` | **D, the team wall.** The hero is the post composer, and the headline is the text being typed into it. The page continues as a feed of real post types (kudos, time off, pulse, event, poll), with the explanation in the margin. |
+| `e-pulse.html` | **E, one honest question.** The hero asks the Team Pulse question with a working slider; answering highlights a bar in "what your manager sees". Leads with understanding the team, then quiet prose and a definition list of everything else. |
+| `f-wallchart.html` | **F, who's in.** The hero is a large wallchart (time off, pending requests, per-country public holidays, birthdays). Leads with planning and the free public-holidays tool (`/public-holidays/{country}-{year}`). |
+| `g-by-job.html` | **G, organised by job.** SEOmonitor's structure on the page: Product menu (shown open) grouped Recognize / Plan / Understand / Connect, one section per job, a roles table, buyer questions for `/vs/*`, and resources. |
+| `feature-recognition-v2.html` | **Feature page template**, round 2: breadcrumb by job, before/after table, the three real steps from post to Slack to profile, FAQ, related features in prose. CTAs carry `?source=`. |
+| `previews/r2-*.png` | Desktop (1440) and phone (390) renders of the round-2 pages. |
+
+Copy in round 2 was checked against the app: the pulse breakdown appears from 3 answers
+(`REVEAL_MIN` in `pulse.service.js`), questions come from the burnout-based bank, the rewards
+economy is off by default, and values awards are monthly peer nominations. Still unconfirmed: the
+"10 to 500" positioning in G's headline.
+
+## Round 1
+
 | File | What it is |
 |---|---|
 | `a-product-led.html` | **Variant A — Product-led.** Big real screenshot, tabbed 5-feature tour, 12-tile feature grid, 3-step setup, integrations, comparison table, FAQ. |

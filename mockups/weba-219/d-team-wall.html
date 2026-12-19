@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variant D · The team wall — TeamTango</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/9d720d09b4.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="ds.css">
+<style>
+  /* The hero is the app's post composer; the headline is what's being typed into it. */
+  .hero { padding: 64px 0 24px; }
+  .composer { max-width: 860px; padding: 1.75rem 2rem 1.25rem; }
+  .composer .top { display: flex; gap: 1rem; align-items: flex-start; }
+  .composer .av { width: 3rem; height: 3rem; font-size: 1rem; margin-top: 6px; }
+  .composer h1 { font-size: clamp(2rem, 4.4vw, 3.4rem); line-height: 1.1; letter-spacing: -.03em; }
+  .composer h1 .caret { display: inline-block; width: 3px; height: .9em; background: var(--orange-400); vertical-align: -.08em; margin-left: 4px; animation: blink 1.1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .composer .tools { display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--slate-200); color: var(--slate-400); flex-wrap: wrap; }
+  .composer .tools .sp { flex: 1; }
+  .composer .tools .chip { font-size: .8125rem; }
+  .under { display: flex; gap: 2rem; align-items: center; margin-top: 2rem; max-width: 860px; flex-wrap: wrap; }
+  .under p { color: var(--slate-600); max-width: 380px; }
+  .under .field { flex: 1; min-width: 280px; }
+
+  /* The rest of the page is the feed, with the explanation in the margin. */
+  .feed { padding: 48px 0 32px; }
+  .row { display: grid; grid-template-columns: minmax(0, 620px) minmax(0, 1fr); gap: 56px; align-items: start; margin-bottom: 20px; }
+  .note { padding-top: 1.25rem; max-width: 380px; }
+  .note h2 { font-size: 1.375rem; line-height: 1.3; letter-spacing: -.015em; }
+  .note p { margin-top: .5rem; color: var(--slate-600); }
+  .note a { display: inline-block; margin-top: .75rem; color: var(--orange-500); font-weight: 500; }
+  .note a:hover { text-decoration: underline; }
+  .sys { display: flex; gap: .875rem; align-items: center; }
+  .sys .ichip { width: 2.25rem; height: 2.25rem; }
+  .mini-cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-top: 1rem; font-size: .75rem; text-align: center; color: var(--slate-500); }
+  .mini-cal span { padding: 6px 0; border-radius: 8px; }
+  .mini-cal .off { background: var(--orange-100); color: var(--orange-700); font-weight: 600; }
+  .mini-cal .hol { background: var(--slate-200); color: var(--slate-700); }
+  .event { display: flex; gap: 1rem; margin-top: .75rem; }
+  .event .date { width: 3.25rem; flex: none; text-align: center; border: 1px solid var(--slate-200); border-radius: 12px; padding: 6px 0; }
+  .event .date b { display: block; font-size: 1.25rem; color: var(--slate-800); }
+  .event .date small { font-size: .6875rem; color: var(--orange-500); font-weight: 600; }
+  .rsvp { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1rem; flex-wrap: wrap; }
+
+  .where { padding: 64px 0; }
+  .where .grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 56px; align-items: center; }
+  .where p { margin-top: .75rem; color: var(--slate-600); max-width: 440px; }
+  .where ul { margin-top: 1.25rem; display: flex; gap: 1.25rem; color: var(--slate-600); font-weight: 500; flex-wrap: wrap; }
+  .where ul i { margin-right: 6px; color: var(--slate-500); }
+
+  @media (max-width: 900px) {
+    .composer { padding: 1.25rem; }
+    .composer .av { display: none; }
+    .row, .where .grid { grid-template-columns: 1fr; gap: 12px; }
+    .row { margin-bottom: 36px; }
+    .note { padding-top: 0; order: -1; }
+  }
+</style>
+</head>
+<body>
+<div class="proposal-bar">WEBA-219 round 2 · Variant D, the team wall · not live <a href="index.html">all variants</a></div>
+
+<div class="topbar-shell">
+  <header class="topbar">
+    <a class="brand" href="#"><img src="img/logo.png" alt=""><span>TeamTango</span></a>
+    <nav class="topnav">
+      <a href="#">Product <i class="fa-light fa-chevron-down"></i></a>
+      <a href="#">Solutions <i class="fa-light fa-chevron-down"></i></a>
+      <a href="tour.html">Product tour</a>
+      <a href="#">Compare <i class="fa-light fa-chevron-down"></i></a>
+      <a href="#">Changelog</a>
+    </nav>
+    <div class="spacer"></div>
+    <a class="btn btn-ghost btn-sm hide-m" href="#">Sign in</a>
+    <a class="btn btn-primary btn-sm" href="#">Join the waitlist</a>
+  </header>
+</div>
+
+<section class="hero"><div class="wrap">
+  <div class="card composer">
+    <div class="top">
+      <div class="av">AD</div>
+      <h1>Thank someone where the whole team can see it<span class="caret" aria-hidden="true"></span></h1>
+    </div>
+    <div class="tools">
+      <i class="fa-light fa-image"></i><i class="fa-light fa-chart-simple"></i><i class="fa-light fa-calendar"></i><i class="fa-light fa-at"></i>
+      <span class="chip"><i class="fa-duotone fa-solid fa-hands-clapping"></i>Kudos</span>
+      <span class="chip slate">customer-first</span>
+      <span class="sp"></span>
+      <a class="btn btn-primary btn-sm" href="#">Post</a>
+    </div>
+  </div>
+  <div class="under">
+    <p>TeamTango is the team wall for kudos, time off, events and a weekly pulse. It sits next to Slack or Teams and works the same on a phone.</p>
+    <form class="field" onsubmit="return false"><input class="input" type="email" placeholder="Work email" aria-label="Work email"><button class="btn btn-primary">Join the waitlist</button></form>
+  </div>
+</div></section>
+
+<section class="feed"><div class="wrap">
+
+  <div class="row">
+    <article class="post kudos">
+      <div class="who"><div class="av">IC</div><div><b>Ioana Constantin</b><small>12 min ago</small></div></div>
+      <p class="body">Huge thanks to <span class="mention">@Paul Radu</span> for staying on the call with the Bucharest client until it was fixed. They wrote back to say it was the best support they've had.</p>
+      <div class="tagrow"><span class="chip"><i class="fa-duotone fa-solid fa-hands-clapping"></i>Kudos</span><span class="chip slate">customer-first</span><span class="chip green">+50 points</span></div>
+      <div class="react"><span class="on"><i class="fa-duotone fa-solid fa-heart"></i>14</span><span><i class="fa-light fa-thumbs-up"></i>6</span><span><i class="fa-light fa-comment"></i>3</span></div>
+    </article>
+    <div class="note">
+      <h2>Kudos stay on the wall, not in a chat scroll.</h2>
+      <p>Each one is tagged with a company value, kept on the person's profile, and each month the team nominates a winner for every value. Points and a rewards catalog are optional.</p>
+      <a href="feature-recognition-v2.html">How recognition works</a>
+    </div>
+  </div>
+
+  <div class="row">
+    <article class="post">
+      <div class="sys"><span class="ichip"><i class="fa-duotone fa-solid fa-umbrella-beach"></i></span><div><b style="color:var(--slate-800)">Ana Dumitrescu is off from Dec 23 to Jan 2</b><div class="small muted">Approved by Mihai · 6 working days</div></div></div>
+      <div class="mini-cal">
+        <span>Mon 22</span><span class="off">Tue 23</span><span class="off">Wed 24</span><span class="hol">Thu 25</span><span class="hol">Fri 26</span><span>Sat 27</span><span>Sun 28</span>
+      </div>
+    </article>
+    <div class="note">
+      <h2>Time off without the spreadsheet.</h2>
+      <p>People request leave from their phone, managers approve from the notification, and each person's public holidays come from their own country.</p>
+      <a href="#">How time off works</a>
+    </div>
+  </div>
+
+  <div class="row">
+    <article class="post">
+      <div class="who"><span class="ichip"><i class="fa-duotone fa-solid fa-heart-pulse"></i></span><b>Team Pulse</b><span class="chip" style="margin-left:auto"><i class="fa-light fa-fire"></i>8 weeks in a row</span></div>
+      <h3 class="h3" style="margin-top:1rem">This week, work felt more like…</h3>
+      <div class="pulse-track"><b style="left:68%"></b></div>
+      <div class="pulse-ends"><span>ticking boxes</span><span>meaningful stuff</span></div>
+      <p class="small muted" style="margin-top:.75rem"><i class="fa-light fa-lock"></i> Anonymous. Your manager sees the team's trend, not your answer.</p>
+    </article>
+    <div class="note">
+      <h2>One question a week instead of a yearly survey.</h2>
+      <p>It takes five seconds on the wall. Managers see the trend over weeks and notice a dip before it turns into a resignation.</p>
+      <a href="#">How Team Pulse works</a>
+    </div>
+  </div>
+
+  <div class="row">
+    <article class="post">
+      <div class="who"><div class="av g">RI</div><div><b>Radu Ionescu</b><small>created an event</small></div></div>
+      <div class="event"><div class="date"><small>DEC</small><b>19</b></div><div><b style="color:var(--slate-800)">Friday demo day</b><div class="small muted">3:00 – 4:30 PM · Main room and Meet</div></div></div>
+      <div class="rsvp"><div class="stack"><span class="av sm">AD</span><span class="av sm g">PR</span><span class="av sm m">IC</span><span class="av sm s">+17</span></div><span class="btn btn-outline btn-sm"><i class="fa-duotone fa-solid fa-circle-check" style="color:var(--green-500)"></i>Going</span></div>
+    </article>
+    <div class="note">
+      <h2>Events people actually show up to.</h2>
+      <p>RSVPs, reminders and a gift fund for birthdays or farewells, all on the same wall.</p>
+      <a href="#">How events work</a>
+    </div>
+  </div>
+
+  <div class="row">
+    <article class="post">
+      <div class="who"><div class="av m">EP</div><div><b>Elena Popa</b><small>asked the team</small></div></div>
+      <p class="body">Where should the January offsite be?</p>
+      <div class="pollopt mine"><i class="bar" style="width:58%"></i><span>Brașov</span><span>58%</span></div>
+      <div class="pollopt"><i class="bar" style="width:30%"></i><span>Sinaia</span><span>30%</span></div>
+      <div class="pollopt"><i class="bar" style="width:12%"></i><span>Stay in Bucharest</span><span>12%</span></div>
+    </article>
+    <div class="note">
+      <h2>Polls, announcements and wins in one place.</h2>
+      <p>The wall replaces the #general channel nobody reads. Posts are sorted into highlights, kudos and challenges so the important ones don't get buried.</p>
+      <a href="#">How the team wall works</a>
+    </div>
+  </div>
+
+</div></section>
+
+<section class="where"><div class="wrap grid">
+  <div>
+    <h2 class="h2">It doesn't replace your chat.</h2>
+    <p>Kudos and announcements are mirrored to the channel you choose, so people who live in Slack still see them. The wall is where they stay.</p>
+    <ul><li><i class="fa-brands fa-slack"></i>Slack</li><li><i class="fa-brands fa-microsoft"></i>Teams</li><li><i class="fa-light fa-comments"></i>Mattermost</li></ul>
+  </div>
+  <div class="shot"><img src="img/dashboard.webp" alt="The TeamTango dashboard with the team wall, Team Pulse and the schedule"></div>
+</div></section>
+
+<footer class="footer"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="#"><img src="img/logo.png" alt=""><span>TeamTango</span></a><p style="margin-top:12px;max-width:260px">The team wall for kudos, time off, events and a weekly pulse.</p></div>
+    <div><h4>Product</h4><ul><li><a href="#">Recognition</a></li><li><a href="#">Time off</a></li><li><a href="#">Team Pulse</a></li><li><a href="#">Insights</a></li></ul></div>
+    <div><h4>Solutions</h4><ul><li><a href="#">HR</a></li><li><a href="#">Managers</a></li><li><a href="#">Remote teams</a></li></ul></div>
+    <div><h4>Compare</h4><ul><li><a href="#">TeamTango or Workvivo</a></li><li><a href="#">TeamTango or Slack alone</a></li></ul></div>
+    <div><h4>Resources</h4><ul><li><a href="tour.html">Product tour</a></li><li><a href="#">Changelog</a></li><li><a href="#">Public holidays</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 TeamTango</span><span><a href="#">Privacy</a> &nbsp; <a href="#">Terms</a></span></div>
+</div></footer>
+<script src="ds.js"></script>
+</body>
+</html>
