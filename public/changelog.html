@@ -122,18 +122,8 @@
 
         .timeline { position: relative; }
         .entry {
-            display: grid;
-            grid-template-columns: 7.5rem 1fr;
-            gap: 1.25rem;
-            margin-bottom: 1.75rem;
+            margin-bottom: 1.25rem;
             animation: fadeInUp 0.5s ease-out both;
-        }
-        .entry-date {
-            font-size: 0.8125rem;
-            font-weight: 500;
-            color: var(--slate-400);
-            padding-top: 1.5rem;
-            text-align: right;
         }
         .entry-card {
             background-color: white;
@@ -151,11 +141,9 @@
             font-weight: 500;
             margin-bottom: 0.625rem;
         }
-        .tag.feature { background-color: var(--green-100); color: var(--green-700); }
-        .tag.improvement { background-color: var(--orange-100); color: var(--orange-700); }
-        .tag.design { background-color: var(--magenta-100); color: var(--magenta-500); }
+        .tag.day { background-color: var(--green-100); color: var(--green-700); }
         .entry-card h2 { font-size: 1.0625rem; font-weight: 600; margin-bottom: 0.375rem; }
-        .entry-card p { font-size: 0.9023rem; color: var(--slate-600); line-height: 1.6; }
+        .entry-card p { font-size: 0.9023rem; color: var(--slate-800); line-height: 1.6; }
         .entry-card ul { font-size: 0.9023rem; color: var(--slate-600); line-height: 1.6; padding-left: 1.125rem; margin-top: 0.375rem; }
         .entry-card li + li { margin-top: 0.25rem; }
         .tag.summary { background-color: var(--slate-200); color: var(--slate-600); }
@@ -174,8 +162,7 @@
 
         @media (max-width: 640px) {
             .header h1 { font-size: 1.875rem; }
-            .entry { grid-template-columns: 1fr; gap: 0.375rem; }
-            .entry-date { text-align: left; padding-top: 0; }
+            .entry-card { padding: 1.25rem; }
         }
         @keyframes fadeInUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
         @media (prefers-reduced-motion: reduce) {
@@ -195,180 +182,70 @@
 
         <header class="header">
             <h1>Changelog</h1>
-            <p>What we've shipped, when. The forward-looking view lives on the <a href="/roadmap">roadmap</a>.</p>
+            <p>What we've shipped, when: this week day by day, everything earlier month by month.</p>
             <a class="rss-link" href="/feed.xml"><i class="fa-solid fa-rss" aria-hidden="true"></i> Subscribe via RSS</a>
         </header>
 
         <section class="timeline" aria-label="Release history">
-            <article class="entry" id="2026-12-19-group-cards">
-                <div class="entry-date">Dec 19, 2026</div>
+            <h2 class="archive-heading" id="this-week">This week &middot; W51 (Dec 14&ndash;20, 2026)</h2>
+
+            <article class="entry" id="2026-12-19">
                 <div class="entry-card">
-                    <span class="tag feature">Feature</span>
-                    <h2>Group cards</h2>
-                    <p>Colleagues sign one card together for a teammate: an anniversary, a farewell, a new baby, a wedding, get well soon or a simple thank you. The card stays hidden from the person it's for until its delivery date, then lands on the wall, or reaches them privately if you'd rather keep it between the signers.</p>
+                    <span class="tag day"><time datetime="2026-12-19">Saturday</time></span>
+                    <h2>December 19, 2026</h2>
+                    <p>Culture rituals arrive: group cards, clubs, values awards, team rituals, welcome week and manager moments, plus kudos rewards and Google sign-in.</p>
+                    <ul>
+                        <li><strong>Group cards.</strong> Colleagues sign one card together for a teammate: an anniversary, a farewell, a new baby, a wedding, get well soon or a simple thank you. It stays hidden from the person it's for until its delivery date, then lands on the wall, or reaches them privately if the signers prefer.</li>
+                        <li><strong>Clubs.</strong> Opt-in interest groups anyone can start or join. Each club has its own wall and hosts its own events, and profiles show the clubs a person belongs to.</li>
+                        <li><strong>Values awards.</strong> Each month, admins open nominations for your company values and anyone can nominate a colleague in one sentence. Nominations stay private until the award is announced; the winner's post carries every nomination they received, and a badge goes on their profile.</li>
+                        <li><strong>Team rituals.</strong> Team admins can switch on a weekly prompt thread, like "Friday wins", and coffee pairing that matches people from different teams for a 15-minute chat every other week. Nobody gets more than one ritual nudge a week, and any ritual can be skipped.</li>
+                        <li><strong>Welcome week.</strong> New joiners can introduce themselves with three optional questions, and their welcome post shows their role, manager and intro with a "Say hi" button. A buddy can be picked for them, and short check-ins on day 7 and day 30 go to their manager only.</li>
+                        <li><strong>Manager moments.</strong> Every Monday, managers get a "Your team this week" card and one email: a short list of people worth a moment of attention, each with a reason and a suggested action.</li>
+                        <li><strong>Kudos rewards.</strong> An optional points system: admins set a monthly allowance, people add points when they give kudos, and points can be redeemed from a rewards catalog or turned into a gift fund contribution. It stays off until an admin switches it on.</li>
+                        <li><strong>Sign in with Google</strong>, no separate password needed, and every email TeamTango sends, from invitations to the weekly digest, now shares one warm, card-style design.</li>
+                    </ul>
                 </div>
             </article>
 
-            <article class="entry" id="2026-12-19-clubs">
-                <div class="entry-date">Dec 19, 2026</div>
+            <article class="entry" id="2026-12-18">
                 <div class="entry-card">
-                    <span class="tag feature">Feature</span>
-                    <h2>Clubs</h2>
-                    <p>Opt-in interest groups for the things people share outside work. Anyone can start a club or join one. Each club has its own wall and hosts its own events, and profiles show the clubs a person belongs to.</p>
-                </div>
-            </article>
-
-            <article class="entry" id="2026-12-19-values-awards">
-                <div class="entry-date">Dec 19, 2026</div>
-                <div class="entry-card">
-                    <span class="tag feature">Feature</span>
-                    <h2>Values awards</h2>
-                    <p>Each month, admins open nominations for your company values. Anyone can nominate a colleague in one sentence, and nominations stay private until the award is announced. The winner's post on the wall carries every nomination they received, and a badge goes on their profile.</p>
-                </div>
-            </article>
-
-            <article class="entry" id="2026-12-19-team-rituals">
-                <div class="entry-date">Dec 19, 2026</div>
-                <div class="entry-card">
-                    <span class="tag feature">Feature</span>
-                    <h2>Team rituals</h2>
-                    <p>Team admins can switch on two rituals. A weekly prompt thread, like "Friday wins", gives the team one place to share. Coffee pairing matches people from different teams for a 15-minute chat every other week. Nobody gets more than one ritual nudge a week, and any ritual can be skipped.</p>
-                </div>
-            </article>
-
-            <article class="entry" id="2026-12-19-welcome-week">
-                <div class="entry-date">Dec 19, 2026</div>
-                <div class="entry-card">
-                    <span class="tag feature">Feature</span>
-                    <h2>Welcome week for new joiners</h2>
-                    <p>New joiners can introduce themselves with three optional questions. Their welcome post shows a card with their role, manager and intro, plus a "Say hi" button. A buddy can be picked for them, and short check-ins on day 7 and day 30 go to their manager only.</p>
-                </div>
-            </article>
-
-            <article class="entry" id="2026-12-19-manager-moments">
-                <div class="entry-date">Dec 19, 2026</div>
-                <div class="entry-card">
-                    <span class="tag feature">Feature</span>
-                    <h2>Manager moments</h2>
-                    <p>Every Monday, managers get a "Your team this week" card on the wall and one email: a short list of people on their team worth a moment of attention this week, each with a reason and a suggested action.</p>
-                </div>
-            </article>
-
-            <article class="entry" id="2026-12-19-kudos-rewards">
-                <div class="entry-date">Dec 19, 2026</div>
-                <div class="entry-card">
-                    <span class="tag feature">Feature</span>
-                    <h2>Kudos rewards</h2>
-                    <p>An optional points system for kudos. Admins set a monthly allowance, people add points when they give kudos, and points can be redeemed from a rewards catalog or turned into a gift fund contribution. It stays off until an admin switches it on.</p>
-                </div>
-            </article>
-
-            <article class="entry" id="2026-12-19-google-sign-in">
-                <div class="entry-date">Dec 19, 2026</div>
-                <div class="entry-card">
-                    <span class="tag feature">Feature</span>
-                    <h2>Sign in with Google</h2>
-                    <p>Sign up and log in with your Google account, no separate password needed.</p>
-                </div>
-            </article>
-
-            <article class="entry" id="2026-12-19-email-design">
-                <div class="entry-date">Dec 19, 2026</div>
-                <div class="entry-card">
-                    <span class="tag design">Design</span>
-                    <h2>Redesigned emails</h2>
-                    <p>Every email TeamTango sends, from invitations to the weekly digest, now shares one warm, card-style design.</p>
-                </div>
-            </article>
-
-            <article class="entry" id="2026-12-18-polls">
-                <div class="entry-date">Dec 18, 2026</div>
-                <div class="entry-card">
-                    <span class="tag feature">Feature</span>
-                    <h2>Polls on the wall</h2>
-                    <p>Ask the team a question with two to six options, allow more than one answer if you like, set a closing date, and watch the results come in live.</p>
-                </div>
-            </article>
-
-            <article class="entry" id="2026-12-18-global-search">
-                <div class="entry-date">Dec 18, 2026</div>
-                <div class="entry-card">
-                    <span class="tag feature">Feature</span>
-                    <h2>Global search</h2>
-                    <p>Press Cmd+K to search posts, people, comments and events from one box.</p>
-                </div>
-            </article>
-
-            <article class="entry" id="2026-12-18-values-recognition-history">
-                <div class="entry-date">Dec 18, 2026</div>
-                <div class="entry-card">
-                    <span class="tag feature">Feature</span>
-                    <h2>Company values and recognition history</h2>
-                    <p>Tag kudos with one of your company values, like #ownership or #customer-first. Every profile now shows the recognition that person has received.</p>
-                </div>
-            </article>
-
-            <article class="entry" id="2026-12-18-org-chart">
-                <div class="entry-date">Dec 18, 2026</div>
-                <div class="entry-card">
-                    <span class="tag feature">Feature</span>
-                    <h2>Org chart</h2>
-                    <p>See who reports to whom as an outline, as a chart, or focused on one person and their team. Profiles now show each person's manager.</p>
-                </div>
-            </article>
-
-            <article class="entry" id="2026-12-18-push-notifications">
-                <div class="entry-date">Dec 18, 2026</div>
-                <div class="entry-card">
-                    <span class="tag feature">Feature</span>
-                    <h2>Push notifications</h2>
-                    <p>Get kudos, mentions and time-off updates as push notifications on your phone or desktop, even when TeamTango isn't open.</p>
-                </div>
-            </article>
-
-            <article class="entry" id="2026-12-18-account-data">
-                <div class="entry-date">Dec 18, 2026</div>
-                <div class="entry-card">
-                    <span class="tag feature">Feature</span>
-                    <h2>Delete your account and download your data</h2>
-                    <p>Download a copy of your data, or delete your account, yourself from settings.</p>
-                </div>
-            </article>
-
-            <article class="entry" id="2026-12-18-setup-and-branding">
-                <div class="entry-date">Dec 18, 2026</div>
-                <div class="entry-card">
-                    <span class="tag improvement">Improvement</span>
-                    <h2>Smoother setup and workspace branding</h2>
-                    <p>New workspaces can switch on birthday, anniversary, new-joiner and weekly-digest automations right in setup, and new members get an optional profile photo step. Workspaces can add a description and upload a logo. Your calendar feed now covers every workspace you belong to, and Automations, Integrations and Help are one click away in the sidebar.</p>
-                </div>
-            </article>
-
-            <article class="entry" id="2026-10-16-sharing-reminders-admin">
-                <div class="entry-date">Oct 16, 2026</div>
-                <div class="entry-card">
-                    <span class="tag feature">Feature</span>
-                    <h2>Sharing, reminders, a calendar feed and admin controls</h2>
-                    <p>Posts get shareable links, comments support @mentions, and everyone following a thread hears about new replies. The dashboard adds "Upcoming celebrations" and "Out this week", profiles and the People list get a "Give kudos" button, and events send reminders. Subscribe to your time off and events from the calendar app you already use. You can change your password and sign out of every device, and admins can deactivate and reactivate members, transfer ownership, and review an audit log. On phones, TeamTango has a bottom tab bar and can be installed like an app.</p>
-                </div>
-            </article>
-
-            <article class="entry" id="2026-10-16-fixes-time-off-insights-profiles">
-                <div class="entry-date">Oct 16, 2026</div>
-                <div class="entry-card">
-                    <span class="tag improvement">Improvement</span>
-                    <h2>Fixes across time off, Insights and profiles</h2>
-                    <p>Time off that spans two months now shows in both on the team calendar, and time-off dates load reliably on the calendar and request lists. Insights ranks Top Contributors by the same engagement score shown next to each person, and "Challenge" is now the one name for challenge posts everywhere. Profiles show department and location separately, each with its own icon. On phones, the post composer's toolbar fits the screen and event attendee avatars no longer cut off each other's initials.</p>
+                    <span class="tag day"><time datetime="2026-12-18">Friday</time></span>
+                    <h2>December 18, 2026</h2>
+                    <p>Polls, global search, an org chart, company values on kudos, push notifications and self-serve account controls.</p>
+                    <ul>
+                        <li><strong>Polls on the wall</strong> with two to six options, optional multiple answers, a closing date and live results.</li>
+                        <li><strong>Global search.</strong> Press Cmd+K to search posts, people, comments and events from one box.</li>
+                        <li><strong>Company values and recognition history.</strong> Tag kudos with a value like #ownership or #customer-first, and every profile shows the recognition that person has received.</li>
+                        <li><strong>Org chart.</strong> See who reports to whom as an outline, as a chart, or focused on one person and their team. Profiles show each person's manager.</li>
+                        <li><strong>Push notifications</strong> for kudos, mentions and time-off updates on your phone or desktop, even when TeamTango isn't open.</li>
+                        <li><strong>Your account, your data.</strong> Download a copy of your data, or delete your account, yourself from settings.</li>
+                        <li><strong>Smoother setup and workspace branding.</strong> New workspaces can switch on birthday, anniversary, new-joiner and weekly-digest automations during setup, and new members get an optional profile photo step. Workspaces can add a description and a logo, your calendar feed covers every workspace you belong to, and Automations, Integrations and Help are one click away in the sidebar.</li>
+                    </ul>
                 </div>
             </article>
 
             <h2 class="archive-heading">Earlier, month by month</h2>
 
-            <article class="entry" id="2026-08">
-                <div class="entry-date">August 2026</div>
+            <article class="entry" id="2026-10">
                 <div class="entry-card">
                     <span class="tag summary">Monthly summary</span>
-                    <h2>Gift funds stay a surprise</h2>
+                    <h2>October 2026</h2>
+                    <p>Sharing, reminders, a calendar feed, admin controls and a round of fixes.</p>
+                    <ul>
+                        <li>Posts get shareable links, comments support @mentions, and everyone following a thread hears about new replies.</li>
+                        <li>The dashboard adds "Upcoming celebrations" and "Out this week", profiles and the People list get a "Give kudos" button, and events send reminders.</li>
+                        <li>Subscribe to your time off and events from the calendar app you already use. You can change your password and sign out of every device.</li>
+                        <li>Admins can deactivate and reactivate members, transfer ownership and review an audit log. On phones, TeamTango has a bottom tab bar and can be installed like an app.</li>
+                        <li>Fixes: time off spanning two months shows in both on the team calendar and its dates load reliably; Insights ranks Top Contributors by the engagement score shown next to each person; "Challenge" is the one name for challenge posts; profiles show department and location separately; the post composer's toolbar and event attendee avatars fit on phones.</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="entry" id="2026-08">
+                <div class="entry-card">
+                    <span class="tag summary">Monthly summary</span>
+                    <h2>August 2026</h2>
+                    <p>Gift funds stay a surprise.</p>
                     <ul>
                         <li>A gift fund is invisible to the person it's for, wherever it would otherwise show up.</li>
                         <li>Your own birthday is left out of the upcoming-birthdays lists you see.</li>
@@ -377,10 +254,10 @@
             </article>
 
             <article class="entry" id="2026-07">
-                <div class="entry-date">July 2026</div>
                 <div class="entry-card">
                     <span class="tag summary">Monthly summary</span>
-                    <h2>Mattermost and instant workspaces</h2>
+                    <h2>July 2026</h2>
+                    <p>Mattermost and instant workspaces.</p>
                     <ul>
                         <li>Mattermost joins Slack and Microsoft Teams as a chat destination for wall activity.</li>
                         <li>Signing up creates your workspace straight away, with a two-step setup: name it, invite your team.</li>
@@ -390,10 +267,10 @@
             </article>
 
             <article class="entry" id="2026-06">
-                <div class="entry-date">June 2026</div>
                 <div class="entry-card">
                     <span class="tag summary">Monthly summary</span>
-                    <h2>Automations, integrations and a live feed</h2>
+                    <h2>June 2026</h2>
+                    <p>Automations, integrations and a live feed.</p>
                     <ul>
                         <li>Automations post birthdays, work anniversaries and new joiners to the wall and send a weekly digest email, each switched on by an admin.</li>
                         <li>Slack and Microsoft Teams channels, plus signed webhooks with automatic retries.</li>
@@ -406,33 +283,37 @@
             </article>
 
             <article class="entry" id="2026-05">
-                <div class="entry-date">May 2026</div>
                 <div class="entry-card">
                     <span class="tag summary">Monthly summary</span>
-                    <h2>Time off and People, rebuilt</h2>
+                    <h2>May 2026</h2>
+                    <p>Time off and People, rebuilt.</p>
                     <ul>
-                        <li>Working-day-aware time off with public holidays for 250+ countries, per-person schedules, half days, and allowances with live balances.</li>
-                        <li>One searchable People directory with multi-select filters, bulk actions and invitation management.</li>
+                        <li>Working-day-aware time off with public holidays for 250+ countries and per-person schedules.</li>
+                        <li>Half days, and allowances with live balances.</li>
+                        <li>One searchable People directory with multi-select filters.</li>
+                        <li>Bulk actions and invitation management in People.</li>
                     </ul>
                 </div>
             </article>
 
             <article class="entry" id="2026-04">
-                <div class="entry-date">April 2026</div>
                 <div class="entry-card">
                     <span class="tag summary">Monthly summary</span>
-                    <h2>New design system</h2>
+                    <h2>April 2026</h2>
+                    <p>A new design system.</p>
                     <ul>
-                        <li>Refreshed typography and a softer palette, a redesigned dashboard, stat cards with inline charts, and a reworked reactions row.</li>
+                        <li>Refreshed typography and a softer palette.</li>
+                        <li>A redesigned dashboard with stat cards and inline charts.</li>
+                        <li>A reworked reactions row.</li>
                     </ul>
                 </div>
             </article>
 
             <article class="entry" id="2025-12">
-                <div class="entry-date">December 2025</div>
                 <div class="entry-card">
                     <span class="tag summary">Monthly summary</span>
-                    <h2>Post editing and celebrations</h2>
+                    <h2>December 2025</h2>
+                    <p>Post editing and celebrations.</p>
                     <ul>
                         <li>Edit or delete your posts after publishing.</li>
                         <li>A Celebrate post type, with birthday tracking for teammates.</li>
@@ -441,10 +322,10 @@
             </article>
 
             <article class="entry" id="2025-10">
-                <div class="entry-date">October 2025</div>
                 <div class="entry-card">
                     <span class="tag summary">Monthly summary</span>
-                    <h2>The waitlist opens</h2>
+                    <h2>October 2025</h2>
+                    <p>The waitlist opens.</p>
                     <ul>
                         <li>The waitlist goes live at teamtango.io.</li>
                         <li>The first version of time off: request leave, get it approved, and see who's available.</li>
@@ -461,7 +342,7 @@
         </section>
 
         <footer>
-            <p><a href="/">Home</a> &middot; <a href="/roadmap">Roadmap</a> &middot; <a href="/changelog">Changelog</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a></p>
+            <p><a href="/">Home</a> &middot;<a href="/changelog">Changelog</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a></p>
             <p>&copy; 2026 TeamTango. All rights reserved.</p>
         </footer>
     </div>
