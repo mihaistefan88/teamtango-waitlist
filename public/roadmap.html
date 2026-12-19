@@ -303,6 +303,35 @@
             line-height: 1.55;
         }
 
+        .feature-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.375rem;
+            margin-top: 0.625rem;
+        }
+
+        .feature-list li {
+            font-size: 0.75rem;
+            font-weight: 500;
+            color: var(--slate-600);
+            background-color: var(--slate-100);
+            border-radius: 999px;
+            padding: 0.125rem 0.5rem;
+            line-height: 1.5;
+        }
+
+        .section-more {
+            margin-top: 1rem;
+            font-size: 0.875rem;
+            color: var(--slate-500);
+        }
+
+        .section-more a {
+            color: var(--orange-700);
+            font-weight: 600;
+        }
+
         /* Planned cards are slightly muted */
         .section.planned-section .card { opacity: 0.85; }
 
@@ -384,181 +413,101 @@
             </div>
             <div class="cards">
                 <article class="card">
-                    <div class="card-icon orange" aria-hidden="true"><i class="fa-solid fa-sparkles"></i></div>
-                    <div>
-                        <h3>Team Wall</h3>
-                        <p>A social feed for highlights, kudos, challenges, and celebrations, with reactions and comments</p>
-                    </div>
-                </article>
-                <article class="card">
                     <div class="card-icon green" aria-hidden="true"><i class="fa-solid fa-hands-clapping"></i></div>
                     <div>
-                        <h3>Kudos &amp; Recognition</h3>
-                        <p>Peer-to-peer appreciation with @mentions and emoji reactions that stay visible, tagged with your company values, and kept on every profile as a recognition history</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon orange" aria-hidden="true"><i class="fa-solid fa-trophy"></i></div>
-                    <div>
-                        <h3>Kudos Rewards</h3>
-                        <p>Optional points with kudos and a monthly allowance, redeemable from a rewards catalog or towards a gift fund</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon magenta" aria-hidden="true"><i class="fa-solid fa-medal"></i></div>
-                    <div>
-                        <h3>Values Awards</h3>
-                        <p>Monthly peer nominations for each company value, with the winner celebrated on the wall and a badge on their profile</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon green" aria-hidden="true"><i class="fa-solid fa-envelope-open-text"></i></div>
-                    <div>
-                        <h3>Group Cards</h3>
-                        <p>Colleagues sign one card together, kept hidden from the person it's for until the day it's delivered</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon orange" aria-hidden="true"><i class="fa-solid fa-square-poll-vertical"></i></div>
-                    <div>
-                        <h3>Polls</h3>
-                        <p>Ask the team a question right on the wall and watch the results come in live</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon slate" aria-hidden="true"><i class="fa-solid fa-magnifying-glass"></i></div>
-                    <div>
-                        <h3>Global Search</h3>
-                        <p>Find any post, person, comment, or event from one search box</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon magenta" aria-hidden="true"><i class="fa-solid fa-calendar-star"></i></div>
-                    <div>
-                        <h3>Events</h3>
-                        <p>Create team events, RSVP, see who's going, and follow what's happening now</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon green" aria-hidden="true"><i class="fa-solid fa-gift"></i></div>
-                    <div>
-                        <h3>Gift Funds</h3>
-                        <p>Pool pledges for birthdays, farewells, and milestones, kept hidden from the person they're for. The money itself is collected outside TeamTango</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon orange" aria-hidden="true"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
-                    <div>
-                        <h3>AI Smart Post Categorization</h3>
-                        <p>Write naturally — TeamTango suggests whether it's a highlight, kudos, or challenge</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon magenta" aria-hidden="true"><i class="fa-solid fa-bolt"></i></div>
-                    <div>
-                        <h3>Real-Time Feed</h3>
-                        <p>New posts, reactions, and comments appear instantly for everyone — no refresh needed</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon green" aria-hidden="true"><i class="fa-solid fa-chart-line"></i></div>
-                    <div>
-                        <h3>Team Insights</h3>
-                        <p>Engagement and participation with week-over-week trends, reaction and post-type breakdowns, an activity timeline, and top contributors</p>
+                        <h3>Recognition &amp; Rewards</h3>
+                        <p>Peer kudos tied to your company values, with optional points people can spend</p>
+                        <ul class="feature-list">
+                            <li>Kudos &amp; @mentions</li>
+                            <li>Company values</li>
+                            <li>Recognition history</li>
+                            <li>Kudos rewards</li>
+                            <li>Values awards</li>
+                            <li>Group cards</li>
+                            <li>Gift funds</li>
+                        </ul>
                     </div>
                 </article>
                 <article class="card">
                     <div class="card-icon magenta" aria-hidden="true"><i class="fa-solid fa-heart-pulse"></i></div>
                     <div>
-                        <h3>Team Pulse</h3>
-                        <p>Rotating check-in questions with anonymous results — no breakdown is shown until at least three people have answered</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon slate" aria-hidden="true"><i class="fa-solid fa-bell"></i></div>
-                    <div>
-                        <h3>Notifications</h3>
-                        <p>Live in-app and push notifications on phone and desktop, plus email for the things that matter, with per-person preferences</p>
+                        <h3>Engagement</h3>
+                        <p>Small, regular habits that keep a team connected and show how it's doing</p>
+                        <ul class="feature-list">
+                            <li>Polls</li>
+                            <li>Team pulse</li>
+                            <li>Team rituals</li>
+                            <li>Coffee pairing</li>
+                            <li>Clubs</li>
+                            <li>Welcome week</li>
+                            <li>Manager moments</li>
+                            <li>Team insights</li>
+                        </ul>
                     </div>
                 </article>
                 <article class="card">
                     <div class="card-icon orange" aria-hidden="true"><i class="fa-solid fa-umbrella-beach"></i></div>
                     <div>
-                        <h3>Time Off &amp; Holiday Planner</h3>
-                        <p>Requests and approvals, half-days, per-person allowances, public holidays for 250+ countries, a team calendar, and a feed for the calendar app you already use</p>
+                        <h3>People &amp; Time Off</h3>
+                        <p>Who's who, who reports to whom, and who's away</p>
+                        <ul class="feature-list">
+                            <li>Directory</li>
+                            <li>Departments &amp; teams</li>
+                            <li>Org chart</li>
+                            <li>Time-off requests &amp; approvals</li>
+                            <li>Public holidays, 250+ countries</li>
+                            <li>Team calendar &amp; calendar feed</li>
+                        </ul>
                     </div>
                 </article>
                 <article class="card">
-                    <div class="card-icon magenta" aria-hidden="true"><i class="fa-solid fa-users"></i></div>
+                    <div class="card-icon orange" aria-hidden="true"><i class="fa-solid fa-sparkles"></i></div>
                     <div>
-                        <h3>People &amp; Org Management</h3>
-                        <p>Departments, teams, roles, invitations, an org chart of who reports to whom, and a searchable directory with powerful filters</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon green" aria-hidden="true"><i class="fa-solid fa-hand-wave"></i></div>
-                    <div>
-                        <h3>Welcome Week</h3>
-                        <p>A welcome card and intro for new joiners, a buddy, and quiet check-ins with their manager on day 7 and day 30</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon orange" aria-hidden="true"><i class="fa-solid fa-user-tie"></i></div>
-                    <div>
-                        <h3>Manager Moments</h3>
-                        <p>A weekly "Your team this week" card and email that tells managers who on their team could use a word</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon magenta" aria-hidden="true"><i class="fa-solid fa-mug-hot"></i></div>
-                    <div>
-                        <h3>Team Rituals &amp; Clubs</h3>
-                        <p>A weekly prompt thread, coffee pairing across teams, and opt-in clubs with their own wall and events</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon slate" aria-hidden="true"><i class="fa-solid fa-building-user"></i></div>
-                    <div>
-                        <h3>Workspaces</h3>
-                        <p>Multi-workspace membership, your own logo and description, admin controls with an audit log, and a guided setup that gets your team invited in two steps</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon orange" aria-hidden="true"><i class="fa-solid fa-user-shield"></i></div>
-                    <div>
-                        <h3>Sign-In &amp; Account Controls</h3>
-                        <p>Sign in with Google, change your password, sign out of every device, download your data, or delete your account</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon slate" aria-hidden="true"><i class="fa-solid fa-mobile-screen"></i></div>
-                    <div>
-                        <h3>Works on Your Phone</h3>
-                        <p>A mobile layout with a bottom tab bar, installable on your home screen like an app</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-icon orange" aria-hidden="true"><i class="fa-solid fa-cake-candles"></i></div>
-                    <div>
-                        <h3>Celebrations &amp; Automations</h3>
-                        <p>Automatic posts for birthdays, work anniversaries, and new joiners, plus a weekly digest email — each one switched on by an admin</p>
+                        <h3>Communication</h3>
+                        <p>A live team wall and the notifications that bring people back to it</p>
+                        <ul class="feature-list">
+                            <li>Team wall</li>
+                            <li>Real-time feed</li>
+                            <li>AI post categories</li>
+                            <li>Events &amp; RSVPs</li>
+                            <li>Global search</li>
+                            <li>Birthday &amp; anniversary posts</li>
+                            <li>Push, in-app &amp; email notifications</li>
+                            <li>Weekly digest</li>
+                        </ul>
                     </div>
                 </article>
                 <article class="card">
                     <div class="card-icon slate" aria-hidden="true"><i class="fa-solid fa-plug"></i></div>
                     <div>
-                        <h3>Chat Integrations &amp; Webhooks</h3>
-                        <p>Send wall activity, celebrations, and time-off updates to a Slack, Microsoft Teams, or Mattermost channel, or to any service through signed webhooks</p>
+                        <h3>Integrations</h3>
+                        <p>Send wall activity, celebrations, and time-off updates where your team already chats</p>
+                        <ul class="feature-list">
+                            <li>Slack channels</li>
+                            <li>Microsoft Teams channels</li>
+                            <li>Mattermost</li>
+                            <li>Signed webhooks</li>
+                        </ul>
                     </div>
                 </article>
                 <article class="card">
-                    <div class="card-icon slate" aria-hidden="true"><i class="fa-solid fa-circle-question"></i></div>
+                    <div class="card-icon slate" aria-hidden="true"><i class="fa-solid fa-building-user"></i></div>
                     <div>
-                        <h3>In-App Help</h3>
-                        <p>Getting-started guides, answers to common questions, and keyboard shortcuts</p>
+                        <h3>Platform</h3>
+                        <p>Workspaces, sign-in, and account controls, on desktop and phone</p>
+                        <ul class="feature-list">
+                            <li>Multiple workspaces</li>
+                            <li>Branding &amp; guided setup</li>
+                            <li>Admin audit log</li>
+                            <li>Sign in with Google</li>
+                            <li>Download or delete your data</li>
+                            <li>Installable mobile app</li>
+                            <li>In-app help</li>
+                        </ul>
                     </div>
                 </article>
             </div>
+            <p class="section-more">The details of every release are on the <a href="/changelog">changelog</a>.</p>
         </section>
 
         <!-- In progress -->
@@ -572,14 +521,14 @@
                     <div class="card-icon orange" aria-hidden="true"><i class="fa-brands fa-slack"></i></div>
                     <div>
                         <h3>Give Kudos from Slack</h3>
-                        <p>Add TeamTango to Slack, type /kudos @name, and it posts straight to the team wall, so recognition happens where people already chat</p>
+                        <p>Type /kudos @name in Slack and it lands on the team wall</p>
                     </div>
                 </article>
                 <article class="card">
                     <div class="card-icon green" aria-hidden="true"><i class="fa-solid fa-door-open"></i></div>
                     <div>
                         <h3>Farewells &amp; Alumni</h3>
-                        <p>A proper send-off with a farewell card on someone's last day, a copy of their recognition history to take with them, and an opt-in alumni list to stay in touch</p>
+                        <p>A farewell card, recognition history to keep, and an opt-in alumni list</p>
                     </div>
                 </article>
             </div>
@@ -596,28 +545,28 @@
                     <div class="card-icon slate" aria-hidden="true"><i class="fa-brands fa-microsoft"></i></div>
                     <div>
                         <h3>Microsoft Teams App</h3>
-                        <p>Give kudos from Microsoft Teams with /kudos, the same way as in Slack</p>
+                        <p>Give kudos from Microsoft Teams with /kudos</p>
                     </div>
                 </article>
                 <article class="card">
                     <div class="card-icon slate" aria-hidden="true"><i class="fa-solid fa-award"></i></div>
                     <div>
                         <h3>Milestone Anniversaries</h3>
-                        <p>Big work anniversaries get a group card, a note from the manager, and a recap of the person's years on the team</p>
+                        <p>Big work anniversaries get a group card and a look back</p>
                     </div>
                 </article>
                 <article class="card">
                     <div class="card-icon slate" aria-hidden="true"><i class="fa-solid fa-heart"></i></div>
                     <div>
                         <h3>Life Events, Privately</h3>
-                        <p>Share a wedding, a new baby, or a new home with the people you choose, and a quiet period with no celebrations after a loss</p>
+                        <p>Share big news with the people you choose, or pause celebrations</p>
                     </div>
                 </article>
                 <article class="card">
                     <div class="card-icon slate" aria-hidden="true"><i class="fa-solid fa-tablet-screen-button"></i></div>
                     <div>
                         <h3>Frontline Kiosk</h3>
-                        <p>A shared tablet where staff without a company email or laptop can see and give kudos</p>
+                        <p>A shared tablet so staff without a laptop can give kudos</p>
                     </div>
                 </article>
                 <article class="card">
