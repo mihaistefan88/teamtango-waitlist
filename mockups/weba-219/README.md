@@ -6,6 +6,41 @@ Static mockups for the new teamtango.io. **Nothing here is deployed:** `deploy.s
 Serve the folder over `http://localhost` (for example `python3 -m http.server`), not `file://`: the
 Font Awesome Pro kit only loads on an allowed host.
 
+## Round 3 (2026-12-20): D refined, with SEOmonitor's site features
+
+Mihai picked **D, the team wall**, and asked to refine it and bring in features from
+SEOmonitor's marketing site. Round 3 keeps D's spine (the composer hero and the feed with
+explanations in the margin) and wraps it in a whole-site shell.
+
+| File | What it is |
+|---|---|
+| `d2-team-wall.html` | **The homepage.** See the section list below. |
+| `feature-kudos.html` | **Feature page on the same shell.** Feature page v2, plus a one-sentence definition under the hero, "More in Recognize" cards with "Explore …" links, and a closing sign-up. |
+| `site.js` | **Shared header, menus, mobile menu and footer.** The pages can't drift apart. Also drives the job-tab scrollspy, the carousel and the holidays lookup. Load it before `ds.js`. |
+| `previews/r3-*.png` | Renders at 1440 and 390: both pages, the Product and Compare menus open, and the mobile menu. |
+
+What came from SEOmonitor, and how it's expressed with the app's components:
+
+| SEOmonitor | D2 |
+|---|---|
+| Product mega-menu by job, each item with a one-line description | Product menu: Recognize / Plan / Understand / Connect, with the product tour beside it. Solutions, Compare and Resources menus too. Menus open on click and close on Escape or an outside click. On phones they become one sheet. |
+| Free tool link in the header | "Public holidays 2027" in the header, plus a working lookup block on the page (`#holidays`). |
+| Numbered sections 01–04 | The feed is grouped by the four jobs, with a sticky TabNavigation that follows the scroll. No "01/" markers. |
+| "Explore [feature] →" after every claim | Every margin note ends in an "Explore …" link to its feature page. |
+| Logo strip and G2 rating under the hero; testimonials after section 01 | Labelled placeholders in the same positions. No invented proof. |
+| "More to work with" paged carousel | Org chart, ⌘K search, insights, rituals, clubs and farewells, 3 per page. |
+| Compare-us flyout and "X or Y? We asked AI" | Compare menu, plus three buyer-question cards with a "Checked" date. |
+| FAQ on every page; pricing FAQ with category tabs | Tabbed FAQ: Product, Data and privacy, Getting started. FAQPage JSON-LD for the visible answers and a visible "Updated" date. |
+| Closing CTA with a soft secondary path | Closing card: email, "take the tour" or "write to us". |
+| Footer by product group, legal bar with Cookie settings and Sitemap | Footer columns Recognize / Plan / Understand / Connect / Learn. The legal bar adds Cookie settings, Sitemap and llms.txt. |
+| `?source=` on CTAs | Every sign-up link carries `?source=<page>` (`data-source` on `<body>`). |
+
+Left out on purpose: "01/" section numbers, checkmark lists, tile grids, logo walls and ratings
+(no customers yet), trial microcopy ("14 days, no card") and the pricing page (decision 3).
+Every feature named is merged in the app; the Slack app (PR #20, still open) isn't mentioned,
+and chat posting is described as channel webhooks (Slack, Teams, Mattermost), which is what ships.
+The 2027 holiday dates in the lookup are real, but only four countries are in the mockup.
+
 ## Round 2 (2026-12-20)
 
 Round 1 was rejected: it didn't respect the app's design system and read as a generic SaaS page.
