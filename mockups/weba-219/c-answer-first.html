@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variant C · Answer-first — TeamTango</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="mockup.css">
+<style>
+  body { background: #fff; }
+  .hero { padding: 64px 0 48px; border-bottom: 1px solid var(--slate-200); background: linear-gradient(#f8fcff, #fff); }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; }
+  .hero h1 { font-size: clamp(34px, 4.4vw, 54px); }
+  .tldr { margin-top: 24px; background: var(--orange-50); border: 1px solid var(--orange-200); border-radius: 16px; padding: 18px 20px; font-size: 16px; color: var(--slate-800); }
+  .tldr b { color: var(--orange-700); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; display: block; margin-bottom: 4px; }
+  .hero .ctas { display: flex; gap: 12px; margin-top: 24px; flex-wrap: wrap; }
+  .layout { display: grid; grid-template-columns: 240px 1fr; gap: 56px; padding: 56px 24px 80px; max-width: var(--max); margin: 0 auto; }
+  .toc { position: sticky; top: 92px; align-self: start; font-size: 14px; }
+  .toc p { font-weight: 700; margin-bottom: 10px; font-size: 13px; text-transform: uppercase; letter-spacing: .1em; color: var(--slate-500); }
+  .toc a { display: block; padding: 6px 0 6px 12px; border-left: 2px solid var(--slate-200); color: var(--slate-600); }
+  .toc a.on { border-color: var(--orange-400); color: var(--slate-900); font-weight: 600; }
+  .content > section { padding: 0 0 56px; }
+  .content h2 { font-size: 30px; margin-bottom: 14px; scroll-margin-top: 90px; }
+  .answer { font-size: 17px; color: var(--slate-700); max-width: 700px; }
+  .facts { width: 100%; border-collapse: collapse; font-size: 15px; margin-top: 8px; }
+  .facts th, .facts td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--slate-200); vertical-align: top; }
+  .facts th { width: 34%; color: var(--slate-500); font-weight: 500; }
+  .q { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; padding: 28px 0; border-top: 1px solid var(--slate-200); }
+  .q h3 { font-size: 19px; margin-bottom: 8px; }
+  .q p { color: var(--slate-600); font-size: 15px; }
+  .q a.more { display: inline-block; margin-top: 10px; color: var(--orange-500); font-weight: 600; font-size: 14px; }
+  .q img { border: 1px solid var(--slate-200); border-radius: 14px; }
+  table.cmp { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .cmp th, .cmp td { padding: 12px; border: 1px solid var(--slate-200); text-align: left; }
+  .cmp thead th { background: var(--slate-100); }
+  .cmp td:nth-child(2) { background: var(--orange-50); }
+  .roles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .roles .card { padding: 22px; }
+  .roles h3 { font-size: 17px; margin: 12px 0 6px; }
+  .roles p { font-size: 14px; color: var(--slate-600); }
+  .meta { font-size: 13px; color: var(--slate-500); display: flex; gap: 18px; flex-wrap: wrap; margin-top: 18px; }
+  .schema { background: var(--slate-900); color: #c8d3e3; border-radius: 14px; padding: 16px 18px; font: 12px/1.6 ui-monospace, monospace; overflow-x: auto; white-space: pre; }
+  @media (max-width: 860px) {
+    .hero .wrap, .q { grid-template-columns: 1fr; }
+    .layout { grid-template-columns: 1fr; padding: 40px 16px; }
+    .toc { display: none; }
+    .roles { grid-template-columns: 1fr; }
+    .cmp { font-size: 12px; } .cmp th, .cmp td { padding: 8px 6px; }
+  }
+</style>
+</head>
+<body>
+<div class="proposal-bar">WEBA-219 design proposal · <b>Variant C — Answer-first (SEO / GEO)</b> · not live <a href="index.html">all variants</a></div>
+
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="#"><img src="img/logo.png" alt="">TeamTango</a>
+  <ul><li>Features<span>▾</span></li><li>Use cases<span>▾</span></li><li>Compare<span>▾</span></li><li>Guides</li><li>Pricing</li><li>Changelog</li></ul>
+  <span class="spacer"></span>
+  <a class="signin" href="#">Sign in</a>
+  <a class="btn btn-primary" href="#">Join the waitlist</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">Employee engagement software</p>
+    <h1>Employee recognition, time off and pulse surveys for teams of 10 to 500</h1>
+    <div class="tldr"><b>In one sentence</b>TeamTango is an all-in-one team engagement platform: a team wall for kudos and celebrations, time-off management with approvals, anonymous weekly pulse check-ins and engagement insights, connected to Slack, Microsoft Teams and Mattermost.</div>
+    <div class="ctas"><a class="btn btn-primary" href="#">Join the waitlist</a><a class="btn btn-ghost" href="tour.html"><i class="fa-regular fa-circle-play"></i> Product tour</a></div>
+    <div class="meta"><span><i class="fa-regular fa-clock"></i> Updated Dec 20, 2026</span><span><i class="fa-solid fa-code-commit"></i> <a href="#" style="text-decoration:underline">Changelog</a>: 7 features shipped this week</span></div>
+  </div>
+  <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url">app.teamtango.io</span></div><img src="img/hero-app.webp" alt="TeamTango Team Wall"></div>
+</div></header>
+
+<div class="layout">
+  <aside class="toc">
+    <p>On this page</p>
+    <a class="on" href="#facts">Key facts</a><a href="#what">What it does</a><a href="#who">Who it's for</a><a href="#compare">How it compares</a><a href="#faq">FAQ</a><a href="#schema">Structured data</a>
+  </aside>
+  <div class="content">
+    <section id="facts">
+      <h2>TeamTango at a glance</h2>
+      <table class="facts">
+        <tr><th>Category</th><td>Employee engagement / employee recognition platform with built-in PTO management</td></tr>
+        <tr><th>Best for</th><td>Remote, hybrid and in-office teams of roughly 10–500 people</td></tr>
+        <tr><th>Core modules</th><td>Team wall, kudos with company values, rewards, celebrations, time off, Team Pulse, insights, events, gift funds, polls, org chart</td></tr>
+        <tr><th>Integrations</th><td>Slack, Microsoft Teams, Mattermost, Google sign-in, ICS calendar feed, signed webhooks</td></tr>
+        <tr><th>Platforms</th><td>Web; installable on iOS and Android as a progressive web app, with push notifications</td></tr>
+        <tr><th>Data controls</th><td>Self-serve export and account deletion; admin audit log</td></tr>
+        <tr><th>Pricing</th><td><span class="ph-note">DECISION NEEDED</span> Free during early access; pricing published before launch</td></tr>
+        <tr><th>Status</th><td>Early access (waitlist)</td></tr>
+      </table>
+    </section>
+
+    <section id="what">
+      <h2>What can you do with TeamTango?</h2>
+      <p class="answer">Five jobs cover most of what teams use it for. Each answer below is written to be quoted on its own, and links to a full feature page.</p>
+      <div class="q"><div><h3>How do I recognize employees publicly?</h3><p>Post a kudos on the team wall, @mention the person and tag a company value such as #ownership. It stays on their profile, counts toward Insights and is mirrored to your chat channel. Optional points can be redeemed from a rewards catalog.</p><a class="more" href="feature-recognition.html">Employee recognition →</a></div><img src="img/clean-recognition.webp" alt="Kudos posts with company values"></div>
+      <div class="q"><div><h3>How do I track employee time off?</h3><p>Employees request leave; managers approve from a notification. Balances are tracked per leave type, half days are supported, and public holidays for 250+ countries are applied per person. Everyone can subscribe to the team calendar.</p><a class="more" href="#">Time-off tracking →</a></div><img src="img/clean-time-off.webp" alt="Team time-off calendar"></div>
+      <div class="q"><div><h3>How do I run anonymous pulse surveys?</h3><p>Team Pulse asks one rotating question a week. Answers are never shown per person, and results stay hidden until at least three people have answered.</p><a class="more" href="#">Pulse surveys →</a></div><img src="img/clean-pulse.webp" alt="Team Pulse results"></div>
+      <div class="q"><div><h3>How do I automate birthday and anniversary announcements?</h3><p>Switch on celebrations once. Birthdays, work anniversaries and new joiners are posted to the wall automatically, with optional group cards and gift funds hidden from the person they're for.</p><a class="more" href="#">Automated celebrations →</a></div><img src="img/events.webp" alt="Events and celebrations"></div>
+      <div class="q"><div><h3>How do I measure team engagement?</h3><p>Insights tracks kudos sent, posts, engagements and participation rate week over week, plus reaction breakdowns and top contributors.</p><a class="more" href="#">Engagement analytics →</a></div><img src="img/clean-insights.webp" alt="Insights dashboard"></div>
+    </section>
+
+    <section id="who">
+      <h2>Who is TeamTango for?</h2>
+      <div class="roles">
+        <div class="card"><span class="icon o"><i class="fa-solid fa-people-group"></i></span><h3>HR &amp; people ops</h3><p>Replace the leave spreadsheet and the birthday calendar, and report engagement.</p></div>
+        <div class="card"><span class="icon g"><i class="fa-solid fa-user-tie"></i></span><h3>Managers</h3><p>A Monday list of who needs attention, plus an anonymous read on the team.</p></div>
+        <div class="card"><span class="icon b"><i class="fa-solid fa-laptop-house"></i></span><h3>Remote &amp; hybrid teams</h3><p>Rituals, clubs and coffee pairing for people who never share a kitchen.</p></div>
+      </div>
+    </section>
+
+    <section id="compare">
+      <h2>How does TeamTango compare?</h2>
+      <table class="cmp">
+        <thead><tr><th></th><th>TeamTango</th><th>Workvivo</th><th>Bonusly</th><th>Slack alone</th></tr></thead>
+        <tbody>
+          <tr><td>Peer recognition</td><td>Yes, with values and points</td><td>Yes</td><td>Yes, points-first</td><td>Messages only</td></tr>
+          <tr><td>Time-off management</td><td>Built in</td><td>Via integrations</td><td>No</td><td>No</td></tr>
+          <tr><td>Anonymous pulse</td><td>Built in</td><td>Yes</td><td>Add-on</td><td>No</td></tr>
+          <tr><td>Target size</td><td>10–500</td><td>Enterprise</td><td>SMB–mid</td><td>Any</td></tr>
+        </tbody>
+      </table>
+      <p class="muted" style="font-size:13px;margin-top:10px"><span class="ph-note">VERIFY</span> Competitor cells must be checked against their public pages, with a "last checked" date, before publishing.</p>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently asked questions</h2>
+      <details open><summary>Is TeamTango an intranet?</summary><p>It covers the social side of an intranet (the wall, people directory, events and announcements) without document management, so it sets up in an afternoon instead of a project.</p></details>
+      <details><summary>Does TeamTango work with Microsoft Teams?</summary><p>Yes. Kudos, celebrations and announcements can be posted to Teams channels, as well as Slack and Mattermost.</p></details>
+      <details><summary>Can employees use it on their phones?</summary><p>Yes. It installs from the browser like an app on iOS and Android and sends push notifications for kudos, mentions and time-off updates.</p></details>
+      <details><summary>Where is my data, and can I take it with me?</summary><p>Every user can download their data or delete their account from settings. <span class="ph-note">ADD hosting region once confirmed</span></p></details>
+      <details><summary>How much does TeamTango cost?</summary><p><span class="ph-note">DECISION NEEDED</span></p></details>
+    </section>
+
+    <section id="schema">
+      <h2>Structured data on this page</h2>
+      <p class="answer" style="margin-bottom:14px">Not shown to visitors; included here so the proposal is concrete. The visible FAQ and the FAQPage markup must say the same thing.</p>
+<div class="schema">{ "@context": "https://schema.org", "@graph": [
+  { "@type": "Organization", "@id": "https://teamtango.io/#org", "name": "TeamTango", "url": "https://teamtango.io", "logo": "…/teamtango-logo.png" },
+  { "@type": "SoftwareApplication", "name": "TeamTango", "applicationCategory": "BusinessApplication",
+    "applicationSubCategory": "Employee engagement software", "operatingSystem": "Web, iOS, Android (PWA)",
+    "featureList": ["Employee recognition", "Time-off management", "Pulse surveys", "…"],
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Early access" } },
+  { "@type": "FAQPage", "mainEntity": [ … same 5 Q&amp;As as above … ] },
+  { "@type": "WebPage", "dateModified": "2026-12-20" }
+]}</div>
+    </section>
+  </div>
+</div>
+
+<footer class="footer"><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="#" style="color:#fff"><img src="img/logo.png" alt="">TeamTango</a><p style="margin-top:12px">Employee engagement software for teams of 10 to 500.</p></div>
+    <div><h4>Features</h4><ul><li>Employee recognition</li><li>Time-off tracking</li><li>Pulse surveys</li><li>Celebrations</li><li>Engagement analytics</li></ul></div>
+    <div><h4>Use cases</h4><ul><li>Remote teams</li><li>Hybrid teams</li><li>HR teams</li><li>Startups</li></ul></div>
+    <div><h4>Compare</h4><ul><li>vs Workvivo</li><li>vs Slack</li><li>vs Bonusly</li><li>Workvivo alternatives</li></ul></div>
+    <div><h4>Guides</h4><ul><li>Employee recognition ideas</li><li>PTO policy template</li><li>Pulse survey questions</li><li>Glossary</li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 TeamTango</span><span>Privacy · Terms · llms.txt</span></div>
+</div></footer>
+</body>
+</html>

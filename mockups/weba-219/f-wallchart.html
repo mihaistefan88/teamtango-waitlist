@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variant F · Who's in — TeamTango</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/9d720d09b4.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="ds.css">
+<style>
+  .hero { padding: 56px 0 0; }
+  .hero .top { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: end; }
+  .hero h1 { font-size: clamp(2.25rem, 5vw, 4rem); line-height: 1.05; letter-spacing: -.035em; }
+  .hero .side p { color: var(--slate-600); font-size: 1.0625rem; }
+  .hero .field { margin-top: 1.25rem; }
+
+  /* The wallchart: the app's TeamWallchart, drawn large. */
+  .chart { margin-top: 40px; padding: 0; overflow: hidden; }
+  .chart .bar { display: flex; align-items: center; gap: 1rem; padding: 1rem 1.25rem; border-bottom: 1px solid var(--slate-200); flex-wrap: wrap; }
+  .chart .bar b { color: var(--slate-800); font-weight: 600; }
+  .chart .bar .sp { flex: 1; }
+  .legend { display: flex; gap: 1rem; font-size: .8125rem; color: var(--slate-500); flex-wrap: wrap; }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .legend i.sw { width: 12px; height: 12px; border-radius: 4px; display: inline-block; }
+  .scroller { overflow-x: auto; }
+  .grid { display: grid; grid-template-columns: 200px repeat(15, minmax(44px, 1fr)); min-width: 860px; font-size: .8125rem; }
+  .grid > div { height: 52px; border-bottom: 1px solid var(--slate-200); display: flex; align-items: center; justify-content: center; position: relative; }
+  .grid .hd { height: 56px; flex-direction: column; color: var(--slate-500); font-size: .75rem; }
+  .grid .hd b { font-size: .9375rem; color: var(--slate-800); font-weight: 600; }
+  .grid .hd.today b { color: #fff; background: var(--orange-400); border-radius: 9999px; width: 28px; height: 28px; display: grid; place-items: center; }
+  .grid .nm { justify-content: flex-start; gap: .625rem; padding-left: 1.25rem; color: var(--slate-700); font-weight: 500; }
+  .grid .nm small { color: var(--slate-400); font-weight: 500; }
+  .grid .we { background: var(--slate-100); }
+  .grid .hol { background: var(--slate-200); color: var(--slate-600); font-size: .6875rem; font-weight: 600; }
+  .grid .off::after { content: ""; position: absolute; inset: 12px 0; background: var(--orange-300); }
+  .grid .off.s::after { left: 6px; border-radius: 8px 0 0 8px; }
+  .grid .off.e::after { right: 6px; border-radius: 0 8px 8px 0; }
+  .grid .off.s.e::after { border-radius: 8px; }
+  .grid .pend::after { content: ""; position: absolute; inset: 12px 6px; border: 2px dashed var(--orange-400); border-radius: 8px; }
+  .grid .bday i { color: var(--orange-500); }
+  .grid .off span { position: relative; z-index: 1; color: var(--orange-700); font-weight: 600; font-size: .75rem; white-space: nowrap; }
+
+  .holidays { padding: 96px 0 48px; }
+  .holidays .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+  .holidays p { color: var(--slate-600); margin-top: 1rem; max-width: 480px; font-size: 1.0625rem; }
+  .holidays a.link { display: inline-block; margin-top: 1rem; color: var(--orange-500); font-weight: 500; }
+  .tool { padding: 1.5rem; }
+  .tool .sel { display: flex; gap: .5rem; flex-wrap: wrap; }
+  .tool .sel .input { flex: 1; min-width: 160px; display: flex; align-items: center; justify-content: space-between; color: var(--slate-800); }
+  .tool ul { margin-top: 1rem; }
+  .tool li { display: grid; grid-template-columns: 110px 1fr auto; gap: 1rem; padding: .75rem 0; border-top: 1px solid var(--slate-200); font-size: .9375rem; }
+  .tool li .d { color: var(--slate-500); }
+  .tool li b { font-weight: 500; color: var(--slate-800); }
+
+  .more { padding: 48px 0 96px; }
+  .more .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; margin-top: 2rem; }
+  .more h3 { font-size: 1.125rem; font-weight: 600; color: var(--slate-800); }
+  .more p { color: var(--slate-600); margin-top: .5rem; }
+  .more .shot { margin-top: 1.25rem; }
+
+  @media (max-width: 900px) {
+    .hero .top, .holidays .grid2, .more .cols { grid-template-columns: 1fr; gap: 24px; }
+    .grid { grid-template-columns: 130px repeat(15, 44px); }
+    .grid .nm small { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="proposal-bar">WEBA-219 round 2 · Variant F, who's in · not live <a href="index.html">all variants</a></div>
+
+<div class="topbar-shell">
+  <header class="topbar">
+    <a class="brand" href="#"><img src="img/logo.png" alt=""><span>TeamTango</span></a>
+    <nav class="topnav">
+      <a href="#">Product <i class="fa-light fa-chevron-down"></i></a>
+      <a href="#">Solutions <i class="fa-light fa-chevron-down"></i></a>
+      <a href="tour.html">Product tour</a>
+      <a href="#">Public holidays</a>
+      <a href="#">Changelog</a>
+    </nav>
+    <div class="spacer"></div>
+    <a class="btn btn-ghost btn-sm hide-m" href="#">Sign in</a>
+    <a class="btn btn-primary btn-sm" href="#">Join the waitlist</a>
+  </header>
+</div>
+
+<section class="hero"><div class="wrap">
+  <div class="top">
+    <h1>Who's in over the holidays?</h1>
+    <div class="side">
+      <p>TeamTango answers it at a glance: time off, public holidays for each person's own country and birthdays on one wallchart, plus kudos and a weekly pulse for the days everyone's in.</p>
+      <form class="field" onsubmit="return false"><input class="input" type="email" placeholder="Work email" aria-label="Work email"><button class="btn btn-primary">Join the waitlist</button></form>
+    </div>
+  </div>
+
+  <div class="card chart">
+    <div class="bar">
+      <b>Product team</b><span class="small muted">Dec 14 – Dec 28</span><span class="sp"></span>
+      <div class="legend"><span><i class="sw" style="background:var(--orange-300)"></i>Time off</span><span><i class="sw" style="border:2px dashed var(--orange-400)"></i>Waiting for approval</span><span><i class="sw" style="background:var(--slate-200)"></i>Public holiday</span><span><i class="fa-light fa-cake-candles accent"></i>Birthday</span></div>
+    </div>
+    <div class="scroller"><div class="grid" id="grid"></div></div>
+  </div>
+</div></section>
+
+<section class="holidays"><div class="wrap grid2">
+  <div>
+    <h2 class="h2">Every country's holidays, already in the calendar.</h2>
+    <p>Each person gets the public holidays of the country they work from, so a team split between Bucharest, Berlin and London sees three different Christmases correctly. The same data is free to browse on the site, for 250+ countries.</p>
+    <a class="link" href="#">Browse public holidays</a>
+  </div>
+  <div class="card tool">
+    <div class="sel"><span class="input">Romania <i class="fa-light fa-chevron-down muted"></i></span><span class="input">2027 <i class="fa-light fa-chevron-down muted"></i></span></div>
+    <ul>
+      <li><span class="d">Fri, Jan 1</span><b>New Year's Day</b><span class="badge">National</span></li>
+      <li><span class="d">Sat, Jan 2</span><b>Day after New Year's Day</b><span class="badge">National</span></li>
+      <li><span class="d">Wed, Jan 6</span><b>Epiphany</b><span class="badge">National</span></li>
+      <li><span class="d">Thu, Jan 7</span><b>Saint John the Baptist</b><span class="badge">National</span></li>
+      <li><span class="d">Sun, Jan 24</span><b>Union Day</b><span class="badge">National</span></li>
+    </ul>
+    <p class="fine">Mock of the free <code>/public-holidays/romania-2027</code> page.</p>
+  </div>
+</div></section>
+
+<section class="more"><div class="wrap">
+  <h2 class="h2">And for the days everyone's in.</h2>
+  <div class="cols">
+    <div><h3>Kudos the team can see</h3><p>Public thanks tagged to a company value, kept on the person's profile and mirrored to Slack or Teams.</p><div class="shot"><img src="img/clean-recognition.webp" alt="Kudos on the team wall"></div></div>
+    <div><h3>A five-second weekly pulse</h3><p>One anonymous question on the wall. Managers see the trend, never the person.</p><div class="shot"><img src="img/clean-pulse.webp" alt="Team Pulse card"></div></div>
+    <div><h3>Events and gift funds</h3><p>RSVPs for demo day, a collection for a farewell gift, reminders for both.</p><div class="shot"><img src="img/events.webp" alt="Events page"></div></div>
+  </div>
+</div></section>
+
+<footer class="footer"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="#"><img src="img/logo.png" alt=""><span>TeamTango</span></a><p style="margin-top:12px;max-width:260px">Time off, kudos, events and a weekly pulse for your team.</p></div>
+    <div><h4>Product</h4><ul><li><a href="#">Time off</a></li><li><a href="#">Recognition</a></li><li><a href="#">Team Pulse</a></li><li><a href="#">Events</a></li></ul></div>
+    <div><h4>Public holidays</h4><ul><li><a href="#">Romania 2027</a></li><li><a href="#">Germany 2027</a></li><li><a href="#">United Kingdom 2027</a></li><li><a href="#">All countries</a></li></ul></div>
+    <div><h4>Compare</h4><ul><li><a href="#">TeamTango or Workvivo</a></li><li><a href="#">TeamTango or Slack alone</a></li></ul></div>
+    <div><h4>Resources</h4><ul><li><a href="tour.html">Product tour</a></li><li><a href="#">Changelog</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 TeamTango</span><span><a href="#">Privacy</a> &nbsp; <a href="#">Terms</a></span></div>
+</div></footer>
+<script src="ds.js"></script>
+<script>
+  // Dec 14–28 2026. Day index 0 = Mon Dec 14.
+  const days = Array.from({ length: 15 }, (_, i) => 14 + i);
+  const dow = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+  const holidays = { RO: [25, 26], DE: [25, 26], GB: [25, 26] };
+  const people = [
+    { n: 'Ana Dumitrescu', c: 'RO', av: '', off: [[23, 29]] },
+    { n: 'Paul Radu', c: 'RO', av: 'g', off: [[22, 24]], bday: 17 },
+    { n: 'Lena Fischer', c: 'DE', av: 'm', off: [[24, 24]] },
+    { n: 'Ioana Constantin', c: 'RO', av: 's', pend: [[28, 28]] },
+    { n: 'Tom Hughes', c: 'GB', av: 'g', off: [[18, 22]] },
+    { n: 'Radu Ionescu', c: 'RO', av: '', bday: 26 },
+    { n: 'Elena Popa', c: 'RO', av: 'm', off: [[15, 16]] },
+  ];
+  const g = document.getElementById('grid');
+  const cell = (cls, html = '') => { const d = document.createElement('div'); d.className = cls; d.innerHTML = html; g.appendChild(d); };
+  cell('hd', '');
+  days.forEach((d, i) => cell('hd' + (d === 18 ? ' today' : '') + (i % 7 > 4 ? ' we' : ''), `${dow[i % 7]}<b>${d}</b>`));
+  people.forEach((p) => {
+    const init = p.n.split(' ').map((w) => w[0]).join('');
+    cell('nm', `<span class="av sm ${p.av}">${init}</span>${p.n.split(' ')[0]} <small>${p.c}</small>`);
+    days.forEach((d, i) => {
+      const we = i % 7 > 4, hol = holidays[p.c].includes(d);
+      const o = (p.off || []).find(([a, b]) => d >= a && d <= b);
+      const pd = (p.pend || []).find(([a, b]) => d >= a && d <= b);
+      let cls = we ? 'we' : '', html = '';
+      if (hol) { cls = 'hol'; html = d === 25 ? 'Xmas' : 'Hol.'; }
+      const free = (j) => j % 7 > 4 || holidays[p.c].includes(14 + j);
+      if (o && !we && !hol) cls = 'off' + (d === o[0] || free(i - 1) ? ' s' : '') + (d === o[1] || free(i + 1) ? ' e' : '');
+      if (pd) cls = 'pend';
+      if (p.bday === d) { cls += ' bday'; html = '<i class="fa-duotone fa-solid fa-cake-candles"></i>'; }
+      cell(cls, html);
+    });
+  });
+</script>
+</body>
+</html>

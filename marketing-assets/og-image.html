@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- Source for public/og-image.png (1200x630). Render with:
+     google-chrome-stable --headless --hide-scrollbars --window-size=1200,630 --screenshot=og.png og-image.html -->
+<link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/9d720d09b4.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="../public/assets/site.css">
+<style>
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body { background-image: linear-gradient(135deg, #f8fcff 0%, #edf3fa 60%, #fff7ed 100%); }
+  .og { display: grid; grid-template-columns: 1fr 520px; gap: 56px; align-items: center; height: 100%; padding: 0 72px; }
+  .brand img { width: 48px; height: 48px; }
+  .brand span { font-size: 1.5rem; color: var(--slate-800); font-weight: 700; }
+  h1 { font-size: 3.5rem; line-height: 1.08; letter-spacing: -.035em; margin-top: 48px; }
+  p.sub { font-size: 1.375rem; color: var(--slate-600); margin-top: 24px; line-height: 1.45; }
+  .stackcol { display: grid; gap: 14px; }
+  .post { padding: 1.25rem 1.5rem; }
+  .sys { display: flex; gap: .875rem; align-items: center; }
+  .sys b { color: var(--slate-800); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="og">
+  <div>
+    <div class="brand"><img src="../public/teamtango-logo.png" alt=""><span>TeamTango</span></div>
+    <h1>Thank someone where the whole team can see it.</h1>
+    <p class="sub">Kudos, time off, events and a weekly pulse, on one team wall.</p>
+  </div>
+  <div class="stackcol">
+    <article class="post kudos">
+      <div class="who"><div class="av">IC</div><div><b>Ioana Constantin</b><small>12 min ago</small></div></div>
+      <p class="body">Huge thanks to <span class="mention">@Paul Radu</span> for staying on the call with the Bucharest client until it was fixed.</p>
+      <div class="tagrow"><span class="chip"><i class="fa-duotone fa-solid fa-hands-clapping"></i>Kudos</span><span class="chip slate">customer-first</span></div>
+      <div class="react"><span class="on"><i class="fa-duotone fa-solid fa-heart"></i>14</span><span><i class="fa-light fa-thumbs-up"></i>6</span><span><i class="fa-light fa-comment"></i>3</span></div>
+    </article>
+    <article class="post"><div class="sys"><span class="ichip"><i class="fa-duotone fa-solid fa-umbrella-beach"></i></span><b>Ana is off Dec 23 to Jan 1</b></div></article>
+    <article class="post win"><div class="who"><div class="av s">MV</div><b>Welcome, Matei Vasile</b></div></article>
+  </div>
+</div>
+</body>
+</html>

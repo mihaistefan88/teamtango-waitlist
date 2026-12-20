@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product tour — TeamTango</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="mockup.css">
+<style>
+  body { background: var(--slate-100); }
+  .tour { display: grid; grid-template-columns: 320px 1fr; gap: 32px; padding: 32px 24px 48px; max-width: 1400px; margin: 0 auto; }
+  .steps { list-style: none; }
+  .steps li { padding: 14px 16px; border-radius: 14px; cursor: pointer; display: flex; gap: 12px; align-items: flex-start; color: var(--slate-600); }
+  .steps li .n { flex: none; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--slate-300); display: grid; place-items: center; font-size: 12px; font-weight: 700; }
+  .steps li b { display: block; color: var(--slate-900); font-size: 15px; }
+  .steps li small { font-size: 13px; }
+  .steps li.on { background: #fff; border: 1px solid var(--slate-200); }
+  .steps li.on .n { background: var(--orange-400); border-color: var(--orange-400); color: #fff; }
+  .steps li.done .n { background: var(--green-500); border-color: var(--green-500); color: #fff; }
+  .stage { position: relative; }
+  .stage .browser img { width: 100%; }
+  .hot { position: absolute; width: 22px; height: 22px; border-radius: 50%; background: var(--orange-500); box-shadow: 0 0 0 0 rgba(249,115,22,.6); animation: ping 1.6s infinite; }
+  @keyframes ping { 0% { box-shadow: 0 0 0 0 rgba(249,115,22,.55); } 100% { box-shadow: 0 0 0 18px rgba(249,115,22,0); } }
+  .tip { position: absolute; width: 300px; background: var(--slate-900); color: #fff; border-radius: 16px; padding: 18px 20px; font-size: 14px; box-shadow: 0 20px 40px -12px rgba(15,23,43,.5); }
+  .tip h3 { font-size: 17px; margin-bottom: 6px; }
+  .tip p { color: var(--slate-300); }
+  .tip .row { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; }
+  .tip .row span { color: var(--slate-400); font-size: 13px; }
+  .tip .btn { padding: 8px 16px; font-size: 14px; }
+  .progress { height: 4px; background: var(--slate-200); border-radius: 4px; margin-top: 18px; overflow: hidden; }
+  .progress b { display: block; height: 100%; background: var(--orange-400); transition: width .3s; }
+  .end { display: none; position: absolute; inset: 0; background: rgba(15,23,43,.72); border-radius: 18px; place-items: center; text-align: center; color: #fff; }
+  .end.show { display: grid; }
+  .end .capture { margin: 20px auto 0; }
+  @media (max-width: 900px) {
+    .tour { grid-template-columns: 1fr; padding: 16px; }
+    .steps { display: flex; overflow-x: auto; gap: 6px; }
+    .steps li { min-width: 200px; }
+    .tip { position: static; width: auto; margin-top: 14px; }
+    .hot { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="proposal-bar">WEBA-219 design proposal · <b>Interactive product tour</b> (static screenshots, no live app) · not live <a href="index.html">all variants</a></div>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="#"><img src="img/logo.png" alt="">TeamTango</a>
+  <span class="spacer"></span>
+  <span class="muted" style="font-size:14px">Product tour · 6 steps · about 2 minutes</span>
+  <a class="btn btn-primary" href="#">Join the waitlist</a>
+</div></nav>
+
+<div class="tour">
+  <div>
+    <ol class="steps" id="steps"></ol>
+    <div class="progress"><b id="bar"></b></div>
+  </div>
+  <div class="stage" id="stage">
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url" id="url">app.teamtango.io</span></div><img id="shot" src="" alt=""></div>
+    <span class="hot" id="hot"></span>
+    <div class="tip" id="tip"><h3 id="tt"></h3><p id="td"></p><div class="row"><span id="tc"></span><span><button class="btn btn-ghost" id="prev">Back</button> <button class="btn btn-primary" id="next">Next</button></span></div></div>
+    <div class="end" id="end"><div><h2>That's TeamTango.</h2><p style="color:var(--slate-300);margin-top:8px">Want it for your team? Early access is free.</p><form class="capture" onsubmit="return false"><input type="email" placeholder="Work email"><button class="btn btn-primary">Get early access</button></form><p style="margin-top:14px"><a href="#" id="restart" style="text-decoration:underline">Restart the tour</a></p></div></div>
+  </div>
+</div>
+
+<script>
+const S = [
+  { id: 'wall', t: 'The Team Wall', s: 'Where the week happens', d: 'Kudos, highlights, celebrations and polls in one feed. The cards on top show this week against last.', img: 'img/dashboard.webp', url: 'app.teamtango.io/dashboard', h: [46, 33], tip: [52, 38] },
+  { id: 'kudos', t: 'Give kudos', s: 'One sentence, one value', d: 'Thank a colleague, tag #customer-first, and it is mirrored to Slack, Teams or Mattermost.', img: 'img/clean-recognition.webp', url: 'app.teamtango.io/dashboard', h: [10, 46], tip: [24, 6] },
+  { id: 'pulse', t: 'Team Pulse', s: 'Anonymous, weekly', d: 'One rotating question. No breakdown until three people have answered.', img: 'img/team-pulse.webp', url: 'app.teamtango.io/team-pulse', h: [40, 30], tip: [46, 36] },
+  { id: 'timeoff', t: 'Time off', s: 'Request, approve, done', d: 'Balances, half days and public holidays per person, on a calendar the whole team can subscribe to.', img: 'img/planner-clickTeam_Calendar.webp', url: 'app.teamtango.io/planner', h: [55, 40], tip: [30, 46] },
+  { id: 'people', t: 'People', s: 'Directory and org chart', d: 'Search and filter everyone, then switch to the org chart to see who reports to whom.', img: 'img/people.webp', url: 'app.teamtango.io/people', h: [40, 28], tip: [46, 34] },
+  { id: 'insights', t: 'Insights', s: 'Engagement you can show', d: 'Participation, kudos and engagement trends, reaction breakdowns and top contributors.', img: 'img/insights.webp', url: 'app.teamtango.io/insights', h: [30, 30], tip: [36, 36] },
+];
+let i = Math.max(0, S.findIndex(x => '#' + x.id === location.hash));
+const $ = id => document.getElementById(id);
+$('steps').innerHTML = S.map((x, k) => `<li data-k="${k}"><span class="n">${k + 1}</span><span><b>${x.t}</b><small>${x.s}</small></span></li>`).join('');
+function show() {
+  const x = S[i];
+  $('shot').src = x.img; $('shot').alt = x.t + ' screen in TeamTango'; $('url').textContent = x.url;
+  $('hot').style.left = x.h[0] + '%'; $('hot').style.top = x.h[1] + '%';
+  $('tip').style.left = x.tip[0] + '%'; $('tip').style.top = x.tip[1] + '%';
+  $('tt').textContent = x.t; $('td').textContent = x.d; $('tc').textContent = `${i + 1} of ${S.length}`;
+  $('prev').style.visibility = i ? 'visible' : 'hidden';
+  $('next').textContent = i === S.length - 1 ? 'Finish' : 'Next';
+  document.querySelectorAll('#steps li').forEach((li, k) => li.className = k === i ? 'on' : k < i ? 'done' : '');
+  $('bar').style.width = ((i + 1) / S.length * 100) + '%';
+  $('end').classList.remove('show');
+}
+$('next').onclick = () => { if (i < S.length - 1) { i++; show(); } else $('end').classList.add('show'); };
+$('prev').onclick = () => { if (i) { i--; show(); } };
+$('steps').onclick = e => { const li = e.target.closest('li'); if (li) { i = +li.dataset.k; show(); } };
+$('restart').onclick = e => { e.preventDefault(); i = 0; show(); };
+show();
+</script>
+</body>
+</html>

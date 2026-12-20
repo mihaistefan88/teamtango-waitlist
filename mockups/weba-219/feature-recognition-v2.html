@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kudos and company values — TeamTango</title>
+<meta name="description" content="Public kudos tagged to your company values, kept on each person's profile, mirrored to Slack or Teams, with optional points and rewards.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/9d720d09b4.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="ds.css">
+<style>
+  .crumbs { padding-top: 40px; font-size: .875rem; color: var(--slate-500); display: flex; gap: .5rem; align-items: center; }
+  .crumbs i { font-size: .625rem; color: var(--slate-400); }
+  .crumbs a:hover { color: var(--orange-500); }
+  .hero { padding: 24px 0 72px; }
+  .hero .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+  .hero h1 { font-size: clamp(2.25rem, 4.6vw, 3.5rem); line-height: 1.08; letter-spacing: -.03em; }
+  .hero .lead { margin-top: 1.25rem; max-width: 520px; }
+  .hero .ctas { display: flex; gap: .75rem; margin-top: 1.75rem; flex-wrap: wrap; }
+  .pile { position: relative; padding: 0 0 72px 0; }
+  .pile .reward { position: absolute; right: -8px; bottom: 0; width: 250px; padding: 1rem 1.125rem; }
+  .reward .pts { display: flex; justify-content: space-between; align-items: center; }
+  .reward b { color: var(--slate-800); font-weight: 600; }
+  .reward .meter { height: 6px; border-radius: 9999px; background: var(--slate-200); margin: .75rem 0; overflow: hidden; }
+  .reward .meter i { display: block; height: 100%; width: 72%; background: var(--orange-400); }
+
+  .before { padding: 72px 0; border-top: 1px solid var(--slate-300); }
+  .before table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; }
+  .before th { text-align: left; font-size: .875rem; color: var(--slate-500); font-weight: 600; padding: 0 1rem .75rem 0; }
+  .before td { padding: 1.125rem 2rem 1.125rem 0; border-top: 1px solid var(--slate-200); vertical-align: top; width: 50%; }
+  .before td:first-child { color: var(--slate-500); }
+  .before td:last-child { color: var(--slate-800); font-weight: 500; }
+
+  .flow { padding: 72px 0; }
+  .flow ol { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 1.75rem; counter-reset: s; }
+  .flow li { counter-increment: s; }
+  .flow li > p { margin-top: 1rem; color: var(--slate-600); }
+  .flow li > p::before { content: counter(s) ". "; color: var(--orange-500); font-weight: 600; }
+  .flow li > p b { color: var(--slate-800); font-weight: 600; }
+  .slack { padding: 1rem 1.25rem; font-size: .9375rem; }
+  .slack .ch { font-size: .8125rem; color: var(--slate-500); margin-bottom: .5rem; }
+  .slack .ch i { margin-right: 6px; }
+  .profile { padding: 1.25rem; }
+  .profile .row { display: flex; align-items: center; gap: .75rem; }
+  .profile .vals { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+
+  .screen { padding: 0 0 72px; }
+  .faq { padding: 0 0 72px; }
+  .faq .grid { display: grid; grid-template-columns: 320px 1fr; gap: 64px; }
+  .faq .card { padding: .5rem 1.75rem; }
+  .related { padding: 0 0 96px; }
+  .related p { color: var(--slate-600); font-size: 1.0625rem; max-width: 760px; }
+  .related a { color: var(--orange-500); font-weight: 500; }
+
+  @media (max-width: 900px) {
+    .hero .grid, .flow ol, .faq .grid { grid-template-columns: 1fr; gap: 24px; }
+    .pile { padding-bottom: 0; }
+    .pile .reward { position: static; width: auto; margin-top: 12px; }
+    .before td { padding-right: 1rem; }
+  }
+</style>
+</head>
+<body>
+<div class="proposal-bar">WEBA-219 round 2 · Feature page template, filled in for recognition · not live <a href="index.html">all variants</a></div>
+
+<div class="topbar-shell">
+  <header class="topbar">
+    <a class="brand" href="#"><img src="img/logo.png" alt=""><span>TeamTango</span></a>
+    <nav class="topnav">
+      <a href="#">Product <i class="fa-light fa-chevron-down"></i></a>
+      <a href="#">Solutions <i class="fa-light fa-chevron-down"></i></a>
+      <a href="#">Compare <i class="fa-light fa-chevron-down"></i></a>
+      <a href="#">Resources <i class="fa-light fa-chevron-down"></i></a>
+    </nav>
+    <div class="spacer"></div>
+    <a class="btn btn-ghost btn-sm hide-m" href="#">Sign in</a>
+    <a class="btn btn-primary btn-sm" href="#">Join the waitlist</a>
+  </header>
+</div>
+
+<div class="wrap crumbs"><a href="#">Product</a><i class="fa-light fa-chevron-right"></i><a href="#">Recognize</a><i class="fa-light fa-chevron-right"></i><span>Kudos and values</span></div>
+
+<section class="hero"><div class="wrap grid">
+  <div>
+    <h1>Kudos people remember, tied to the values you hired for.</h1>
+    <p class="lead">Thank a colleague in one sentence and tag the value they showed. It goes on the team wall, onto their profile and into Slack or Teams.</p>
+    <div class="ctas"><a class="btn btn-primary btn-lg" href="#?source=feature-recognition">Join the waitlist</a><a class="btn btn-outline btn-lg" href="tour.html#kudos">See it in the tour</a></div>
+  </div>
+  <div class="pile">
+    <article class="post kudos">
+      <div class="who"><div class="av">IC</div><div><b>Ioana Constantin</b><small>12 min ago</small></div></div>
+      <p class="body">Huge thanks to <span class="mention">@Paul Radu</span> for staying on the call with the Bucharest client until it was fixed. They wrote back to say it was the best support they've had.</p>
+      <div class="tagrow"><span class="chip"><i class="fa-duotone fa-solid fa-hands-clapping"></i>Kudos</span><span class="chip slate">customer-first</span><span class="chip green">+50 points</span></div>
+      <div class="react"><span class="on"><i class="fa-duotone fa-solid fa-heart"></i>14</span><span><i class="fa-light fa-thumbs-up"></i>6</span><span><i class="fa-light fa-comment"></i>3</span></div>
+    </article>
+    <div class="card reward overlay">
+      <div class="pts"><b>Paul's points</b><span class="chip green">360</span></div>
+      <div class="meter"><i></i></div>
+      <div class="small muted">140 to go for an extra day off</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="before"><div class="wrap">
+  <h2 class="h2">What changes when kudos have a home</h2>
+  <table>
+    <tr><th>Today</th><th>With TeamTango</th></tr>
+    <tr><td>A "thanks!" in Slack is gone by lunch.</td><td>Kudos stay on the wall and on the person's profile.</td></tr>
+    <tr><td>Company values live on a slide from the offsite.</td><td>Every kudos names a value, so you can see which ones the team actually lives.</td></tr>
+    <tr><td>Reviews rely on what a manager happens to remember.</td><td>A year of specific, dated praise is on the profile when review season comes.</td></tr>
+  </table>
+</div></section>
+
+<section class="flow"><div class="wrap">
+  <h2 class="h2">From a sentence to a record</h2>
+  <ol>
+    <li>
+      <div class="card composer" style="padding:1.25rem">
+        <p style="color:var(--slate-800)">Thanks <span class="mention">@Paul Radu</span> for staying on the client call</p>
+        <div class="tagrow" style="display:flex;gap:.5rem;margin-top:1rem;align-items:center"><span class="chip"><i class="fa-duotone fa-solid fa-hands-clapping"></i>Kudos</span><span class="chip slate">customer-first</span><span style="flex:1"></span><span class="btn btn-primary btn-sm">Post</span></div>
+      </div>
+      <p><b>Write it on the wall.</b> Mention the person, pick the value, add points if your workspace uses them.</p>
+    </li>
+    <li>
+      <div class="card slack">
+        <div class="ch"><i class="fa-brands fa-slack"></i>#kudos</div>
+        <p><b style="color:var(--slate-800)">TeamTango</b> &nbsp;Ioana thanked Paul Radu for <b style="color:var(--slate-800)">customer-first</b>: "for staying on the client call"</p>
+      </div>
+      <p><b>It reaches your chat.</b> The same kudos is posted to the Slack, Teams or Mattermost channel you choose.</p>
+    </li>
+    <li>
+      <div class="card profile">
+        <div class="row"><div class="av g">PR</div><div><b style="color:var(--slate-800)">Paul Radu</b><div class="small muted">Support engineer</div></div></div>
+        <div class="vals"><span class="chip">customer-first 9</span><span class="chip slate">ownership 4</span><span class="chip slate">candor 2</span></div>
+      </div>
+      <p><b>It stays on the profile.</b> Kudos add up by value, and each month the team nominates a winner for every value.</p>
+    </li>
+  </ol>
+</div></section>
+
+<section class="screen"><div class="wrap">
+  <div class="shot"><img src="img/dashboard.webp" alt="Kudos on the TeamTango team wall"></div>
+</div></section>
+
+<section class="faq"><div class="wrap grid">
+  <h2 class="h2">Questions about kudos</h2>
+  <div class="card">
+    <details open><summary>Do we have to use points?<i class="fa-light fa-chevron-down"></i></summary><p>No. Points and the rewards catalog are off until an admin turns them on. Kudos work the same without them.</p></details>
+    <details><summary>Can we use our own company values?<i class="fa-light fa-chevron-down"></i></summary><p>Yes. You add your values when you set up the workspace and can change them at any time.</p></details>
+    <details><summary>Will it spam our Slack?<i class="fa-light fa-chevron-down"></i></summary><p>Only kudos and the announcements you choose go to the one channel you pick.</p></details>
+    <details><summary>Can managers see kudos for their team?<i class="fa-light fa-chevron-down"></i></summary><p>Kudos are public to the workspace. Insights shows who gives and receives them and for which values.</p></details>
+  </div>
+</div></section>
+
+<section class="related"><div class="wrap">
+  <p>Kudos are part of <b style="color:var(--slate-800)">Recognize</b>, along with <a href="#">rewards</a>, <a href="#">values awards</a> and <a href="#">group cards</a>. Teams usually turn on <a href="#">Team Pulse</a> next, to see how recognition moves the mood.</p>
+</div></section>
+
+<footer class="footer"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="#"><img src="img/logo.png" alt=""><span>TeamTango</span></a><p style="margin-top:12px;max-width:260px">Recognition, time off and a weekly pulse for your team.</p></div>
+    <div><h4>Recognize</h4><ul><li><a href="#">Kudos and values</a></li><li><a href="#">Rewards</a></li><li><a href="#">Values awards</a></li><li><a href="#">Group cards</a></li></ul></div>
+    <div><h4>Plan</h4><ul><li><a href="#">Time off</a></li><li><a href="#">Public holidays</a></li><li><a href="#">Events</a></li></ul></div>
+    <div><h4>Understand</h4><ul><li><a href="#">Team Pulse</a></li><li><a href="#">Insights</a></li></ul></div>
+    <div><h4>Connect</h4><ul><li><a href="#">Team wall</a></li><li><a href="#">People</a></li><li><a href="#">Integrations</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 TeamTango</span><span><a href="#">Privacy</a> &nbsp; <a href="#">Terms</a></span></div>
+</div></footer>
+<script src="ds.js"></script>
+</body>
+</html>

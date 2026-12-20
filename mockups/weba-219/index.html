@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketing site variants — WEBA-219</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ds.css">
+<style>
+  .list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 28px; }
+  .list a.card { overflow: hidden; }
+  .list img { height: 240px; width: 100%; object-fit: cover; object-position: top; border-bottom: 1px solid var(--slate-200); }
+  .list div { padding: 1rem 1.25rem 1.25rem; }
+  .list h3 { font-size: 1.0625rem; font-weight: 600; color: var(--slate-800); }
+  .list p { font-size: .875rem; color: var(--slate-600); margin-top: .25rem; }
+  .round1 { margin-top: 64px; }
+  .round1 li { margin-top: .5rem; color: var(--slate-600); }
+  .round1 a { color: var(--orange-500); font-weight: 500; }
+  @media (max-width: 900px) { .list { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="proposal-bar">WEBA-219 design proposals · not live</div>
+<section><div class="wrap">
+  <h1 class="h2">Round 3: D refined into a whole site</h1>
+  <p class="lead" style="margin-top:12px;max-width:760px">The team wall, with SEOmonitor's site structure built from the app's own components: real dropdown menus, the feed grouped by job with sticky tabs, a "more to work with" carousel, buyer questions, a free public-holidays tool, a tabbed FAQ and a footer by job.</p>
+  <div class="list">
+    <a class="card" href="d2-team-wall.html"><img src="previews/r3-d2-desktop.png" alt=""><div><h3>D2, the team wall</h3><p>The homepage. Open the Product, Solutions, Compare and Resources menus, and click the job tabs.</p></div></a>
+    <a class="card" href="feature-kudos.html"><img src="previews/r3-feature-desktop.png" alt=""><div><h3>Feature page on the same shell</h3><p>Kudos and values, with related-feature cards and a closing sign-up.</p></div></a>
+    <a class="card" href="d2-team-wall.html"><img src="previews/r3-menu-product.png" alt=""><div><h3>Product menu, by job</h3><p>Recognize, Plan, Understand and Connect, with the product tour beside them.</p></div></a>
+  </div>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+  <h2 class="h2">Round 2: four directions on the app's own design system</h2>
+  <p class="lead" style="margin-top:12px;max-width:760px">Every page uses ds.css, which is ported from the app's Button, Card, Badge, tab and header components. Each direction is built around one idea from the product itself.</p>
+  <div class="list">
+    <a class="card" href="d-team-wall.html"><img src="previews/r2-d-desktop.png" alt=""><div><h3>D, the team wall</h3><p>The hero is the post composer. The page scrolls as a feed of real post types, with the explanation in the margin.</p></div></a>
+    <a class="card" href="e-pulse.html"><img src="previews/r2-e-desktop.png" alt=""><div><h3>E, one honest question</h3><p>The visitor answers the Team Pulse question and sees what a manager sees. Leads with understanding the team.</p></div></a>
+    <a class="card" href="f-wallchart.html"><img src="previews/r2-f-desktop.png" alt=""><div><h3>F, who's in</h3><p>A large wallchart of time off and holidays. Leads with planning and the free public-holidays tool.</p></div></a>
+    <a class="card" href="g-by-job.html"><img src="previews/r2-g-desktop.png" alt=""><div><h3>G, organised by job</h3><p>SEOmonitor's structure: Product menu by job, one section per job, roles, buyer questions and resources.</p></div></a>
+    <a class="card" href="feature-recognition-v2.html"><img src="previews/r2-feature-desktop.png" alt=""><div><h3>Feature page template</h3><p>Kudos and values: before and after, the three steps from post to profile, and FAQ.</p></div></a>
+  </div>
+  <div class="round1">
+    <h2 class="h3">Round 1 (rejected, kept for comparison)</h2>
+    <ul>
+      <li><a href="a-product-led.html">A, product-led</a></li>
+      <li><a href="b-week-story.html">B, a week at work</a></li>
+      <li><a href="c-answer-first.html">C, answer-first</a></li>
+      <li><a href="feature-recognition.html">Feature page, round 1</a></li>
+      <li><a href="tour.html">Product tour</a></li>
+    </ul>
+  </div>
+</div></section>
+</body>
+</html>

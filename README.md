@@ -8,13 +8,15 @@ Marketing landing page for TeamTango (https://teamtango.io) with email waitlist 
 teamtango-waitlist/
 ├── server.js            # Express 5 server — API + static serving of public/
 ├── public/              # Everything web-served lives here (and ONLY here)
-│   ├── index.html       # The landing page (feed-style layout, app design system)
+│   ├── index.html       # Homepage: composer hero, feed grouped Recognize/Plan/Understand/Connect, FAQ, holidays
+│   ├── features/        # Feature pages (/features/kudos), same header/menus/footer as the homepage
+│   ├── assets/          # site.css (design tokens + components) and site.js (menus, tabs, waitlist forms)
 │   ├── privacy.html     # Privacy policy (covers app.teamtango.io + this site; linked from Google OAuth Branding)
 │   ├── terms.html       # Terms of service
 │   ├── robots.txt       # All crawlers + AI bots explicitly allowed
 │   ├── sitemap.xml
 │   ├── llms.txt         # AI answer-engine summary of the product
-│   ├── og-image.png     # 1200x630 social card (generated from logo)
+│   ├── og-image.png     # 1200x630 social card, rendered from marketing-assets/og-image.html
 │   ├── favicon-*.png, apple-touch-icon.png, favicon.ico
 │   └── teamtango-logo.png
 ├── teamtango-logo.png   # Source asset (400x400) for regenerating icons
@@ -33,10 +35,20 @@ orange-400 `#fba468` primary, 20px radii, solid white shadowless cards on the
 `#f8fcff → #edf3fa` gradient. Layout is feed-style storytelling — features are
 presented as Team Wall post cards. Font Awesome icons only, no emoji glyphs.
 
+Since WEBA-219 (2026-12-20) every page shares `public/assets/site.css` and
+`public/assets/site.js`. The header, Product/Compare menus, mobile menu and footer
+are plain HTML copied into each page (crawlers see the nav); when you change one,
+change it in every page. Bump the `?v=` on the CSS/JS links whenever those files
+change, because non-HTML assets are cached for a year. Every waitlist form is a
+`form.waitlist[data-source]`; the page's `body[data-source]` plus the form's
+`data-source` (e.g. `home-hero`, `kudos-close`) is stored as `source` on the
+signup in `emails.json`. The round-3 mockups this came from are in
+`mockups/weba-219/` (not deployed).
+
 ## SEO / AI search
 
 - Canonical domain is **https://teamtango.io** (NOT teamtango.com — that's someone else's)
-- JSON-LD `@graph`: Organization, WebSite, SoftwareApplication, FAQPage (5 Q&As, mirrored by the visible FAQ section)
+- JSON-LD `@graph`: Organization, WebSite, SoftwareApplication, FAQPage (one Q&A per visible FAQ answer, across the three FAQ tabs; keep them in sync)
 - `robots.txt` explicitly allows AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot, …) and disallows `/api/`
 - `llms.txt` gives answer engines a structured product summary
 - OG/Twitter cards point at the generated `og-image.png`
@@ -101,7 +113,7 @@ Emails are stored in `emails.json` with the following structure:
 ```
 
 Rsyncs to `root@nexus.webarch.ro:/var/www/teamtango-waitlist` (excludes
-`emails.json`, `node_modules`, `.git`, `marketing-assets`) and restarts the
+`emails.json`, `node_modules`, `.git`, `marketing-assets`, `mockups`) and restarts the
 systemd unit `teamtango-waitlist.service`, the only process manager for the app.
 Don't also run it under pm2: the two fight over port 3001 and the loser
 crash-loops silently. Served at https://teamtango.io behind nginx.
