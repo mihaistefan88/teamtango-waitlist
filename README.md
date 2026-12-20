@@ -9,7 +9,8 @@ teamtango-waitlist/
 ├── server.js            # Express 5 server — API + static serving of public/
 ├── public/              # Everything web-served lives here (and ONLY here)
 │   ├── index.html       # Homepage: composer hero, feed grouped Recognize/Plan/Understand/Connect, FAQ, holidays
-│   ├── features/        # Feature pages (/features/kudos), same header/menus/footer as the homepage
+│   ├── features/        # One page per feature: kudos, values-awards, group-cards, time-off, events,
+│   │                    # team-pulse, manager-moments, welcome-week, team-wall (same shell as the homepage)
 │   ├── vs/              # Comparison pages (/vs/slack, /vs/workvivo)
 │   ├── changelog.html, 404.html
 │   ├── assets/          # site.css (design tokens + components) and site.js (menus, tabs, waitlist forms)
@@ -39,9 +40,23 @@ presented as Team Wall post cards. Font Awesome icons only, no emoji glyphs.
 
 Since WEBA-219 (2026-12-20) every page — homepage, feature pages, the `/vs/*`
 comparisons, changelog, privacy, terms and the 404 — shares `public/assets/site.css`
-and `public/assets/site.js`; no page carries its own old-style CSS. Long-form pages
-use `<main class="doc-page"><div class="wrap narrow">`, styled in the `.doc-page`
-block of `site.css`.
+and `public/assets/site.js`; no page carries its own old-style CSS.
+
+Since WEBA-235, feature pages, the `/vs/*` comparisons, the changelog and the 404 use
+the landing layout, `<main class="lp">` (the `.lp` block of `site.css`): breadcrumbs, a
+two-column hero, then `section.before` (a Today / With TeamTango table, or a
+three-column comparison with `.before.cmp`), `section.flow` (three steps),
+`section.split`, `section.faq`, `section.related` and the `section.close#join` sign-up.
+Sections share one top gap (`--section`) and no bottom padding. Only privacy and terms
+stay narrow legal documents, `<main class="doc-page"><div class="wrap narrow">`.
+
+A feature page has: one target keyword (in `<title>`, H1 and the `.define` sentence;
+see the table in the WEBA-235 PR), FAQPage JSON-LD that repeats the visible FAQ word for
+word, `body[data-source]` set to its slug, and a "See it on the wall" link to its
+homepage row (`/#<slug>`). Every claim must match what the app does; check the app
+code, not the homepage copy. When you add a page, also add it to the header and footer
+in `marketing-assets/shell/`, `sitemap.xml`, `llms.txt` and the IndexNow list in
+`deploy.sh`.
 
 The header, Product/Compare menus, mobile menu and footer are plain HTML in each page
 (crawlers see the nav), but they have one source: `marketing-assets/shell/header.html`
