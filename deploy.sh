@@ -24,6 +24,9 @@ rsync -avz --delete \
   --exclude 'deploy.sh' \
   --exclude 'marketing-assets' \
   --exclude 'mockups' \
+  --exclude '.multica' \
+  --exclude 'CLAUDE.md' \
+  --exclude 'mockups' \
   ./ $SERVER:$DEPLOY_PATH/
 
 # Install dependencies and restart on server
@@ -51,6 +54,7 @@ curl -s -X POST "https://api.indexnow.org/indexnow" \
       \"https://teamtango.io/\",
       \"https://teamtango.io/changelog\",
       \"https://teamtango.io/vs/workvivo\",
-      \"https://teamtango.io/vs/slack\"
+      \"https://teamtango.io/vs/slack\",
+      \"https://teamtango.io/features/kudos\"
     ]
   }" -o /dev/null -w "IndexNow HTTP %{http_code}\n"

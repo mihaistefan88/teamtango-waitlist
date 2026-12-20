@@ -99,7 +99,7 @@ function normalizeEmail(email) {
 // API endpoint to submit email
 app.post('/api/waitlist', waitlistLimiter, async (req, res) => {
     try {
-        const { email, website } = req.body;
+        const { email, website, source } = req.body;
 
         // Honeypot: the "website" field is invisible to humans; bots fill it.
         // Reply with fake success so bots don't learn they were filtered.
@@ -139,6 +139,11 @@ app.post('/api/waitlist', waitlistLimiter, async (req, res) => {
             timestamp: new Date().toISOString(),
             ip: req.ip || req.connection.remoteAddress
         };
+        // Which page and form converted, e.g. "home-hero". Free text from the client,
+        // so only a short slug is kept.
+        if (typeof source === 'string' && /^[a-z0-9-]{1,60}$/.test(source)) {
+            newEntry.source = source;
+        }
 
         emails.push(newEntry);
 
