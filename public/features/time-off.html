@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time off tracker with approvals and public holidays | TeamTango</title>
+<meta name="description" content="A time off tracker for small teams: leave requests with half days, allowances per leave type, admin approval, public holidays by each person's country, and a calendar feed.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f8fcff">
+<link rel="canonical" href="https://teamtango.io/features/time-off">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://teamtango.io/features/time-off">
+<meta property="og:site_name" content="TeamTango">
+<meta property="og:title" content="Time off without the spreadsheet">
+<meta property="og:description" content="Leave requests, approvals, balances and public holidays by country, next to your team wall.">
+<meta property="og:image" content="https://teamtango.io/og-image.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://teamtango.io/og-image.png?v=3">
+
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/9d720d09b4.js" crossorigin="anonymous" defer></script>
+<script defer src="https://analytics.webarch.ro/script.js" data-website-id="ed2d1e4b-2423-433c-a028-f5c64a91d345"></script>
+<link rel="stylesheet" href="/assets/site.css?v=3">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://teamtango.io/features/time-off#webpage",
+      "url": "https://teamtango.io/features/time-off",
+      "name": "Time off tracker",
+      "description": "Time off in TeamTango is a leave tracker with requests, half days, allowances per leave type, admin approval and public holidays from each person's own country.",
+      "dateModified": "2026-12-20",
+      "isPartOf": { "@id": "https://teamtango.io/#website" },
+      "about": { "@id": "https://teamtango.io/#software" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://teamtango.io/"},
+        {"@type": "ListItem", "position": 2, "name": "Plan", "item": "https://teamtango.io/#plan"},
+        {"@type": "ListItem", "position": 3, "name": "Time off", "item": "https://teamtango.io/features/time-off"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Who approves time off?", "acceptedAnswer": {"@type": "Answer", "text": "Workspace admins and the owner approve or decline requests in the Planner. Nobody can approve their own request unless they are the only approver."}},
+        {"@type": "Question", "name": "Which public holidays are used?", "acceptedAnswer": {"@type": "Answer", "text": "Each person's own country and region, or the workspace default if they haven't set one. Admins can add company-wide days off as well."}},
+        {"@type": "Question", "name": "Can people take half days?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A request can start in the afternoon or end at lunchtime, and only the person's own working days count against their allowance."}},
+        {"@type": "Question", "name": "Can teammates see why I'm off?", "acceptedAnswer": {"@type": "Answer", "text": "No. Colleagues see that you're out, in the week view and the calendar feed, but not the leave type. Only admins see the full request."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body data-source="time-off">
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- shell:header -->
+<div class="topbar-shell">
+  <header class="topbar">
+    <a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a>
+    <nav class="topnav" aria-label="Main">
+      <button aria-expanded="false" aria-controls="m-product">Product <i class="fa-light fa-chevron-down"></i></button>
+      <button aria-expanded="false" aria-controls="m-compare">Compare <i class="fa-light fa-chevron-down"></i></button>
+      <a href="/changelog">Changelog</a>
+    </nav>
+    <div class="spacer"></div>
+    <a class="btn btn-primary btn-sm" href="#join">Join the waitlist</a>
+    <button class="burger" aria-label="Open menu" aria-controls="mnav" aria-expanded="false"><i class="fa-light fa-bars"></i></button>
+  </header>
+  <div class="menu card overlay cols-5" id="m-product" hidden>
+    <div><h4>Recognize</h4>
+      <a class="it" href="/features/kudos"><b><i class="fa-light fa-hands-clapping"></i>Kudos and values</b><span>Public thanks, tagged to a value</span></a>
+      <a class="it" href="/features/values-awards"><b><i class="fa-light fa-trophy"></i>Values awards</b><span>Monthly peer nominations</span></a>
+      <a class="it" href="/features/kudos#points"><b><i class="fa-light fa-gift"></i>Rewards</b><span>Optional points and a catalog</span></a>
+      <a class="it" href="/features/group-cards"><b><i class="fa-light fa-envelope-open-text"></i>Group cards</b><span>Everyone signs, one card</span></a>
+    </div>
+    <div><h4>Plan</h4>
+      <a class="it" href="/features/time-off"><b><i class="fa-light fa-umbrella-beach"></i>Time off</b><span>Requests and approvals</span></a>
+      <a class="it" href="/#holidays"><b><i class="fa-light fa-calendar-star"></i>Public holidays</b><span>Per person, by country</span></a>
+      <a class="it" href="/features/events"><b><i class="fa-light fa-calendar"></i>Events</b><span>RSVPs and gift funds</span></a>
+    </div>
+    <div><h4>Understand</h4>
+      <a class="it" href="/features/team-pulse"><b><i class="fa-light fa-heart-pulse"></i>Team Pulse</b><span>One question a week</span></a>
+      <a class="it" href="/#more"><b><i class="fa-light fa-chart-line"></i>Insights</b><span>Trends for HR and leads</span></a>
+      <a class="it" href="/features/manager-moments"><b><i class="fa-light fa-user-group"></i>Manager moments</b><span>Who to check on this week</span></a>
+    </div>
+    <div><h4>Connect</h4>
+      <a class="it" href="/features/team-wall"><b><i class="fa-light fa-newspaper"></i>Team wall</b><span>Posts, wins and polls</span></a>
+      <a class="it" href="/features/welcome-week"><b><i class="fa-light fa-hand-wave"></i>Welcome week</b><span>Intro, buddy and check-ins</span></a>
+      <a class="it" href="/#more"><b><i class="fa-light fa-mug-hot"></i>Rituals and clubs</b><span>Friday wins, coffee pairing</span></a>
+      <a class="it" href="/#more"><b><i class="fa-light fa-sitemap"></i>People and org chart</b><span>Who does what</span></a>
+    </div>
+    <div class="aside"><p><b>What shipped this week</b><br>Every release in plain words, also as an RSS feed.</p><a class="btn btn-outline btn-sm" href="/changelog">Read the changelog</a></div>
+  </div>
+  <div class="menu card overlay cols-3" id="m-compare" hidden>
+    <div><h4>Alternatives</h4>
+      <a class="it" href="/vs/workvivo"><b><i class="fa-light fa-scale-balanced"></i>TeamTango or Workvivo</b><span>For a team that isn&rsquo;t an enterprise</span></a>
+    </div>
+    <div><h4>Alongside</h4>
+      <a class="it" href="/vs/slack"><b><i class="fa-light fa-scale-balanced"></i>TeamTango and Slack</b><span>What chat doesn&rsquo;t keep</span></a>
+    </div>
+    <div class="aside"><p><b>Asked an assistant?</b><br>Each comparison opens with the question buyers type into ChatGPT, and gives a straight answer.</p><a class="btn btn-outline btn-sm" href="/#compare">See the questions</a></div>
+  </div>
+</div>
+<div class="mnav" id="mnav" hidden><div class="card overlay sheet">
+  <div class="head"><a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a><button class="burger" aria-label="Close menu" data-close><i class="fa-light fa-xmark"></i></button></div>
+  <details><summary>Product <i class="fa-light fa-chevron-down"></i></summary>
+    <a href="/features/kudos">Kudos and values</a><a href="/features/values-awards">Values awards</a><a href="/features/kudos#points">Rewards</a><a href="/features/group-cards">Group cards</a>
+    <a href="/features/time-off">Time off</a><a href="/#holidays">Public holidays</a><a href="/features/events">Events</a>
+    <a href="/features/team-pulse">Team Pulse</a><a href="/#more">Insights</a><a href="/features/manager-moments">Manager moments</a>
+    <a href="/features/team-wall">Team wall</a><a href="/features/welcome-week">Welcome week</a><a href="/#more">Rituals and clubs</a><a href="/#more">People and org chart</a>
+  </details>
+  <details><summary>Compare <i class="fa-light fa-chevron-down"></i></summary><a href="/vs/workvivo">TeamTango or Workvivo</a><a href="/vs/slack">TeamTango and Slack</a></details>
+  <details><summary>Resources <i class="fa-light fa-chevron-down"></i></summary><a href="/changelog">Changelog</a><a href="/#holidays">Public holidays</a></details>
+  <a class="btn btn-primary" href="#join">Join the waitlist</a>
+</div></div>
+<!-- /shell:header -->
+<main id="main" class="lp">
+<nav class="wrap crumbs" aria-label="Breadcrumb"><a href="/">Home</a><i class="fa-light fa-chevron-right"></i><a href="/#plan">Plan</a><i class="fa-light fa-chevron-right"></i><span>Time off</span></nav>
+
+<section class="hero"><div class="wrap grid">
+  <div>
+    <h1>Time off without the spreadsheet.</h1>
+    <p class="lead">People request leave from their phone, an admin approves it in the Planner, and balances update on their own. Each person's public holidays come from their own country.</p>
+    <div class="ctas"><a class="btn btn-primary btn-lg" href="#join">Join the waitlist</a><a class="btn btn-outline btn-lg" href="/#time-off">See it on the wall</a></div>
+    <p class="define">Time off in TeamTango is a leave tracker with requests, half days, allowances per leave type and public holidays by country, next to your team wall.</p>
+  </div>
+  <div class="pile">
+    <article class="post">
+      <div class="sys"><span class="ichip"><i class="fa-duotone fa-solid fa-umbrella-beach"></i></span><div><b>Amy Dawson is off from Dec 23 to Jan 1</b><div class="small muted">Vacation · approved · 6 working days</div></div></div>
+      <div class="mini-cal">
+        <span>Mon 21</span><span>Tue 22</span><span class="off">Wed 23</span><span class="off">Thu 24</span><span class="hol">Fri 25</span><span>Sat 26</span><span>Sun 27</span>
+      </div>
+    </article>
+    <div class="pair">
+      <div class="card" aria-hidden="true">
+        <div class="row"><b>Amy's vacation</b><span>2027</span></div>
+        <div class="meter"><i style="width:35%"></i></div>
+        <p>7 of 20 days used</p>
+      </div>
+      <div class="card" aria-hidden="true">
+        <div class="row"><b>Out this week</b><span>3 people</span></div>
+        <p>Amy Dawson, Paul Reed, Emma Parker (half day)</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="before"><div class="wrap">
+  <h2 class="h2">What changes when leave has a home</h2>
+  <div class="card"><table>
+    <tr><th scope="col">Today</th><th scope="col">With TeamTango</th></tr>
+    <tr><td>Requests arrive by email, chat and the corridor.</td><td>One request form, one queue for whoever approves.</td></tr>
+    <tr><td>Someone keeps a spreadsheet of who has days left.</td><td>Allowances per leave type, with balances that update when a request is approved.</td></tr>
+    <tr><td>A colleague in another country gets a holiday nobody planned for.</td><td>Each person's public holidays come from their own country and region.</td></tr>
+  </table></div>
+</div></section>
+
+<section class="flow"><div class="wrap">
+  <h2 class="h2">From a request to the calendar</h2>
+  <ol>
+    <li>
+      <div class="card" aria-hidden="true">
+        <div class="mock-row"><span>Type</span><b>Vacation</b></div>
+        <div class="mock-row"><span>From</span><b>Wed 23 Dec</b></div>
+        <div class="mock-row"><span>To</span><b>Fri 1 Jan</b></div>
+        <div class="mock-row"><span>Working days</span><b>6</b></div>
+      </div>
+      <p><b>Request it.</b> Pick vacation, sick leave, personal or other, and the dates. Half days and weekends are worked out from your own schedule.</p>
+    </li>
+    <li>
+      <div class="card" aria-hidden="true">
+        <div class="mock-row"><span><b>Amy Dawson</b> · Vacation</span><span class="chip">Pending</span></div>
+        <div class="mock-row"><span>Dec 23 – Jan 1 · 6 days</span><span class="btn btn-primary btn-sm">Approve</span></div>
+      </div>
+      <p><b>An admin approves it.</b> Admins get a notification and an email, and decide in the Planner. The requester hears back by email.</p>
+    </li>
+    <li>
+      <div class="card" aria-hidden="true">
+        <div class="mock-row"><span><i class="fa-light fa-calendar" style="margin-right:6px"></i>Google Calendar</span><span class="chip green">Synced</span></div>
+        <div class="mock-row"><span>Amy Dawson: out</span><b>Dec 23 – Jan 1</b></div>
+        <div class="mock-row"><span>Friday demo day</span><b>Jan 15</b></div>
+      </div>
+      <p><b>It shows up where people look.</b> "Out this week" on the dashboard, and a private calendar feed for Google or Outlook that also carries your events.</p>
+    </li>
+  </ol>
+</div></section>
+
+<section class="faq"><div class="wrap grid">
+  <div class="intro">
+    <h2 class="h2">Questions about time off</h2>
+    <p>Still have a question? <a href="mailto:contact@webarch.ro?subject=TeamTango%20time%20off">Write to us</a> and a person answers.</p>
+    <p>For everything else, see the <a href="/#faq">main FAQ</a>.</p>
+  </div>
+  <div class="card">
+    <details open><summary>Who approves time off?<i class="fa-light fa-chevron-down"></i></summary><p>Workspace admins and the owner approve or decline requests in the Planner. Nobody can approve their own request unless they are the only approver.</p></details>
+    <details><summary>Which public holidays are used?<i class="fa-light fa-chevron-down"></i></summary><p>Each person's own country and region, or the workspace default if they haven't set one. Admins can add company-wide days off as well.</p></details>
+    <details><summary>Can people take half days?<i class="fa-light fa-chevron-down"></i></summary><p>Yes. A request can start in the afternoon or end at lunchtime, and only the person's own working days count against their allowance.</p></details>
+    <details><summary>Can teammates see why I'm off?<i class="fa-light fa-chevron-down"></i></summary><p>No. Colleagues see that you're out, in the week view and the calendar feed, but not the leave type. Only admins see the full request.</p></details>
+  </div>
+</div></section>
+
+<section class="related"><div class="wrap">
+  <h2 class="h2">More in Plan</h2>
+  <div class="grid">
+    <a class="card hover" href="/features/events"><span class="ichip"><i class="fa-duotone fa-solid fa-calendar"></i></span><h3 class="h3">Events</h3><p>Team events with RSVPs, a reminder the day before, and gift funds kept hidden from the person they're for.</p><span class="more">See events <i class="fa-light fa-arrow-right"></i></span></a>
+    <a class="card hover" href="/#holidays"><span class="ichip"><i class="fa-duotone fa-solid fa-calendar-star"></i></span><h3 class="h3">Public holidays</h3><p>The first national holidays of 2027 for four countries, as a free lookup.</p><span class="more">See the holidays <i class="fa-light fa-arrow-right"></i></span></a>
+    <a class="card hover" href="/features/manager-moments"><span class="ichip"><i class="fa-duotone fa-solid fa-user-group"></i></span><h3 class="h3">Manager moments</h3><p>A Monday list for managers, including who is back from a long break.</p><span class="more">See manager moments <i class="fa-light fa-arrow-right"></i></span></a>
+  </div>
+</div></section>
+
+<section class="close" id="join"><div class="wrap">
+  <div class="card">
+    <div><h2 class="h2">Retire the leave spreadsheet.</h2><p>Join the waitlist and we'll email you when your workspace is ready.</p>
+    <form class="waitlist" data-source="close" novalidate>
+      <div class="field"><input class="input" type="email" name="email" placeholder="Work email" aria-label="Work email" autocomplete="email" required><button class="btn btn-primary" type="submit">Join the waitlist</button></div>
+      <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <p class="msg" role="status" aria-live="polite"></p>
+    </form></div>
+    <ol class="next" aria-label="A good order to set things up">
+      <li><span class="ichip"><i class="fa-duotone fa-solid fa-globe"></i></span><div><b>Set each person's country</b><small>Their public holidays follow from it.</small></div></li>
+      <li><span class="ichip"><i class="fa-duotone fa-solid fa-scale-balanced"></i></span><div><b>Add allowances</b><small>Per leave type, with overrides per person.</small></div></li>
+      <li><span class="ichip"><i class="fa-duotone fa-solid fa-calendar-check"></i></span><div><b>Share the calendar feed</b><small>Leave and events in Google or Outlook.</small></div></li>
+    </ol>
+  </div>
+</div></section>
+</main>
+
+<!-- shell:footer -->
+<footer class="footer"><div class="wrap">
+  <div class="cols cols-6">
+    <div><a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a><p style="margin-top:12px;max-width:260px">The team wall for kudos, time off, events and a weekly pulse.</p></div>
+    <div><h4>Recognize</h4><ul><li><a href="/features/kudos">Kudos and values</a></li><li><a href="/features/values-awards">Values awards</a></li><li><a href="/features/kudos#points">Rewards</a></li><li><a href="/features/group-cards">Group cards</a></li></ul></div>
+    <div><h4>Plan</h4><ul><li><a href="/features/time-off">Time off</a></li><li><a href="/#holidays">Public holidays</a></li><li><a href="/features/events">Events</a></li></ul></div>
+    <div><h4>Understand</h4><ul><li><a href="/features/team-pulse">Team Pulse</a></li><li><a href="/#more">Insights</a></li><li><a href="/features/manager-moments">Manager moments</a></li></ul></div>
+    <div><h4>Connect</h4><ul><li><a href="/features/team-wall">Team wall</a></li><li><a href="/features/welcome-week">Welcome week</a></li><li><a href="/#more">Rituals and clubs</a></li><li><a href="/#more">People and org chart</a></li></ul></div>
+    <div><h4>Learn</h4><ul><li><a href="/changelog">Changelog</a></li><li><a href="/vs/workvivo">TeamTango or Workvivo</a></li><li><a href="/vs/slack">TeamTango and Slack</a></li><li><a href="/#holidays">Public holidays</a></li></ul></div>
+  </div>
+  <div class="legal"><span>&copy; 2026 TeamTango</span><span><a href="/privacy">Privacy</a> &nbsp; <a href="/terms">Terms</a> &nbsp; <a href="/sitemap.xml">Sitemap</a> &nbsp; <a href="/llms.txt">llms.txt</a></span></div>
+</div></footer>
+<!-- /shell:footer -->
+
+<script src="/assets/site.js?v=2"></script>
+</body>
+</html>
