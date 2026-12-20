@@ -83,176 +83,149 @@
       ]
     }
     </script>
-    <style>
-        :root {
-            --orange-50:  #fff7ed;
-            --orange-100: #ffedd5;
-            --orange-400: #fba468;
-            --orange-500: #f97316;
-            --orange-700: #c2410c;
-            --slate-100: #f8fafc;
-            --slate-200: #eef2f6;
-            --slate-300: #d3d9e2;
-            --slate-400: #a7b1be;
-            --slate-500: #7b8798;
-            --slate-600: #5b6273;
-            --slate-800: #272e40;
-            --slate-900: #0f172b;
-            --green-100: #e3f4e9;
-            --green-700: #2f7d49;
-            --radius: 1.25rem;
-        }
-        * { margin: 0; padding: 0; box-sizing: border-box; scrollbar-width: thin; scrollbar-color: var(--slate-300) transparent; }
-        ::-webkit-scrollbar { width: 10px; }
-        ::-webkit-scrollbar-track { background: transparent; }
-        ::-webkit-scrollbar-thumb { background: var(--slate-300); border-radius: 20px; border: 2px solid transparent; background-clip: padding-box; }
-        html { overflow-x: hidden; scroll-behavior: smooth; }
-        body {
-            font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
-            background-image: linear-gradient(to bottom, #f8fcff 0%, #edf3fa 100%);
-            background-attachment: fixed;
-            color: var(--slate-900);
-            min-height: 100vh;
-        }
-        .page { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 2rem; }
-        .nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 3rem; }
-        .nav-logo { display: flex; align-items: center; text-decoration: none; }
-        .nav-logo img { width: 2.25rem; height: 2.25rem; }
-        .nav-logo span { margin-left: 0.625rem; font-size: 1.125rem; font-weight: 600; color: var(--slate-800); }
-        .button {
-            padding: 0.625rem 1.25rem; font-size: 0.9375rem; font-weight: 500; color: white;
-            background-color: var(--orange-400); border: none; border-radius: var(--radius);
-            text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;
-            transition: background-color 200ms ease;
-        }
-        .button:hover { background-color: var(--orange-500); }
-
-        .header { text-align: center; margin-bottom: 2.5rem; }
-        .header h1 { font-size: 2.25rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0.875rem; }
-        .header p { font-size: 1.0625rem; color: var(--slate-600); line-height: 1.6; max-width: 36rem; margin: 0 auto; }
-
-        .verdict {
-            background-color: var(--orange-50);
-            border: 1px solid var(--orange-100);
-            border-radius: var(--radius);
-            padding: 1.375rem 1.5rem;
-            margin-bottom: 2.5rem;
-            font-size: 0.9375rem;
-            color: var(--slate-800);
-            line-height: 1.65;
-        }
-        .verdict strong { color: var(--orange-700); }
-
-        .card {
-            background-color: white;
-            border: 1px solid var(--slate-200);
-            border-radius: var(--radius);
-            overflow: hidden;
-            margin-bottom: 2.5rem;
-        }
-        table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
-        th, td { padding: 0.875rem 1.125rem; text-align: left; border-bottom: 1px solid var(--slate-200); vertical-align: top; }
-        tr:last-child td { border-bottom: none; }
-        th { background-color: var(--slate-100); font-weight: 600; color: var(--slate-800); font-size: 0.8125rem; }
-        td:first-child { font-weight: 500; color: var(--slate-800); width: 30%; }
-        td { color: var(--slate-600); line-height: 1.5; }
-        td .yes { color: var(--green-700); }
-        td .no { color: var(--slate-400); }
-
-        .prose { margin-bottom: 2.5rem; }
-        .prose h2 { font-size: 1.375rem; font-weight: 700; margin-bottom: 0.75rem; }
-        .prose p { font-size: 0.9375rem; color: var(--slate-600); line-height: 1.7; margin-bottom: 1rem; }
-
-        .faq-item { background: white; border: 1px solid var(--slate-200); border-radius: var(--radius); padding: 1.375rem 1.5rem; margin-bottom: 0.75rem; }
-        .faq-item h3 { font-size: 0.9375rem; font-weight: 600; margin-bottom: 0.5rem; }
-        .faq-item p { font-size: 0.9023rem; color: var(--slate-600); line-height: 1.65; }
-
-        .cta-card {
-            background-color: white; border: 1px solid var(--slate-200); border-radius: var(--radius);
-            padding: 2.25rem 2rem; text-align: center; margin-top: 3rem;
-        }
-        .cta-card h2 { font-size: 1.375rem; font-weight: 700; margin-bottom: 0.5rem; }
-        .cta-card p { font-size: 0.9375rem; color: var(--slate-500); margin-bottom: 1.5rem; }
-
-        footer { text-align: center; font-size: 0.75rem; color: var(--slate-400); margin-top: 3rem; line-height: 1.8; }
-        footer a { color: var(--slate-500); }
-
-        @media (max-width: 640px) {
-            .header h1 { font-size: 1.75rem; }
-            th, td { padding: 0.625rem 0.75rem; }
-        }
-    </style>
+    <link rel="stylesheet" href="/assets/site.css?v=2">
 </head>
-<body>
-    <div class="page">
-        <nav class="nav" aria-label="Main navigation">
-            <a class="nav-logo" href="/">
-                <img src="/teamtango-logo.png" alt="TeamTango logo" width="36" height="36">
-                <span>TeamTango</span>
-            </a>
-            <a class="button" href="/">Join Waitlist</a>
-        </nav>
+<body data-source="vs-slack">
+<a class="skip" href="#main">Skip to content</a>
 
-        <header class="header">
-            <h1>TeamTango vs Slack</h1>
-            <p>Trick question — you'll probably use both. Here's what chat is great at, and what it quietly loses.</p>
-        </header>
-
-        <div class="verdict">
-            <strong>TL;DR:</strong> Slack is where work conversations happen, and TeamTango doesn't try to replace it. But chat is ephemeral by design — kudos scroll away in minutes, birthdays get missed, and time off drowns in threads. TeamTango is the persistent culture layer next to your chat: recognition, celebrations, events, and PTO that stay visible and measurable. TeamTango is in development — <a href="/">join the waitlist</a>.
-        </div>
-
-        <div class="card">
-            <table>
-                <thead>
-                    <tr><th scope="col"></th><th scope="col">TeamTango</th><th scope="col">Slack (or any chat tool)</th></tr>
-                </thead>
-                <tbody>
-                    <tr><td>Primary job</td><td>Team culture: recognition, celebrations, time off</td><td>Real-time conversation</td></tr>
-                    <tr><td>Content lifespan</td><td>Persistent wall — browsable history of wins &amp; kudos</td><td>Minutes to hours before it scrolls away</td></tr>
-                    <tr><td>Recognition</td><td><span class="yes">First-class</span> — kudos posts with @mentions, reactions, comment threads</td><td>A #kudos channel that fades fast</td></tr>
-                    <tr><td>Celebrations</td><td><span class="yes">Automated</span> — birthdays &amp; anniversaries posted for the team</td><td><span class="no">Manual</span> — someone has to remember</td></tr>
-                    <tr><td>Time off</td><td><span class="yes">Built in</span> — requests, approvals, balances, team calendar</td><td><span class="no">Not a feature</span> — status emojis and threads</td></tr>
-                    <tr><td>Engagement signal</td><td><span class="yes">Measured</span> — participation, trends, team pulse</td><td><span class="no">Invisible</span></td></tr>
-                    <tr><td>Noise level</td><td>Low — a feed you check, not a firehose</td><td>High — that's the point of chat</td></tr>
-                </tbody>
-            </table>
-        </div>
-
-        <section class="prose">
-            <h2>Chat is a firehose. Culture needs a shelf.</h2>
-            <p>Every team has watched it happen: someone posts a heartfelt thank-you in the team channel, three people react, and by lunchtime it's buried under deploy notifications and lunch plans. The recognition happened — and then it effectively didn't. New joiners can't see it, the person's manager misses it, and six months later there's no trace of who's been lifting the team.</p>
-            <p>TeamTango gives those moments a permanent home. Kudos, milestones, celebrations, and events live on a team wall where they stay visible, accumulate into a story of the team, and feed an engagement pulse you can actually read.</p>
-        </section>
-
-        <section class="prose">
-            <h2>Better together</h2>
-            <p>The healthy setup isn't either/or: chat stays the place for fast conversation, and TeamTango is where the durable stuff lands. TeamTango already posts wall activity, celebrations, and time-off updates into a Slack channel, so the two stay connected.</p>
-        </section>
-
-        <section aria-labelledby="faq-heading">
-            <div class="prose"><h2 id="faq-heading">Common questions</h2></div>
-            <div class="faq-item">
-                <h3>Does TeamTango replace Slack?</h3>
-                <p>No — and it doesn't try to. Slack is where work conversations happen. TeamTango is the persistent culture layer next to it. Many teams will use both, and TeamTango can post wall activity, celebrations, and time-off updates straight into a Slack channel.</p>
-            </div>
-            <div class="faq-item">
-                <h3>Why not just use a #kudos channel?</h3>
-                <p>A #kudos channel works for a week. Then messages scroll away, nobody sees recognition older than a day, birthdays still get missed, there's no participation signal, and time off lives in yet another tool. TeamTango keeps recognition persistent, automates celebrations, measures engagement, and includes proper time-off management.</p>
-            </div>
-        </section>
-
-        <section class="cta-card" aria-label="Join the waitlist">
-            <h2>Give your team's wins a permanent home</h2>
-            <p>Join the waitlist for early access when TeamTango launches.</p>
-            <a class="button" href="/">Join the Waitlist</a>
-        </section>
-
-        <footer>
-            <p><a href="/">Home</a> &middot;<a href="/changelog">Changelog</a> &middot; <a href="/vs/workvivo">vs Workvivo</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a></p>
-            <p>Slack is a trademark of Salesforce, Inc. This comparison reflects publicly available information as of June 2026.</p>
-            <p>&copy; 2026 TeamTango. All rights reserved.</p>
-        </footer>
+<!-- shell:header -->
+<div class="topbar-shell">
+  <header class="topbar">
+    <a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a>
+    <nav class="topnav" aria-label="Main">
+      <button aria-expanded="false" aria-controls="m-product">Product <i class="fa-light fa-chevron-down"></i></button>
+      <button aria-expanded="false" aria-controls="m-compare">Compare <i class="fa-light fa-chevron-down"></i></button>
+      <a href="/changelog">Changelog</a>
+    </nav>
+    <div class="spacer"></div>
+    <a class="btn btn-primary btn-sm" href="#join">Join the waitlist</a>
+    <button class="burger" aria-label="Open menu" aria-controls="mnav" aria-expanded="false"><i class="fa-light fa-bars"></i></button>
+  </header>
+  <div class="menu card overlay cols-5" id="m-product" hidden>
+    <div><h4>Recognize</h4>
+      <a class="it" href="/features/kudos"><b><i class="fa-light fa-hands-clapping"></i>Kudos and values</b><span>Public thanks, tagged to a value</span></a>
+      <a class="it" href="/#values-awards"><b><i class="fa-light fa-trophy"></i>Values awards</b><span>Monthly peer nominations</span></a>
+      <a class="it" href="/features/kudos#points"><b><i class="fa-light fa-gift"></i>Rewards</b><span>Optional points and a catalog</span></a>
+      <a class="it" href="/#group-cards"><b><i class="fa-light fa-envelope-open-text"></i>Group cards</b><span>Everyone signs, one card</span></a>
     </div>
+    <div><h4>Plan</h4>
+      <a class="it" href="/#time-off"><b><i class="fa-light fa-umbrella-beach"></i>Time off</b><span>Requests and approvals</span></a>
+      <a class="it" href="/#holidays"><b><i class="fa-light fa-calendar-star"></i>Public holidays</b><span>Per person, by country</span></a>
+      <a class="it" href="/#events"><b><i class="fa-light fa-calendar"></i>Events</b><span>RSVPs and gift funds</span></a>
+    </div>
+    <div><h4>Understand</h4>
+      <a class="it" href="/#team-pulse"><b><i class="fa-light fa-heart-pulse"></i>Team Pulse</b><span>One question a week</span></a>
+      <a class="it" href="/#more"><b><i class="fa-light fa-chart-line"></i>Insights</b><span>Trends for HR and leads</span></a>
+      <a class="it" href="/#manager-moments"><b><i class="fa-light fa-user-group"></i>Manager moments</b><span>Who to check on this week</span></a>
+    </div>
+    <div><h4>Connect</h4>
+      <a class="it" href="/#team-wall"><b><i class="fa-light fa-newspaper"></i>Team wall</b><span>Posts, wins and polls</span></a>
+      <a class="it" href="/#welcome-week"><b><i class="fa-light fa-hand-wave"></i>Welcome week</b><span>Intro, buddy and check-ins</span></a>
+      <a class="it" href="/#more"><b><i class="fa-light fa-mug-hot"></i>Rituals and clubs</b><span>Friday wins, coffee pairing</span></a>
+      <a class="it" href="/#more"><b><i class="fa-light fa-sitemap"></i>People and org chart</b><span>Who does what</span></a>
+    </div>
+    <div class="aside"><p><b>What shipped this week</b><br>Every release in plain words, also as an RSS feed.</p><a class="btn btn-outline btn-sm" href="/changelog">Read the changelog</a></div>
+  </div>
+  <div class="menu card overlay cols-3" id="m-compare" hidden>
+    <div><h4>Alternatives</h4>
+      <a class="it" href="/vs/workvivo"><b><i class="fa-light fa-scale-balanced"></i>TeamTango or Workvivo</b><span>For a team that isn&rsquo;t an enterprise</span></a>
+    </div>
+    <div><h4>Alongside</h4>
+      <a class="it" href="/vs/slack"><b><i class="fa-light fa-scale-balanced"></i>TeamTango and Slack</b><span>What chat doesn&rsquo;t keep</span></a>
+    </div>
+    <div class="aside"><p><b>Asked an assistant?</b><br>Each comparison opens with the question buyers type into ChatGPT, and gives a straight answer.</p><a class="btn btn-outline btn-sm" href="/#compare">See the questions</a></div>
+  </div>
+</div>
+<div class="mnav" id="mnav" hidden><div class="card overlay sheet">
+  <div class="head"><a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a><button class="burger" aria-label="Close menu" data-close><i class="fa-light fa-xmark"></i></button></div>
+  <details><summary>Product <i class="fa-light fa-chevron-down"></i></summary>
+    <a href="/features/kudos">Kudos and values</a><a href="/#values-awards">Values awards</a><a href="/features/kudos#points">Rewards</a><a href="/#group-cards">Group cards</a>
+    <a href="/#time-off">Time off</a><a href="/#holidays">Public holidays</a><a href="/#events">Events</a>
+    <a href="/#team-pulse">Team Pulse</a><a href="/#more">Insights</a><a href="/#manager-moments">Manager moments</a>
+    <a href="/#team-wall">Team wall</a><a href="/#welcome-week">Welcome week</a><a href="/#more">Rituals and clubs</a><a href="/#more">People and org chart</a>
+  </details>
+  <details><summary>Compare <i class="fa-light fa-chevron-down"></i></summary><a href="/vs/workvivo">TeamTango or Workvivo</a><a href="/vs/slack">TeamTango and Slack</a></details>
+  <details><summary>Resources <i class="fa-light fa-chevron-down"></i></summary><a href="/changelog">Changelog</a><a href="/#holidays">Public holidays</a></details>
+  <a class="btn btn-primary" href="#join">Join the waitlist</a>
+</div></div>
+<!-- /shell:header -->
+<main id="main" class="doc-page"><div class="wrap narrow">
+    <header class="doc-head">
+        <h1>TeamTango vs Slack</h1>
+        <p>Trick question — you'll probably use both. Here's what chat is great at, and what it quietly loses.</p>
+    </header>
+
+    <div class="verdict">
+        <strong>TL;DR:</strong> Slack is where work conversations happen, and TeamTango doesn't try to replace it. But chat is ephemeral by design — kudos scroll away in minutes, birthdays get missed, and time off drowns in threads. TeamTango is the persistent culture layer next to your chat: recognition, celebrations, events, and PTO that stay visible and measurable. TeamTango is in development — <a href="/">join the waitlist</a>.
+    </div>
+
+    <div class="card">
+        <table>
+            <thead>
+                <tr><th scope="col"></th><th scope="col">TeamTango</th><th scope="col">Slack (or any chat tool)</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Primary job</td><td>Team culture: recognition, celebrations, time off</td><td>Real-time conversation</td></tr>
+                <tr><td>Content lifespan</td><td>Persistent wall — browsable history of wins &amp; kudos</td><td>Minutes to hours before it scrolls away</td></tr>
+                <tr><td>Recognition</td><td><span class="yes">First-class</span> — kudos posts with @mentions, reactions, comment threads</td><td>A #kudos channel that fades fast</td></tr>
+                <tr><td>Celebrations</td><td><span class="yes">Automated</span> — birthdays &amp; anniversaries posted for the team</td><td><span class="no">Manual</span> — someone has to remember</td></tr>
+                <tr><td>Time off</td><td><span class="yes">Built in</span> — requests, approvals, balances, team calendar</td><td><span class="no">Not a feature</span> — status emojis and threads</td></tr>
+                <tr><td>Engagement signal</td><td><span class="yes">Measured</span> — participation, trends, team pulse</td><td><span class="no">Invisible</span></td></tr>
+                <tr><td>Noise level</td><td>Low — a feed you check, not a firehose</td><td>High — that's the point of chat</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <section class="prose">
+        <h2>Chat is a firehose. Culture needs a shelf.</h2>
+        <p>Every team has watched it happen: someone posts a heartfelt thank-you in the team channel, three people react, and by lunchtime it's buried under deploy notifications and lunch plans. The recognition happened — and then it effectively didn't. New joiners can't see it, the person's manager misses it, and six months later there's no trace of who's been lifting the team.</p>
+        <p>TeamTango gives those moments a permanent home. Kudos, milestones, celebrations, and events live on a team wall where they stay visible, accumulate into a story of the team, and feed an engagement pulse you can actually read.</p>
+    </section>
+
+    <section class="prose">
+        <h2>Better together</h2>
+        <p>The healthy setup isn't either/or: chat stays the place for fast conversation, and TeamTango is where the durable stuff lands. TeamTango already posts wall activity, celebrations, and time-off updates into a Slack channel, so the two stay connected.</p>
+    </section>
+
+    <section aria-labelledby="faq-heading">
+        <div class="prose"><h2 id="faq-heading">Common questions</h2></div>
+        <div class="faq-item">
+            <h3>Does TeamTango replace Slack?</h3>
+            <p>No — and it doesn't try to. Slack is where work conversations happen. TeamTango is the persistent culture layer next to it. Many teams will use both, and TeamTango can post wall activity, celebrations, and time-off updates straight into a Slack channel.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Why not just use a #kudos channel?</h3>
+            <p>A #kudos channel works for a week. Then messages scroll away, nobody sees recognition older than a day, birthdays still get missed, there's no participation signal, and time off lives in yet another tool. TeamTango keeps recognition persistent, automates celebrations, measures engagement, and includes proper time-off management.</p>
+        </div>
+    </section>
+
+    <section class="join-card card" id="join">
+  <h2 class="h2">Give your team's wins a permanent home</h2>
+  <p>Join the waitlist for early access when TeamTango launches.</p>
+  <form class="waitlist" data-source="close" novalidate>
+    <div class="field"><input class="input" type="email" name="email" placeholder="Work email" aria-label="Work email" autocomplete="email" required><button class="btn btn-primary" type="submit">Join the waitlist</button></div>
+    <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="msg" role="status" aria-live="polite"></p>
+  </form>
+</section>
+
+    <p class="fine-print">Slack is a trademark of Salesforce, Inc. This comparison reflects publicly available information as of June 2026.</p>
+</div></main>
+
+<!-- shell:footer -->
+<footer class="footer"><div class="wrap">
+  <div class="cols cols-6">
+    <div><a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a><p style="margin-top:12px;max-width:260px">The team wall for kudos, time off, events and a weekly pulse.</p></div>
+    <div><h4>Recognize</h4><ul><li><a href="/features/kudos">Kudos and values</a></li><li><a href="/#values-awards">Values awards</a></li><li><a href="/features/kudos#points">Rewards</a></li><li><a href="/#group-cards">Group cards</a></li></ul></div>
+    <div><h4>Plan</h4><ul><li><a href="/#time-off">Time off</a></li><li><a href="/#holidays">Public holidays</a></li><li><a href="/#events">Events</a></li></ul></div>
+    <div><h4>Understand</h4><ul><li><a href="/#team-pulse">Team Pulse</a></li><li><a href="/#more">Insights</a></li><li><a href="/#manager-moments">Manager moments</a></li></ul></div>
+    <div><h4>Connect</h4><ul><li><a href="/#team-wall">Team wall</a></li><li><a href="/#welcome-week">Welcome week</a></li><li><a href="/#more">Rituals and clubs</a></li><li><a href="/#more">People and org chart</a></li></ul></div>
+    <div><h4>Learn</h4><ul><li><a href="/changelog">Changelog</a></li><li><a href="/vs/workvivo">TeamTango or Workvivo</a></li><li><a href="/vs/slack">TeamTango and Slack</a></li><li><a href="/#holidays">Public holidays</a></li></ul></div>
+  </div>
+  <div class="legal"><span>&copy; 2026 TeamTango</span><span><a href="/privacy">Privacy</a> &nbsp; <a href="/terms">Terms</a> &nbsp; <a href="/sitemap.xml">Sitemap</a> &nbsp; <a href="/llms.txt">llms.txt</a></span></div>
+</div></footer>
+<!-- /shell:footer -->
+
+<script src="/assets/site.js?v=2"></script>
 </body>
 </html>

@@ -29,137 +29,142 @@
 
     <!-- Privacy-friendly analytics (umami, self-hosted) -->
     <script defer src="https://analytics.webarch.ro/script.js" data-website-id="ed2d1e4b-2423-433c-a028-f5c64a91d345"></script>
-
-    <style>
-        :root {
-            --orange-100: #ffedd5;
-            --orange-400: #fba468;
-            --orange-500: #f97316;
-            --orange-700: #c2410c;
-            --slate-200: #eef2f6;
-            --slate-400: #a7b1be;
-            --slate-500: #7b8798;
-            --slate-600: #5b6273;
-            --slate-800: #272e40;
-            --slate-900: #0f172b;
-            --radius: 1.25rem;
-        }
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { overflow-x: hidden; scroll-behavior: smooth; }
-        body {
-            font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
-            background-image: linear-gradient(to bottom, #f8fcff 0%, #edf3fa 100%);
-            background-attachment: fixed;
-            color: var(--slate-900);
-            min-height: 100vh;
-        }
-        .page { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 2rem; }
-
-        .nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 3rem; }
-        .nav-logo { display: flex; align-items: center; text-decoration: none; }
-        .nav-logo img { width: 2.25rem; height: 2.25rem; }
-        .nav-logo span { margin-left: 0.625rem; font-size: 1.125rem; font-weight: 600; color: var(--slate-800); }
-        .button {
-            padding: 0.625rem 1.25rem; font-size: 0.9375rem; font-weight: 500;
-            color: white; background-color: var(--orange-400); border: none;
-            border-radius: var(--radius); text-decoration: none;
-            transition: background-color 200ms ease;
-        }
-        .button:hover { background-color: var(--orange-500); }
-
-        .header { text-align: center; margin-bottom: 2.5rem; }
-        .header h1 { font-size: 2.5rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0.75rem; }
-        .header p { font-size: 0.9375rem; color: var(--slate-500); }
-
-        .doc {
-            background-color: white;
-            border: 1px solid var(--slate-200);
-            border-radius: var(--radius);
-            padding: 2.25rem 2.25rem 1.5rem;
-        }
-        .doc h2 { font-size: 1.1875rem; font-weight: 600; margin: 2rem 0 0.625rem; }
-        .doc h2:first-child { margin-top: 0; }
-        .doc p, .doc li { font-size: 0.9375rem; color: var(--slate-600); line-height: 1.7; }
-        .doc p { margin-bottom: 0.75rem; }
-        .doc ul { padding-left: 1.25rem; margin-bottom: 0.75rem; }
-        .doc li { margin-bottom: 0.375rem; }
-        .doc strong { color: var(--slate-800); font-weight: 600; }
-        .doc a { color: var(--orange-700); }
-
-        footer { text-align: center; font-size: 0.75rem; color: var(--slate-400); margin-top: 3rem; line-height: 1.8; }
-        footer a { color: var(--slate-500); }
-
-        @media (max-width: 640px) {
-            .header h1 { font-size: 1.875rem; }
-            .doc { padding: 1.5rem 1.25rem 1rem; }
-        }
-    </style>
+    <script src="https://kit.fontawesome.com/9d720d09b4.js" crossorigin="anonymous" defer></script>
+    <link rel="stylesheet" href="/assets/site.css?v=2">
 </head>
 <body>
-    <div class="page">
-        <nav class="nav" aria-label="Main navigation">
-            <a class="nav-logo" href="/">
-                <img src="/teamtango-logo.png" alt="TeamTango logo" width="36" height="36">
-                <span>TeamTango</span>
-            </a>
-            <a class="button" href="https://app.teamtango.io">Sign in</a>
-        </nav>
+<a class="skip" href="#main">Skip to content</a>
 
-        <header class="header">
-            <h1>Terms of Service</h1>
-            <p>Last updated: December 19, 2026</p>
-        </header>
-
-        <article class="doc">
-            <h2>About these terms</h2>
-            <p>These terms apply to TeamTango, the app at <a href="https://app.teamtango.io">app.teamtango.io</a>, provided by <strong>MYWEBARCH SERVICES SRL</strong>, Romania (fiscal code 34389566, trade register no. J2015004725404, registered office: Bd. 1 Decembrie 1918 nr. 35, bl. L14, sc. 5, et. 8, ap. 210, camera 2, Sector 3, 032456 Bucharest), "we" below. By creating an account or using TeamTango you agree to them. If you use TeamTango for an organization, you accept them on its behalf and confirm you may do so.</p>
-
-            <h2>Your account</h2>
-            <ul>
-                <li>You must be at least 16 and give accurate sign-up details.</li>
-                <li>Keep your password safe. You are responsible for what happens under your account.</li>
-                <li>The person who creates a workspace is its owner. Owners and administrators decide who joins, what they can do, and which integrations are connected.</li>
-            </ul>
-
-            <h2>Acceptable use</h2>
-            <p>Don't use TeamTango to:</p>
-            <ul>
-                <li>post anything unlawful, harassing, discriminatory or that infringes someone else's rights;</li>
-                <li>upload malware, or try to break, overload or get around the security of the service;</li>
-                <li>access workspaces or data you were not invited to;</li>
-                <li>send spam, or scrape or resell the service.</li>
-            </ul>
-            <p>We may suspend accounts or remove content that breaks these rules, and will tell you why where we can.</p>
-
-            <h2>Your content</h2>
-            <p>What you and your colleagues post stays yours, or your organization's. You give us only the permission we need to store it, show it to the people in your workspace and send it to the integrations your workspace sets up. How we handle personal data is described in our <a href="/privacy">Privacy Policy</a>.</p>
-
-            <h2>The service</h2>
-            <p>TeamTango is under active development. We add, change and occasionally remove features, and we aim to keep it available but cannot promise it will be uninterrupted or error-free. We keep daily backups, but you should export anything you cannot afford to lose.</p>
-
-            <h2>Price</h2>
-            <p>TeamTango is free during early access. Pricing will be announced at launch. We will tell workspace owners before paid plans start, and nothing will be charged without their agreement.</p>
-
-            <h2>Ending</h2>
-            <p>You can delete your account at any time from <strong>Settings &rsaquo; Account</strong>, and workspace owners can delete their workspace. We may close an account that seriously or repeatedly breaks these terms. What happens to the data then is described in the Privacy Policy.</p>
-
-            <h2>Liability</h2>
-            <p>The service is provided "as is". To the extent the law allows, we are not liable for indirect or consequential losses, such as lost profits or lost data, and our total liability is limited to the amount you paid us in the 12 months before the claim. Nothing in these terms limits liability that cannot be limited by law, such as for intent or gross negligence.</p>
-
-            <h2>Changes</h2>
-            <p>We may update these terms. We will change the date at the top and, for significant changes, tell account holders by email or in the app before they take effect. If you keep using TeamTango after that, the new terms apply.</p>
-
-            <h2>Law and disputes</h2>
-            <p>These terms are governed by Romanian law. Disputes go to the competent courts of Romania, without taking away any protection a consumer has under the law of the country where they live.</p>
-
-            <h2>Contact</h2>
-            <p>Questions about these terms: <a href="mailto:contact@webarch.ro">contact@webarch.ro</a>.</p>
-        </article>
-
-        <footer>
-            <p><a href="/">Home</a> &middot;<a href="/changelog">Changelog</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a></p>
-            <p>&copy; 2026 TeamTango. All rights reserved.</p>
-        </footer>
+<!-- shell:header -->
+<div class="topbar-shell">
+  <header class="topbar">
+    <a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a>
+    <nav class="topnav" aria-label="Main">
+      <button aria-expanded="false" aria-controls="m-product">Product <i class="fa-light fa-chevron-down"></i></button>
+      <button aria-expanded="false" aria-controls="m-compare">Compare <i class="fa-light fa-chevron-down"></i></button>
+      <a href="/changelog">Changelog</a>
+    </nav>
+    <div class="spacer"></div>
+    <a class="btn btn-primary btn-sm" href="/#signup">Join the waitlist</a>
+    <button class="burger" aria-label="Open menu" aria-controls="mnav" aria-expanded="false"><i class="fa-light fa-bars"></i></button>
+  </header>
+  <div class="menu card overlay cols-5" id="m-product" hidden>
+    <div><h4>Recognize</h4>
+      <a class="it" href="/features/kudos"><b><i class="fa-light fa-hands-clapping"></i>Kudos and values</b><span>Public thanks, tagged to a value</span></a>
+      <a class="it" href="/#values-awards"><b><i class="fa-light fa-trophy"></i>Values awards</b><span>Monthly peer nominations</span></a>
+      <a class="it" href="/features/kudos#points"><b><i class="fa-light fa-gift"></i>Rewards</b><span>Optional points and a catalog</span></a>
+      <a class="it" href="/#group-cards"><b><i class="fa-light fa-envelope-open-text"></i>Group cards</b><span>Everyone signs, one card</span></a>
     </div>
+    <div><h4>Plan</h4>
+      <a class="it" href="/#time-off"><b><i class="fa-light fa-umbrella-beach"></i>Time off</b><span>Requests and approvals</span></a>
+      <a class="it" href="/#holidays"><b><i class="fa-light fa-calendar-star"></i>Public holidays</b><span>Per person, by country</span></a>
+      <a class="it" href="/#events"><b><i class="fa-light fa-calendar"></i>Events</b><span>RSVPs and gift funds</span></a>
+    </div>
+    <div><h4>Understand</h4>
+      <a class="it" href="/#team-pulse"><b><i class="fa-light fa-heart-pulse"></i>Team Pulse</b><span>One question a week</span></a>
+      <a class="it" href="/#more"><b><i class="fa-light fa-chart-line"></i>Insights</b><span>Trends for HR and leads</span></a>
+      <a class="it" href="/#manager-moments"><b><i class="fa-light fa-user-group"></i>Manager moments</b><span>Who to check on this week</span></a>
+    </div>
+    <div><h4>Connect</h4>
+      <a class="it" href="/#team-wall"><b><i class="fa-light fa-newspaper"></i>Team wall</b><span>Posts, wins and polls</span></a>
+      <a class="it" href="/#welcome-week"><b><i class="fa-light fa-hand-wave"></i>Welcome week</b><span>Intro, buddy and check-ins</span></a>
+      <a class="it" href="/#more"><b><i class="fa-light fa-mug-hot"></i>Rituals and clubs</b><span>Friday wins, coffee pairing</span></a>
+      <a class="it" href="/#more"><b><i class="fa-light fa-sitemap"></i>People and org chart</b><span>Who does what</span></a>
+    </div>
+    <div class="aside"><p><b>What shipped this week</b><br>Every release in plain words, also as an RSS feed.</p><a class="btn btn-outline btn-sm" href="/changelog">Read the changelog</a></div>
+  </div>
+  <div class="menu card overlay cols-3" id="m-compare" hidden>
+    <div><h4>Alternatives</h4>
+      <a class="it" href="/vs/workvivo"><b><i class="fa-light fa-scale-balanced"></i>TeamTango or Workvivo</b><span>For a team that isn&rsquo;t an enterprise</span></a>
+    </div>
+    <div><h4>Alongside</h4>
+      <a class="it" href="/vs/slack"><b><i class="fa-light fa-scale-balanced"></i>TeamTango and Slack</b><span>What chat doesn&rsquo;t keep</span></a>
+    </div>
+    <div class="aside"><p><b>Asked an assistant?</b><br>Each comparison opens with the question buyers type into ChatGPT, and gives a straight answer.</p><a class="btn btn-outline btn-sm" href="/#compare">See the questions</a></div>
+  </div>
+</div>
+<div class="mnav" id="mnav" hidden><div class="card overlay sheet">
+  <div class="head"><a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a><button class="burger" aria-label="Close menu" data-close><i class="fa-light fa-xmark"></i></button></div>
+  <details><summary>Product <i class="fa-light fa-chevron-down"></i></summary>
+    <a href="/features/kudos">Kudos and values</a><a href="/#values-awards">Values awards</a><a href="/features/kudos#points">Rewards</a><a href="/#group-cards">Group cards</a>
+    <a href="/#time-off">Time off</a><a href="/#holidays">Public holidays</a><a href="/#events">Events</a>
+    <a href="/#team-pulse">Team Pulse</a><a href="/#more">Insights</a><a href="/#manager-moments">Manager moments</a>
+    <a href="/#team-wall">Team wall</a><a href="/#welcome-week">Welcome week</a><a href="/#more">Rituals and clubs</a><a href="/#more">People and org chart</a>
+  </details>
+  <details><summary>Compare <i class="fa-light fa-chevron-down"></i></summary><a href="/vs/workvivo">TeamTango or Workvivo</a><a href="/vs/slack">TeamTango and Slack</a></details>
+  <details><summary>Resources <i class="fa-light fa-chevron-down"></i></summary><a href="/changelog">Changelog</a><a href="/#holidays">Public holidays</a></details>
+  <a class="btn btn-primary" href="/#signup">Join the waitlist</a>
+</div></div>
+<!-- /shell:header -->
+<main id="main" class="doc-page"><div class="wrap narrow">
+    <header class="doc-head">
+        <h1>Terms of Service</h1>
+        <p>Last updated: December 19, 2026</p>
+    </header>
+
+    <article class="doc">
+        <h2>About these terms</h2>
+        <p>These terms apply to TeamTango, the app at <a href="https://app.teamtango.io">app.teamtango.io</a>, provided by <strong>MYWEBARCH SERVICES SRL</strong>, Romania (fiscal code 34389566, trade register no. J2015004725404, registered office: Bd. 1 Decembrie 1918 nr. 35, bl. L14, sc. 5, et. 8, ap. 210, camera 2, Sector 3, 032456 Bucharest), "we" below. By creating an account or using TeamTango you agree to them. If you use TeamTango for an organization, you accept them on its behalf and confirm you may do so.</p>
+
+        <h2>Your account</h2>
+        <ul>
+            <li>You must be at least 16 and give accurate sign-up details.</li>
+            <li>Keep your password safe. You are responsible for what happens under your account.</li>
+            <li>The person who creates a workspace is its owner. Owners and administrators decide who joins, what they can do, and which integrations are connected.</li>
+        </ul>
+
+        <h2>Acceptable use</h2>
+        <p>Don't use TeamTango to:</p>
+        <ul>
+            <li>post anything unlawful, harassing, discriminatory or that infringes someone else's rights;</li>
+            <li>upload malware, or try to break, overload or get around the security of the service;</li>
+            <li>access workspaces or data you were not invited to;</li>
+            <li>send spam, or scrape or resell the service.</li>
+        </ul>
+        <p>We may suspend accounts or remove content that breaks these rules, and will tell you why where we can.</p>
+
+        <h2>Your content</h2>
+        <p>What you and your colleagues post stays yours, or your organization's. You give us only the permission we need to store it, show it to the people in your workspace and send it to the integrations your workspace sets up. How we handle personal data is described in our <a href="/privacy">Privacy Policy</a>.</p>
+
+        <h2>The service</h2>
+        <p>TeamTango is under active development. We add, change and occasionally remove features, and we aim to keep it available but cannot promise it will be uninterrupted or error-free. We keep daily backups, but you should export anything you cannot afford to lose.</p>
+
+        <h2>Price</h2>
+        <p>TeamTango is free during early access. Pricing will be announced at launch. We will tell workspace owners before paid plans start, and nothing will be charged without their agreement.</p>
+
+        <h2>Ending</h2>
+        <p>You can delete your account at any time from <strong>Settings &rsaquo; Account</strong>, and workspace owners can delete their workspace. We may close an account that seriously or repeatedly breaks these terms. What happens to the data then is described in the Privacy Policy.</p>
+
+        <h2>Liability</h2>
+        <p>The service is provided "as is". To the extent the law allows, we are not liable for indirect or consequential losses, such as lost profits or lost data, and our total liability is limited to the amount you paid us in the 12 months before the claim. Nothing in these terms limits liability that cannot be limited by law, such as for intent or gross negligence.</p>
+
+        <h2>Changes</h2>
+        <p>We may update these terms. We will change the date at the top and, for significant changes, tell account holders by email or in the app before they take effect. If you keep using TeamTango after that, the new terms apply.</p>
+
+        <h2>Law and disputes</h2>
+        <p>These terms are governed by Romanian law. Disputes go to the competent courts of Romania, without taking away any protection a consumer has under the law of the country where they live.</p>
+
+        <h2>Contact</h2>
+        <p>Questions about these terms: <a href="mailto:contact@webarch.ro">contact@webarch.ro</a>.</p>
+    </article>
+
+    
+</div></main>
+
+<!-- shell:footer -->
+<footer class="footer"><div class="wrap">
+  <div class="cols cols-6">
+    <div><a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a><p style="margin-top:12px;max-width:260px">The team wall for kudos, time off, events and a weekly pulse.</p></div>
+    <div><h4>Recognize</h4><ul><li><a href="/features/kudos">Kudos and values</a></li><li><a href="/#values-awards">Values awards</a></li><li><a href="/features/kudos#points">Rewards</a></li><li><a href="/#group-cards">Group cards</a></li></ul></div>
+    <div><h4>Plan</h4><ul><li><a href="/#time-off">Time off</a></li><li><a href="/#holidays">Public holidays</a></li><li><a href="/#events">Events</a></li></ul></div>
+    <div><h4>Understand</h4><ul><li><a href="/#team-pulse">Team Pulse</a></li><li><a href="/#more">Insights</a></li><li><a href="/#manager-moments">Manager moments</a></li></ul></div>
+    <div><h4>Connect</h4><ul><li><a href="/#team-wall">Team wall</a></li><li><a href="/#welcome-week">Welcome week</a></li><li><a href="/#more">Rituals and clubs</a></li><li><a href="/#more">People and org chart</a></li></ul></div>
+    <div><h4>Learn</h4><ul><li><a href="/changelog">Changelog</a></li><li><a href="/vs/workvivo">TeamTango or Workvivo</a></li><li><a href="/vs/slack">TeamTango and Slack</a></li><li><a href="/#holidays">Public holidays</a></li></ul></div>
+  </div>
+  <div class="legal"><span>&copy; 2026 TeamTango</span><span><a href="/privacy">Privacy</a> &nbsp; <a href="/terms">Terms</a> &nbsp; <a href="/sitemap.xml">Sitemap</a> &nbsp; <a href="/llms.txt">llms.txt</a></span></div>
+</div></footer>
+<!-- /shell:footer -->
+
+<script src="/assets/site.js?v=2"></script>
 </body>
 </html>
