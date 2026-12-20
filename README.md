@@ -10,6 +10,8 @@ teamtango-waitlist/
 ├── public/              # Everything web-served lives here (and ONLY here)
 │   ├── index.html       # Homepage: composer hero, feed grouped Recognize/Plan/Understand/Connect, FAQ, holidays
 │   ├── features/        # Feature pages (/features/kudos), same header/menus/footer as the homepage
+│   ├── vs/              # Comparison pages (/vs/slack, /vs/workvivo)
+│   ├── changelog.html, 404.html
 │   ├── assets/          # site.css (design tokens + components) and site.js (menus, tabs, waitlist forms)
 │   ├── privacy.html     # Privacy policy (covers app.teamtango.io + this site; linked from Google OAuth Branding)
 │   ├── terms.html       # Terms of service
@@ -35,10 +37,19 @@ orange-400 `#fba468` primary, 20px radii, solid white shadowless cards on the
 `#f8fcff → #edf3fa` gradient. Layout is feed-style storytelling — features are
 presented as Team Wall post cards. Font Awesome icons only, no emoji glyphs.
 
-Since WEBA-219 (2026-12-20) every page shares `public/assets/site.css` and
-`public/assets/site.js`. The header, Product/Compare menus, mobile menu and footer
-are plain HTML copied into each page (crawlers see the nav); when you change one,
-change it in every page. Bump the `?v=` on the CSS/JS links whenever those files
+Since WEBA-219 (2026-12-20) every page — homepage, feature pages, the `/vs/*`
+comparisons, changelog, privacy, terms and the 404 — shares `public/assets/site.css`
+and `public/assets/site.js`; no page carries its own old-style CSS. Long-form pages
+use `<main class="doc-page"><div class="wrap narrow">`, styled in the `.doc-page`
+block of `site.css`.
+
+The header, Product/Compare menus, mobile menu and footer are plain HTML in each page
+(crawlers see the nav), but they have one source: `marketing-assets/shell/header.html`
+and `footer.html`. Edit those, then run `python3 marketing-assets/tools/sync-shell.py`,
+which rewrites the `<!-- shell:header -->…<!-- /shell:header -->` and
+`<!-- shell:footer -->…<!-- /shell:footer -->` blocks in every page (on a page with an
+`id="join"` form, "Join the waitlist" points at `#join` instead of `/#signup`).
+`--check` exits 1 if any page is out of date. Bump the `?v=` on the CSS/JS links whenever those files
 change, because non-HTML assets are cached for a year. Every waitlist form is a
 `form.waitlist[data-source]`; the page's `body[data-source]` plus the form's
 `data-source` (e.g. `home-hero`, `kudos-close`) is stored as `source` on the

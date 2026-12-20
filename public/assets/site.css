@@ -199,9 +199,6 @@ details p { margin-top: .5rem; color: var(--slate-600); }
 .topnav button[aria-expanded="true"] { color: var(--orange-500); }
 .topnav button i { font-size: 10px; color: var(--slate-400); transition: transform .2s; }
 .topnav button[aria-expanded="true"] i { transform: rotate(180deg); color: var(--orange-500); }
-.toollink { display: inline-flex; align-items: center; gap: .5rem; font-size: .875rem; font-weight: 500; color: var(--slate-600); padding: .5rem .75rem; border-radius: var(--radius-nav); }
-.toollink i { color: var(--orange-500); }
-.toollink:hover { background: var(--slate-100); }
 .menu { position: absolute; left: 20px; right: 20px; top: calc(100% + 8px); z-index: 40; padding: 1.25rem; display: grid; gap: 8px; }
 .topbar.flat + .menu, .topbar.flat ~ .menu { left: 0; right: 0; top: 100%; border-radius: 0 0 var(--radius-xl) var(--radius-xl); }
 .menu[hidden] { display: none; }
@@ -225,7 +222,6 @@ details p { margin-top: .5rem; color: var(--slate-600); }
 .mnav details { padding: .75rem .25rem; }
 .mnav details a { display: block; padding: .5rem 0 .5rem .5rem; color: var(--slate-700); }
 .mnav .btn { width: 100%; margin-top: .75rem; }
-@media (max-width: 1100px) { .toollink { display: none; } }
 @media (max-width: 900px) {
   .burger { display: inline-grid; place-items: center; }
   .menu { display: none !important; }
@@ -247,3 +243,80 @@ details p { margin-top: .5rem; color: var(--slate-600); }
 .iconbtn:hover { background: var(--slate-50); }
 .iconbtn:disabled { color: var(--slate-300); cursor: default; }
 @media (max-width: 900px) { .carousel .track { grid-auto-columns: 85%; } }
+
+/* One section rhythm for every page: sections that follow each other share this
+   spacing, so gaps never differ between neighbours. */
+:root { --section: 72px; }
+@media (max-width: 900px) { :root { --section: 48px; } }
+
+/* Text pages (comparisons, changelog, legal, 404): one narrow column on the same
+   tokens as the rest of the site. */
+.wrap.narrow { max-width: 820px; }
+.doc-page { padding-bottom: var(--section); }
+.doc-page section { padding: 0; }
+.doc-head { padding: 56px 0 32px; }
+.doc-head h1 { font-size: clamp(2.25rem, 4.6vw, 3.25rem); line-height: 1.1; letter-spacing: -.03em; }
+.doc-head p { font-size: 1.125rem; color: var(--slate-600); margin-top: 1rem; max-width: 640px; }
+.doc-page a:not(.btn):not(.card) { color: var(--orange-500); font-weight: 500; }
+.doc-page a:not(.btn):not(.card):hover { text-decoration: underline; }
+.doc-page h2 { font-size: 1.5rem; line-height: 1.3; margin: 2.5rem 0 .75rem; }
+.doc-page h3 { font-size: 1.0625rem; color: var(--slate-800); margin: 1.5rem 0 .5rem; letter-spacing: 0; }
+.doc-page p { color: var(--slate-600); margin-top: .75rem; }
+.doc-page ul { list-style: disc; padding-left: 1.25rem; margin-top: .75rem; color: var(--slate-600); }
+.doc-page li { margin-top: .375rem; }
+.doc-page li::marker { color: var(--slate-400); }
+.doc-page strong { color: var(--slate-800); font-weight: 600; }
+.doc-page code { font-size: .875em; background: var(--slate-100); border: 1px solid var(--slate-200); border-radius: 6px; padding: 1px 5px; }
+.doc-page .fine-print { font-size: .8125rem; color: var(--slate-500); margin-top: 2rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0; }
+
+/* Legal text */
+article.doc { background: #fff; border: 1px solid var(--slate-200); border-radius: var(--radius-xl); padding: .5rem 2rem 2rem; }
+article.doc > h2:first-child { margin-top: 1.5rem; }
+.table-wrap { overflow-x: auto; margin-top: 1rem; }
+
+/* Comparison pages */
+.verdict { background: var(--orange-50); border-radius: var(--radius-xl); padding: 1.25rem 1.5rem; color: var(--slate-700); }
+.verdict strong { color: var(--orange-700); }
+.doc-page .card:has(> table) { margin-top: 1.5rem; overflow-x: auto; }
+.doc-page table { width: 100%; border-collapse: collapse; font-size: .9375rem; }
+.doc-page th { text-align: left; font-size: .8125rem; font-weight: 600; color: var(--slate-500); padding: 1rem 1.25rem .75rem; }
+.doc-page td { padding: .875rem 1.25rem; border-top: 1px solid var(--slate-200); vertical-align: top; color: var(--slate-700); }
+.doc-page td:first-child { color: var(--slate-800); font-weight: 600; white-space: nowrap; }
+article.doc th, article.doc td { padding-left: 0; }
+article.doc td:first-child { white-space: normal; }
+.yes, .no { display: inline-block; font-size: .75rem; font-weight: 600; border-radius: 9999px; padding: .125rem .5rem; margin-right: 2px; }
+.yes { background: var(--green-100); color: var(--green-500); }
+.no { background: var(--slate-200); color: var(--slate-600); }
+.faq-item { background: #fff; border: 1px solid var(--slate-200); border-radius: var(--radius-xl); padding: 1.25rem 1.5rem; margin-top: .75rem; }
+.faq-item h3 { margin: 0; }
+.faq-item p { margin-top: .5rem; }
+
+/* Changelog */
+.rss-link { display: inline-flex; align-items: center; gap: .5rem; margin-top: 1rem; font-size: .875rem; }
+.timeline { display: grid; gap: 16px; }
+.entry { scroll-margin-top: 100px; }
+.entry-card { background: #fff; border: 1px solid var(--slate-200); border-radius: var(--radius-xl); padding: 1.5rem 1.75rem; }
+.entry-card h2 { margin: .75rem 0 0; font-size: 1.25rem; }
+.entry-card .tag { display: inline-flex; font-size: .75rem; font-weight: 600; border-radius: 9999px; padding: .25rem .625rem; background: var(--slate-100); color: var(--slate-600); }
+.entry-card .tag.day { background: var(--orange-50); color: var(--orange-500); }
+.doc-page .archive-heading { font-size: 1.125rem; color: var(--slate-500); margin: 1.5rem 0 0; }
+
+/* Closing sign-up on text pages: one centred block */
+.doc-page .join-card { margin-top: var(--section); padding: 2.5rem 2rem; text-align: center; }
+.join-card h2.h2 { margin: 0; font-size: clamp(1.5rem, 2.6vw, 1.875rem); }
+.join-card .waitlist { max-width: 460px; margin: 1.5rem auto 0; text-align: left; }
+.join-card .msg { text-align: center; }
+.join-card .msg:empty { display: none; }
+
+/* 404 */
+.lost { margin-top: 64px; padding: 3rem 2rem; text-align: center; display: flex; flex-direction: column; align-items: center; }
+.lost h1 { margin-top: 1rem; }
+.lost .ctas { display: flex; gap: .75rem; margin-top: 1.5rem; flex-wrap: wrap; justify-content: center; }
+
+@media (max-width: 900px) {
+  .doc-head { padding: 32px 0 24px; }
+  article.doc { padding: .25rem 1.25rem 1.5rem; }
+  .entry-card, .verdict, .faq-item { padding: 1.125rem 1.25rem; }
+  .doc-page .join-card { padding: 1.75rem 1.25rem; }
+}

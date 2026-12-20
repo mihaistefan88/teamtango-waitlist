@@ -33,7 +33,7 @@
 <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&display=swap" rel="stylesheet">
 <script src="https://kit.fontawesome.com/9d720d09b4.js" crossorigin="anonymous" defer></script>
 <script defer src="https://analytics.webarch.ro/script.js" data-website-id="ed2d1e4b-2423-433c-a028-f5c64a91d345"></script>
-<link rel="stylesheet" href="/assets/site.css?v=1">
+<link rel="stylesheet" href="/assets/site.css?v=2">
 
 <script type="application/ld+json">
 {
@@ -96,6 +96,7 @@
         {"@type": "Question", "name": "Does it work with Slack and Microsoft Teams?", "acceptedAnswer": {"@type": "Answer", "text": "Kudos and announcements can be posted to a Slack, Teams or Mattermost channel you choose."}},
         {"@type": "Question", "name": "Can people export or delete their data?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Anyone can download their data or delete their account from their settings."}},
         {"@type": "Question", "name": "Where can I read how you handle data?", "acceptedAnswer": {"@type": "Answer", "text": "The privacy policy at https://teamtango.io/privacy lists what TeamTango stores, why, and every service that processes it."}},
+        {"@type": "Question", "name": "Where is our data hosted?", "acceptedAnswer": {"@type": "Answer", "text": "On Hetzner servers in the EU, in Finland and Germany. The privacy policy names every other service that processes data."}},
         {"@type": "Question", "name": "How do we get access?", "acceptedAnswer": {"@type": "Answer", "text": "Join the waitlist with your work email. We'll email you when your workspace is ready."}},
         {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Pricing is announced at launch. Waitlist members get early access first."}},
         {"@type": "Question", "name": "How long does set-up take?", "acceptedAnswer": {"@type": "Answer", "text": "Once your workspace is ready, you invite your team and add your company values. The onboarding turns on birthday and anniversary posts for you."}}
@@ -163,7 +164,12 @@
   .welcome dt { color: var(--slate-500); }
   .welcome dd { color: var(--slate-800); }
 
-  .more-sec { padding: 64px 0; border-top: 1px solid var(--slate-300); margin-top: 48px; scroll-margin-top: 90px; }
+  /* After the wall, every section takes the same top padding and no bottom padding,
+     so the gap between any two sections is one --section. */
+  main > section.more-sec, main > section.where, main > section.compare,
+  main > section.holidays, main > section.faq { padding: var(--section) 0 0; }
+  main > section.close { padding: var(--section) 0 calc(var(--section) + 24px); }
+  .more-sec { border-top: 1px solid var(--slate-300); margin-top: 32px; scroll-margin-top: 90px; }
   .more-sec .head { display: flex; justify-content: space-between; align-items: end; gap: 1rem; margin-bottom: 1.75rem; flex-wrap: wrap; }
   .more-sec .card { padding: 1.5rem; display: flex; flex-direction: column; }
   .more-sec .card .h3 { margin-top: 1rem; }
@@ -176,7 +182,6 @@
   .kbd .input { font-size: .875rem; padding: .5rem .75rem; }
   .kbd kbd { font: inherit; font-size: .75rem; color: var(--slate-500); border: 1px solid var(--slate-300); border-radius: 6px; padding: 1px 6px; background: #fff; }
 
-  .where { padding: 64px 0; }
   .where .grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 56px; align-items: center; }
   .where p { margin-top: .75rem; color: var(--slate-600); max-width: 440px; }
   .where ul { margin-top: 1.25rem; display: flex; gap: 1.25rem; color: var(--slate-600); font-weight: 500; flex-wrap: wrap; }
@@ -192,15 +197,15 @@
   .chat .attach { margin-top: .75rem; border-left: 3px solid var(--orange-400); padding: .25rem 0 .25rem .875rem; font-size: .875rem; color: var(--slate-600); }
   .chat .attach a { color: var(--orange-500); font-weight: 500; }
 
-  .compare { padding: 64px 0; border-top: 1px solid var(--slate-300); scroll-margin-top: 90px; }
-  .compare .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 1.75rem; max-width: 880px; }
+  .compare { scroll-margin-top: 90px; }
+  .compare .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 1.75rem; }
   .q { padding: 1.5rem; display: flex; flex-direction: column; }
   .q .ask { font-size: 1.0625rem; font-weight: 600; color: var(--slate-800); }
   .q p { color: var(--slate-600); margin-top: .5rem; flex: 1; }
   .q small { display: flex; justify-content: flex-end; margin-top: 1rem; font-size: .875rem; }
   .q small b { color: var(--orange-500); font-weight: 500; }
 
-  .holidays { padding: 64px 0; scroll-margin-top: 90px; }
+  .holidays { scroll-margin-top: 90px; }
   .holidays .card { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; padding: 2rem; }
   .holidays p { color: var(--slate-600); margin-top: .75rem; }
   .holidays label { display: block; font-size: .875rem; font-weight: 600; color: var(--slate-600); margin-bottom: .5rem; }
@@ -210,8 +215,8 @@
   .holidays ol li b { width: 4rem; flex: none; color: var(--slate-800); font-weight: 600; }
   .holidays ol li span { color: var(--slate-600); }
 
-  .faq { padding: 64px 0; border-top: 1px solid var(--slate-300); }
-  .faq .grid { display: grid; grid-template-columns: 320px 1fr; gap: 64px; }
+  .faq { scroll-margin-top: 90px; }
+  .faq .grid { display: grid; grid-template-columns: 320px 1fr; gap: 64px; align-items: start; }
   .faq .intro p { color: var(--slate-600); margin-top: .75rem; }
   .faq .tabs { margin-bottom: 1rem; }
   .faq .card { padding: .5rem 1.75rem; }
@@ -219,7 +224,7 @@
   .faq a.accent:hover, details a:hover { text-decoration: underline; }
   details p a { color: var(--orange-500); font-weight: 500; }
 
-  .close { padding: 72px 0 96px; scroll-margin-top: 90px; }
+  .close { scroll-margin-top: 90px; }
   .close .card { padding: 3rem; display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; }
   .close p { color: var(--slate-600); margin-top: .75rem; }
   .close .alt { margin-top: 1rem; font-size: .9375rem; color: var(--slate-600); }
@@ -241,6 +246,7 @@
 <body data-source="home">
 <a class="skip" href="#main">Skip to content</a>
 
+<!-- shell:header -->
 <div class="topbar-shell">
   <header class="topbar">
     <a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a>
@@ -250,8 +256,7 @@
       <a href="/changelog">Changelog</a>
     </nav>
     <div class="spacer"></div>
-    <a class="toollink" href="/#holidays"><i class="fa-light fa-calendar-star"></i>Public holidays 2027</a>
-    <a class="btn btn-primary btn-sm" href="/#signup">Join the waitlist</a>
+    <a class="btn btn-primary btn-sm" href="#join">Join the waitlist</a>
     <button class="burger" aria-label="Open menu" aria-controls="mnav" aria-expanded="false"><i class="fa-light fa-bars"></i></button>
   </header>
   <div class="menu card overlay cols-5" id="m-product" hidden>
@@ -298,10 +303,10 @@
     <a href="/#team-wall">Team wall</a><a href="/#welcome-week">Welcome week</a><a href="/#more">Rituals and clubs</a><a href="/#more">People and org chart</a>
   </details>
   <details><summary>Compare <i class="fa-light fa-chevron-down"></i></summary><a href="/vs/workvivo">TeamTango or Workvivo</a><a href="/vs/slack">TeamTango and Slack</a></details>
-  <details><summary>Resources <i class="fa-light fa-chevron-down"></i></summary><a href="/changelog">Changelog</a><a href="/#holidays">Public holidays 2027</a></details>
-  <a class="btn btn-primary" href="/#signup">Join the waitlist</a>
+  <details><summary>Resources <i class="fa-light fa-chevron-down"></i></summary><a href="/changelog">Changelog</a><a href="/#holidays">Public holidays</a></details>
+  <a class="btn btn-primary" href="#join">Join the waitlist</a>
 </div></div>
-
+<!-- /shell:header -->
 <main id="main">
 <section class="hero" id="signup"><div class="wrap">
   <div class="card composer">
@@ -577,6 +582,7 @@
       <div class="card" data-panel="data" hidden>
         <details open><summary>Can people export or delete their data? <i class="fa-light fa-chevron-down"></i></summary><p>Yes. Anyone can download their data or delete their account from their settings.</p></details>
         <details><summary>Where can I read how you handle data? <i class="fa-light fa-chevron-down"></i></summary><p>The <a href="/privacy">privacy policy</a> lists what TeamTango stores, why, and every service that processes it.</p></details>
+        <details><summary>Where is our data hosted? <i class="fa-light fa-chevron-down"></i></summary><p>On Hetzner servers in the EU, in Finland and Germany. The <a href="/privacy">privacy policy</a> names every other service that processes data.</p></details>
       </div>
       <div class="card" data-panel="start" hidden>
         <details open><summary>How do we get access? <i class="fa-light fa-chevron-down"></i></summary><p>Join the waitlist with your work email. We'll email you when your workspace is ready.</p></details>
@@ -609,6 +615,7 @@
 </div></section>
 </main>
 
+<!-- shell:footer -->
 <footer class="footer"><div class="wrap">
   <div class="cols cols-6">
     <div><a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a><p style="margin-top:12px;max-width:260px">The team wall for kudos, time off, events and a weekly pulse.</p></div>
@@ -616,11 +623,12 @@
     <div><h4>Plan</h4><ul><li><a href="/#time-off">Time off</a></li><li><a href="/#holidays">Public holidays</a></li><li><a href="/#events">Events</a></li></ul></div>
     <div><h4>Understand</h4><ul><li><a href="/#team-pulse">Team Pulse</a></li><li><a href="/#more">Insights</a></li><li><a href="/#manager-moments">Manager moments</a></li></ul></div>
     <div><h4>Connect</h4><ul><li><a href="/#team-wall">Team wall</a></li><li><a href="/#welcome-week">Welcome week</a></li><li><a href="/#more">Rituals and clubs</a></li><li><a href="/#more">People and org chart</a></li></ul></div>
-    <div><h4>Learn</h4><ul><li><a href="/changelog">Changelog</a></li><li><a href="/vs/workvivo">TeamTango or Workvivo</a></li><li><a href="/vs/slack">TeamTango and Slack</a></li><li><a href="/#holidays">Public holidays 2027</a></li></ul></div>
+    <div><h4>Learn</h4><ul><li><a href="/changelog">Changelog</a></li><li><a href="/vs/workvivo">TeamTango or Workvivo</a></li><li><a href="/vs/slack">TeamTango and Slack</a></li><li><a href="/#holidays">Public holidays</a></li></ul></div>
   </div>
   <div class="legal"><span>&copy; 2026 TeamTango</span><span><a href="/privacy">Privacy</a> &nbsp; <a href="/terms">Terms</a> &nbsp; <a href="/sitemap.xml">Sitemap</a> &nbsp; <a href="/llms.txt">llms.txt</a></span></div>
 </div></footer>
+<!-- /shell:footer -->
 
-<script src="/assets/site.js?v=1"></script>
+<script src="/assets/site.js?v=2"></script>
 </body>
 </html>
