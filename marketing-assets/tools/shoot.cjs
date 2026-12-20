@@ -1,9 +1,9 @@
 const puppeteer = require('/home/mihai/projects/valet/azarix/node_modules/puppeteer-core');
 
-const BASE = 'http://localhost:5181';
+const BASE = process.env.SHOT_BASE || 'http://localhost:5181';
 const OUT = process.argv[2];
 const pages = (process.argv[3] || 'dashboard,people,planner,insights,team-pulse,events,automations,integrations,settings').split(',');
-const who = process.argv[4] || 'ana';
+const who = process.argv[4] || 'amy';
 const width = Number(process.argv[5] || 1440);
 const height = Number(process.argv[6] || 900);
 const suffix = process.argv[7] || '';
@@ -18,7 +18,7 @@ const suffix = process.argv[7] || '';
   const browser = await puppeteer.launch({
     executablePath: '/usr/bin/google-chrome-stable',
     headless: 'new',
-    args: ['--hide-scrollbars', '--force-device-scale-factor=2'],
+    args: ['--hide-scrollbars', '--force-device-scale-factor=2', '--password-store=basic', '--use-mock-keychain'],
   });
   const page = await browser.newPage();
   await page.setViewport({ width, height, deviceScaleFactor: 2, isMobile: width < 600, hasTouch: width < 600 });

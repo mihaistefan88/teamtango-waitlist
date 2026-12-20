@@ -3,7 +3,9 @@ const B = '/home/mihai/projects/valet/teamtango/backend';
 const postgres = require(`${B}/node_modules/postgres`);
 const { scoreResponse } = require(`${B}/src/services/pulse-bank`);
 
-const sql = postgres('postgresql://teamtango_user:local@127.0.0.1:54398/teamtango_db', { max: 2 });
+const DB_URL = process.env.SHOT_DB_URL || 'postgresql://teamtango_user:local@127.0.0.1:54398/teamtango_db';
+if (!/:54398\//.test(DB_URL)) throw new Error('refusing: not a throwaway Postgres on 54398');
+const sql = postgres(DB_URL, { max: 2 });
 const WS = 1;
 
 let s = 4242;
@@ -18,33 +20,47 @@ const NEW_DEPTS = {
   'Customer Success': { color: '#14b8a6', teams: ['Support'] },
   People: { color: '#f43f5e', teams: [] },
 };
+// The marketing site is in English, so every name in a screenshot is an English name.
+// The app's seed-test-workspace-history.js creates its people with other names; they are renamed here.
+const BASE_RENAMES = {
+  'test@teamtango.io': ['Adam Pierce', 'adam@teamtango.io'],
+  'andrei@teamtango.io': ['Adam Pierce', 'adam@teamtango.io'],
+  'ana@teamtango.io': ['Amy Dawson', 'amy@teamtango.io'],
+  'radu@teamtango.io': ['Ryan Irving', 'ryan@teamtango.io'],
+  'elena@teamtango.io': ['Emma Parker', 'emma@teamtango.io'],
+  'vlad@teamtango.io': ['Vince Morgan', 'vince@teamtango.io'],
+  'ioana@teamtango.io': ['Isabel Carter', 'isabel@teamtango.io'],
+  'tudor@teamtango.io': ['Tom Sullivan', 'tom@teamtango.io'],
+  'maria@teamtango.io': ['Megan Grant', 'megan@teamtango.io'],
+};
 const NEW_PEOPLE = [
-  ['Mihnea Barbu', 'Sales', 'Enterprise', 'Account Executive'],
-  ['Andreea Stoica', 'Sales', 'Enterprise', 'Head of Sales'],
-  ['Cristian Lungu', 'Sales', 'SMB', 'Sales Development Rep'],
-  ['Bianca Matei', 'Sales', 'SMB', 'Account Executive'],
-  ['Diana Petrescu', 'Marketing', 'Growth', 'Marketing Lead'],
-  ['Sorin Neagu', 'Marketing', 'Growth', 'Content Strategist'],
-  ['Laura Enache', 'Marketing', 'Growth', 'Product Marketer'],
-  ['Paul Ilie', 'Customer Success', 'Support', 'Support Engineer'],
-  ['Irina Toma', 'Customer Success', 'Support', 'CS Manager'],
-  ['George Munteanu', 'Customer Success', 'Support', 'Onboarding Specialist'],
-  ['Alexandra Dinu', 'People', null, 'People Partner'],
-  ['Victor Zamfir', 'Engineering', 'Platform', 'Staff Engineer'],
-  ['Oana Mihai', 'Engineering', 'Mobile', 'iOS Engineer'],
-  ['Stefan Costea', 'Engineering', 'Platform', 'DevOps Engineer'],
-  ['Carmen Badea', 'Design', 'Brand', 'Product Designer'],
-  ['Robert Florea', 'Operations', null, 'Finance Manager'],
+  ['Mark Bennett', 'Sales', 'Enterprise', 'Account Executive'],
+  ['Alice Stone', 'Sales', 'Enterprise', 'Head of Sales'],
+  ['Chris Lewis', 'Sales', 'SMB', 'Sales Development Rep'],
+  ['Bella Mitchell', 'Sales', 'SMB', 'Account Executive'],
+  ['Diana Porter', 'Marketing', 'Growth', 'Marketing Lead'],
+  ['Sam Nolan', 'Marketing', 'Growth', 'Content Strategist'],
+  ['Laura Evans', 'Marketing', 'Growth', 'Product Marketer'],
+  ['Paul Reed', 'Customer Success', 'Support', 'Support Engineer'],
+  ['Iris Turner', 'Customer Success', 'Support', 'CS Manager'],
+  ['George Miller', 'Customer Success', 'Support', 'Onboarding Specialist'],
+  ['Alexandra Dean', 'People', null, 'People Partner'],
+  ['Victor Shaw', 'Engineering', 'Platform', 'Staff Engineer'],
+  ['Olivia Moore', 'Engineering', 'Mobile', 'iOS Engineer'],
+  ['Steven Cole', 'Engineering', 'Platform', 'DevOps Engineer'],
+  ['Claire Bailey', 'Design', 'Brand', 'Product Designer'],
+  ['Robert Fletcher', 'Operations', null, 'Finance Manager'],
 ];
 const TITLES = {
-  'ana@teamtango.io': 'Engineering Manager', 'radu@teamtango.io': 'Backend Engineer',
-  'elena@teamtango.io': 'Senior Mobile Engineer', 'vlad@teamtango.io': 'Android Engineer',
-  'ioana@teamtango.io': 'Design Lead', 'tudor@teamtango.io': 'Brand Designer',
-  'maria@teamtango.io': 'Operations Manager', 'andrei@teamtango.io': 'CEO',
+  'amy@teamtango.io': 'Engineering Manager', 'ryan@teamtango.io': 'Backend Engineer',
+  'emma@teamtango.io': 'Senior Mobile Engineer', 'vince@teamtango.io': 'Android Engineer',
+  'isabel@teamtango.io': 'Design Lead', 'tom@teamtango.io': 'Brand Designer',
+  'megan@teamtango.io': 'Operations Manager', 'adam@teamtango.io': 'CEO',
 };
 
 (async () => {
-  const [{ password }] = await sql`select password from users where email = 'ana@teamtango.io'`;
+  for (const [from, [name, email]] of Object.entries(BASE_RENAMES)) await sql`update users set name = ${name}, email = ${email} where email = ${from}`;
+  const [{ password }] = await sql`select password from users where email = 'amy@teamtango.io'`;
   for (const [email, title] of Object.entries(TITLES)) await sql`update users set job_title = ${title} where email = ${email}`;
 
   const deptId = {};
@@ -74,29 +90,29 @@ const TITLES = {
   const types = Object.fromEntries((await sql`select id, slug from post_types`).map((t) => [t.slug, t.id]));
 
   const POSTS = [
-    ['kudos', '@{andreea} closed the Northwind renewal two weeks early — and upsold them to the annual plan. Legend.'],
+    ['kudos', '@{alice} closed the Northwind renewal two weeks early — and upsold them to the annual plan. Legend.'],
     ['highlight', 'Q3 pipeline review done: we are at 112% of target with two weeks to spare.'],
     ['kudos', 'Massive thanks to @{paul} for staying on the call with a customer until their import worked. They tweeted about it.'],
     ['celebrate', 'Happy 3rd work anniversary @{victor}! Three years of keeping the platform boring in the best way.'],
     ['highlight', 'The new help center is live. 40 articles, searchable, and the first tickets are already deflecting.'],
-    ['kudos', '@{diana} and @{sorin} shipped the autumn campaign in four days. Open rate 48%.'],
-    ['celebrate', 'Welcome @{carmen} to the Design team! First week, first Figma file already looking sharp.'],
+    ['kudos', '@{diana} and @{sam} shipped the autumn campaign in four days. Open rate 48%.'],
+    ['celebrate', 'Welcome @{claire} to the Design team! First week, first Figma file already looking sharp.'],
     ['highlight', 'Zero-downtime deploys are now the default. Thanks to everyone who tested the rollout.'],
     ['lowlight', 'Status page went down during the incident because it lived on the same cluster. Moving it off this week.'],
-    ['kudos', 'Shoutout to @{irina} for turning a churn-risk account into our best case study.'],
+    ['kudos', 'Shoutout to @{iris} for turning a churn-risk account into our best case study.'],
     ['celebrate', 'Birthday today for @{laura}! Cake at 4 in the kitchen.'],
     ['highlight', 'iOS 3.2 is out with offline mode. App Store rating back up to 4.8.'],
-    ['kudos', '@{stefan} cut our CI time from 18 to 6 minutes. Every engineer just got 12 minutes back per push.'],
+    ['kudos', '@{steven} cut our CI time from 18 to 6 minutes. Every engineer just got 12 minutes back per push.'],
     ['highlight', 'We hit 50 NPS this quarter for the first time.'],
     ['kudos', 'Thank you @{alexandra} for organising the offsite — the best two days we have had as a team.'],
-    ['celebrate', 'One year with us @{cristian}! Top SDR three months running.'],
+    ['celebrate', 'One year with us @{chris}! Top SDR three months running.'],
     ['lowlight', 'We missed the SOC 2 evidence deadline by a week. New owner and a checklist are in place.'],
     ['kudos', '@{george} rebuilt the onboarding checklist from scratch. Time-to-first-value is down to two days.'],
     ['highlight', 'Partnership with Stripe Atlas signed. Co-marketing kicks off in November.'],
-    ['kudos', 'Kudos to @{oana} for the accessibility pass on the mobile app. VoiceOver users noticed.'],
+    ['kudos', 'Kudos to @{olivia} for the accessibility pass on the mobile app. VoiceOver users noticed.'],
     ['highlight', 'Finance close for September done in 3 days, down from 8. Thanks @{robert}.'],
     ['celebrate', 'We just signed our 100th customer.'],
-    ['kudos', '@{bianca} booked 14 demos this week. That is a team record.'],
+    ['kudos', '@{bella} booked 14 demos this week. That is a team record.'],
     ['highlight', 'Design system v2 is published. Every component now has dark mode and docs.'],
   ];
   const COMMENTS = ['Huge!', 'Well deserved.', 'This is great news.', 'Love this team.', 'Congrats!!', 'Thanks for sharing the details.',
@@ -137,7 +153,7 @@ const TITLES = {
   const [fund] = await sql`select id from gift_funds where workspace_id = ${WS} limit 1`;
   if (fund) {
     const have = new Set((await sql`select user_id from gift_fund_contributions where gift_fund_id = ${fund.id}`).map((r) => Number(r.user_id)));
-    for (const uid of shuffle(ids).filter((i) => !have.has(i) && i !== Number(byFirst.elena.id)).slice(0, 8)) {
+    for (const uid of shuffle(ids).filter((i) => !have.has(i) && i !== Number(byFirst.emma.id)).slice(0, 8)) {
       await sql`insert into gift_fund_contributions (gift_fund_id, user_id, amount, currency) values (${fund.id}, ${uid}, ${pick([10, 15, 20, 25])}, 'EUR')`;
     }
   }
@@ -151,17 +167,17 @@ const TITLES = {
   }
 
   // Time off spread across the month
-  const OFF = [['mihnea', 'vacation', '2026-10-05', '2026-10-09'], ['diana', 'vacation', '2026-10-19', '2026-10-23'],
+  const OFF = [['mark', 'vacation', '2026-10-05', '2026-10-09'], ['diana', 'vacation', '2026-10-19', '2026-10-23'],
     ['paul', 'personal', '2026-10-22', '2026-10-22'], ['victor', 'vacation', '2026-10-12', '2026-10-14'],
-    ['carmen', 'vacation', '2026-10-27', '2026-10-30'], ['robert', 'sick', '2026-10-07', '2026-10-08'],
-    ['tudor', 'vacation', '2026-10-01', '2026-10-02'], ['irina', 'vacation', '2026-10-28', '2026-10-30'],
-    ['ioana', 'personal', '2026-10-09', '2026-10-09']];
+    ['claire', 'vacation', '2026-10-27', '2026-10-30'], ['robert', 'sick', '2026-10-07', '2026-10-08'],
+    ['tom', 'vacation', '2026-10-01', '2026-10-02'], ['iris', 'vacation', '2026-10-28', '2026-10-30'],
+    ['isabel', 'personal', '2026-10-09', '2026-10-09']];
   for (const [who, type, from, to] of OFF) {
     const uid = byFirst[who].id;
     const [dup] = await sql`select id from time_off_requests where user_id = ${uid} and start_date = ${from}`;
     const days = Math.round((new Date(to) - new Date(from)) / 86400000) + 1;
     if (!dup) await sql`insert into time_off_requests (workspace_id, user_id, type, start_date, end_date, days_count, status, reviewed_by, reviewed_at)
-      values (${WS}, ${uid}, ${type}, ${from}, ${to}, ${days}, 'approved', ${byFirst.ana.id}, now())`;
+      values (${WS}, ${uid}, ${type}, ${from}, ${to}, ${days}, 'approved', ${byFirst.amy.id}, now())`;
   }
 
   // Pulse: new people answer past and current questions
