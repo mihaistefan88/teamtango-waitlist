@@ -39,51 +39,80 @@
     <script defer src="https://analytics.webarch.ro/script.js" data-website-id="ed2d1e4b-2423-433c-a028-f5c64a91d345"></script>
 
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "WebPage",
+      "@id": "https://teamtango.io/vs/workvivo#webpage",
+      "url": "https://teamtango.io/vs/workvivo",
+      "name": "TeamTango vs Workvivo",
+      "description": "How TeamTango compares to Workvivo: enterprise employee-experience platform vs lightweight team engagement for small and mid-size teams.",
+      "isPartOf": {
+        "@id": "https://teamtango.io/#website"
+      },
+      "about": {
+        "@id": "https://teamtango.io/#software"
+      },
+      "dateModified": "2026-12-20"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
         {
-          "@type": "WebPage",
-          "@id": "https://teamtango.io/vs/workvivo#webpage",
-          "url": "https://teamtango.io/vs/workvivo",
-          "name": "TeamTango vs Workvivo",
-          "description": "How TeamTango compares to Workvivo: enterprise employee-experience platform vs lightweight team engagement for small and mid-size teams.",
-          "isPartOf": { "@id": "https://teamtango.io/#website" },
-          "about": { "@id": "https://teamtango.io/#software" }
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://teamtango.io/"
         },
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "TeamTango", "item": "https://teamtango.io/" },
-            { "@type": "ListItem", "position": 2, "name": "TeamTango vs Workvivo", "item": "https://teamtango.io/vs/workvivo" }
-          ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Compare",
+          "item": "https://teamtango.io/#compare"
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://teamtango.io/vs/workvivo#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Is TeamTango a good Workvivo alternative?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "For small and mid-size teams, yes — that's exactly who TeamTango is built for. Workvivo (by Zoom) is an enterprise employee-experience platform typically sold to large organizations. If you want the culture essentials — a team wall, kudos, celebrations, time off — without enterprise procurement, minimum seat counts, or a long rollout, TeamTango is the lighter path. TeamTango is currently in development with a public waitlist."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What does TeamTango have that Workvivo doesn't focus on?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Built-in time-off management: leave requests and approvals, per-person allowances and balances, half-days, public holidays for 250+ countries, and a team availability calendar. Workvivo focuses on communications and employee experience; PTO typically lives in a separate HR system."
-              }
-            }
-          ]
+          "@type": "ListItem",
+          "position": 3,
+          "name": "TeamTango or Workvivo",
+          "item": "https://teamtango.io/vs/workvivo"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://teamtango.io/vs/workvivo#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is TeamTango a good Workvivo alternative?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For small and mid-size teams, yes, because that is who it is built for. If you want a team wall, kudos, celebrations, a pulse and time off without enterprise procurement or a long rollout, TeamTango is the lighter path. It is in development with a public waitlist."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does TeamTango have that Workvivo doesn't focus on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Time off: leave requests and approvals, allowances and balances per leave type, half days, and public holidays from each person's own country and region. Workvivo focuses on communications and employee experience, and leave usually lives in a separate HR system."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Workvivo do that TeamTango doesn't?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enterprise internal comms: newsletters, podcasts, leadership broadcasts and an intranet. TeamTango keeps to the team wall and doesn't try to be an intranet."
+          }
         }
       ]
     }
-    </script>
-    <link rel="stylesheet" href="/assets/site.css?v=2">
+  ]
+}
+</script>
+    <link rel="stylesheet" href="/assets/site.css?v=4">
 </head>
 <body data-source="vs-workvivo">
 <a class="skip" href="#main">Skip to content</a>
@@ -104,23 +133,23 @@
   <div class="menu card overlay cols-5" id="m-product" hidden>
     <div><h4>Recognize</h4>
       <a class="it" href="/features/kudos"><b><i class="fa-light fa-hands-clapping"></i>Kudos and values</b><span>Public thanks, tagged to a value</span></a>
-      <a class="it" href="/#values-awards"><b><i class="fa-light fa-trophy"></i>Values awards</b><span>Monthly peer nominations</span></a>
+      <a class="it" href="/features/values-awards"><b><i class="fa-light fa-trophy"></i>Values awards</b><span>Colleagues nominate, by value</span></a>
       <a class="it" href="/features/kudos#points"><b><i class="fa-light fa-gift"></i>Rewards</b><span>Optional points and a catalog</span></a>
-      <a class="it" href="/#group-cards"><b><i class="fa-light fa-envelope-open-text"></i>Group cards</b><span>Everyone signs, one card</span></a>
+      <a class="it" href="/features/group-cards"><b><i class="fa-light fa-envelope-open-text"></i>Group cards</b><span>Everyone signs, one card</span></a>
     </div>
     <div><h4>Plan</h4>
-      <a class="it" href="/#time-off"><b><i class="fa-light fa-umbrella-beach"></i>Time off</b><span>Requests and approvals</span></a>
+      <a class="it" href="/features/time-off"><b><i class="fa-light fa-umbrella-beach"></i>Time off</b><span>Requests and approvals</span></a>
       <a class="it" href="/#holidays"><b><i class="fa-light fa-calendar-star"></i>Public holidays</b><span>Per person, by country</span></a>
-      <a class="it" href="/#events"><b><i class="fa-light fa-calendar"></i>Events</b><span>RSVPs and gift funds</span></a>
+      <a class="it" href="/features/events"><b><i class="fa-light fa-calendar"></i>Events</b><span>RSVPs and gift funds</span></a>
     </div>
     <div><h4>Understand</h4>
-      <a class="it" href="/#team-pulse"><b><i class="fa-light fa-heart-pulse"></i>Team Pulse</b><span>One question a week</span></a>
+      <a class="it" href="/features/team-pulse"><b><i class="fa-light fa-heart-pulse"></i>Team Pulse</b><span>A quick anonymous check-in</span></a>
       <a class="it" href="/#more"><b><i class="fa-light fa-chart-line"></i>Insights</b><span>Trends for HR and leads</span></a>
-      <a class="it" href="/#manager-moments"><b><i class="fa-light fa-user-group"></i>Manager moments</b><span>Who to check on this week</span></a>
+      <a class="it" href="/features/manager-moments"><b><i class="fa-light fa-user-group"></i>Manager moments</b><span>Who to check on this week</span></a>
     </div>
     <div><h4>Connect</h4>
-      <a class="it" href="/#team-wall"><b><i class="fa-light fa-newspaper"></i>Team wall</b><span>Posts, wins and polls</span></a>
-      <a class="it" href="/#welcome-week"><b><i class="fa-light fa-hand-wave"></i>Welcome week</b><span>Intro, buddy and check-ins</span></a>
+      <a class="it" href="/features/team-wall"><b><i class="fa-light fa-newspaper"></i>Team wall</b><span>Posts, wins and polls</span></a>
+      <a class="it" href="/features/welcome-week"><b><i class="fa-light fa-hand-wave"></i>Welcome week</b><span>Intro, buddy and check-ins</span></a>
       <a class="it" href="/#more"><b><i class="fa-light fa-mug-hot"></i>Rituals and clubs</b><span>Friday wins, coffee pairing</span></a>
       <a class="it" href="/#more"><b><i class="fa-light fa-sitemap"></i>People and org chart</b><span>Who does what</span></a>
     </div>
@@ -139,91 +168,114 @@
 <div class="mnav" id="mnav" hidden><div class="card overlay sheet">
   <div class="head"><a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a><button class="burger" aria-label="Close menu" data-close><i class="fa-light fa-xmark"></i></button></div>
   <details><summary>Product <i class="fa-light fa-chevron-down"></i></summary>
-    <a href="/features/kudos">Kudos and values</a><a href="/#values-awards">Values awards</a><a href="/features/kudos#points">Rewards</a><a href="/#group-cards">Group cards</a>
-    <a href="/#time-off">Time off</a><a href="/#holidays">Public holidays</a><a href="/#events">Events</a>
-    <a href="/#team-pulse">Team Pulse</a><a href="/#more">Insights</a><a href="/#manager-moments">Manager moments</a>
-    <a href="/#team-wall">Team wall</a><a href="/#welcome-week">Welcome week</a><a href="/#more">Rituals and clubs</a><a href="/#more">People and org chart</a>
+    <a href="/features/kudos">Kudos and values</a><a href="/features/values-awards">Values awards</a><a href="/features/kudos#points">Rewards</a><a href="/features/group-cards">Group cards</a>
+    <a href="/features/time-off">Time off</a><a href="/#holidays">Public holidays</a><a href="/features/events">Events</a>
+    <a href="/features/team-pulse">Team Pulse</a><a href="/#more">Insights</a><a href="/features/manager-moments">Manager moments</a>
+    <a href="/features/team-wall">Team wall</a><a href="/features/welcome-week">Welcome week</a><a href="/#more">Rituals and clubs</a><a href="/#more">People and org chart</a>
   </details>
   <details><summary>Compare <i class="fa-light fa-chevron-down"></i></summary><a href="/vs/workvivo">TeamTango or Workvivo</a><a href="/vs/slack">TeamTango and Slack</a></details>
   <details><summary>Resources <i class="fa-light fa-chevron-down"></i></summary><a href="/changelog">Changelog</a><a href="/#holidays">Public holidays</a></details>
   <a class="btn btn-primary" href="#join">Join the waitlist</a>
 </div></div>
 <!-- /shell:header -->
-<main id="main" class="doc-page"><div class="wrap narrow">
-    <header class="doc-head">
-        <h1>TeamTango vs Workvivo</h1>
-        <p>Both help teams celebrate, recognize, and stay connected. They're built for very different organizations.</p>
-    </header>
+<main id="main" class="lp">
+<nav class="wrap crumbs" aria-label="Breadcrumb"><a href="/">Home</a><i class="fa-light fa-chevron-right"></i><a href="/#compare">Compare</a><i class="fa-light fa-chevron-right"></i><span>TeamTango or Workvivo</span></nav>
 
-    <div class="verdict">
-        <strong>TL;DR:</strong> Workvivo (by Zoom) is an enterprise employee-experience platform — powerful, broad, and sold to large organizations through enterprise sales. TeamTango is a lightweight alternative built for small and mid-size teams: the culture essentials plus built-in time-off management, without the enterprise rollout. TeamTango is in development — <a href="/">join the waitlist</a>.
+<section class="hero"><div class="wrap grid">
+  <div>
+    <span class="chip eyebrow"><i class="fa-light fa-scale-balanced"></i>An alternative to Workvivo</span>
+    <h1>TeamTango or Workvivo for a team that isn't an enterprise?</h1>
+    <p class="lead">Both help teams recognize each other and stay connected. Workvivo is built for large organizations and enterprise internal comms. TeamTango is the lighter option for small and mid-size teams, with time off built in.</p>
+    <div class="ctas"><a class="btn btn-primary btn-lg" href="#join">Join the waitlist</a><a class="btn btn-outline btn-lg" href="#compare-table">See the comparison</a></div>
+    <p class="define">Short version: if you need an intranet, newsletters and leadership broadcasts for thousands of people, look at Workvivo. If you need kudos, celebrations, a pulse and time off for a team of 20 to 200, TeamTango covers it with less to roll out.</p>
+  </div>
+  <div class="pile">
+    <div class="card" style="padding:1.25rem 1.5rem">
+      <div class="mock-row"><span>Team size</span><b>40 people</b></div>
+      <div class="mock-row"><span>Need</span><b>Kudos, time off, a pulse</b></div>
+      <div class="mock-row"><span>Rollout</span><b>Invite the team this week</b></div>
+      <div class="mock-row"><span>Intranet and broadcasts</span><b>Not needed</b></div>
     </div>
-
-    <div class="card">
-        <table>
-            <caption class="sr-only" style="display:none">Feature comparison between TeamTango and Workvivo</caption>
-            <thead>
-                <tr><th scope="col"></th><th scope="col">TeamTango</th><th scope="col">Workvivo</th></tr>
-            </thead>
-            <tbody>
-                <tr><td>Built for</td><td>Small &amp; mid-size teams</td><td>Large enterprises</td></tr>
-                <tr><td>Social feed / team wall</td><td><span class="yes">Yes</span> — highlights, kudos, challenges with reactions &amp; comments</td><td><span class="yes">Yes</span> — activity feed, spaces, articles</td></tr>
-                <tr><td>Recognition &amp; kudos</td><td><span class="yes">Yes</span> — @mentions, reactions, persistent wall</td><td><span class="yes">Yes</span> — shout-outs, awards, badges</td></tr>
-                <tr><td>Automated celebrations</td><td><span class="yes">Yes</span> — birthdays &amp; work anniversaries</td><td><span class="yes">Yes</span></td></tr>
-                <tr><td>Time-off management</td><td><span class="yes">Built in</span> — requests, approvals, balances, holidays for 250+ countries, team calendar</td><td><span class="no">Not a focus</span> — typically handled by a separate HR system</td></tr>
-                <tr><td>Engagement analytics</td><td><span class="yes">Yes</span> — team pulse, participation, trends</td><td><span class="yes">Yes</span> — enterprise-grade analytics &amp; surveys</td></tr>
-                <tr><td>Broadcast / comms tooling</td><td><span class="no">Light</span> — the wall is the channel</td><td><span class="yes">Extensive</span> — newsletters, podcasts, TV mode, intranet</td></tr>
-                <tr><td>Pricing model</td><td>Simple, announced at launch; early access via waitlist</td><td>Enterprise quotes, typically with minimum seat commitments</td></tr>
-                <tr><td>Setup</td><td>Self-serve, minutes</td><td>Enterprise onboarding &amp; rollout</td></tr>
-                <tr><td>Status</td><td>In development — public waitlist</td><td>Established product (acquired by Zoom)</td></tr>
-            </tbody>
-        </table>
+    <div class="pair">
+      <div class="card"><div class="row"><b>TeamTango</b><span>Small and mid-size</span></div><p>The culture essentials plus time off.</p></div>
+      <div class="card"><div class="row"><b>Workvivo</b><span>Enterprise</span></div><p>Employee experience and internal comms at scale.</p></div>
     </div>
+  </div>
+</div></section>
 
-    <section class="prose">
-        <h2>When Workvivo is the right choice</h2>
-        <p>If you're a 1,000-person organization that needs internal comms at scale — newsletters, leadership broadcasts, an intranet replacement, enterprise surveys, and SSO across a global workforce — Workvivo is built exactly for that, and the Zoom acquisition cemented it as a serious enterprise platform. It's also the designated migration path for former Meta Workplace customers.</p>
-    </section>
+<section class="before cmp" id="compare-table"><div class="wrap">
+  <h2 class="h2">Side by side</h2>
+  <div class="card"><table>
+    <caption class="sr-only">Feature comparison between TeamTango and Workvivo</caption>
+    <tr><th scope="col"></th><th scope="col">TeamTango</th><th scope="col">Workvivo</th></tr>
+    <tr><td>Built for</td><td>Small and mid-size teams</td><td>Large enterprises</td></tr>
+    <tr><td>Team wall</td><td><span class="yes">Yes</span> highlights, kudos, challenges, polls, reactions and comments</td><td><span class="yes">Yes</span> activity feed, spaces, articles</td></tr>
+    <tr><td>Recognition</td><td><span class="yes">Yes</span> kudos tagged to values, values awards, group cards, optional points</td><td><span class="yes">Yes</span> shout-outs, awards, badges</td></tr>
+    <tr><td>Birthdays and anniversaries</td><td><span class="yes">Yes</span> posted automatically once turned on</td><td><span class="yes">Yes</span></td></tr>
+    <tr><td>Time off</td><td><span class="yes">Built in</span> requests, approvals, balances, half days, public holidays by country</td><td><span class="no">Not a focus</span> usually a separate HR system</td></tr>
+    <tr><td>Engagement</td><td><span class="yes">Yes</span> Team Pulse and Insights</td><td><span class="yes">Yes</span> enterprise analytics and surveys</td></tr>
+    <tr><td>Broadcast and comms</td><td><span class="no">Light</span> the wall is the channel</td><td><span class="yes">Extensive</span> newsletters, podcasts, intranet</td></tr>
+    <tr><td>Pricing</td><td>Announced at launch; early access through the waitlist</td><td>Enterprise quotes</td></tr>
+    <tr><td>Status</td><td>In development, public waitlist</td><td>Established product, owned by Zoom</td></tr>
+  </table></div>
+  <p class="fine-print">Workvivo is a trademark of its respective owner. This comparison reflects publicly available information as of June 2026.</p>
+</div></section>
 
-    <section class="prose">
-        <h2>When TeamTango fits better</h2>
-        <p>Most teams under a couple hundred people don't need an intranet — they need the culture essentials to actually happen: wins celebrated, kudos visible, birthdays remembered, and time off managed without spreadsheet archaeology. That's TeamTango's whole scope, which is why it can be set up in minutes and priced for smaller teams.</p>
-        <p>The time-off planner is the practical difference: instead of pairing an engagement tool with a separate leave tracker, TeamTango ships both — requests and approvals, per-person allowances, half-days, public holidays for 250+ countries, and a team availability calendar.</p>
-    </section>
+<section class="split"><div class="wrap">
+  <h2 class="h2">Which one fits</h2>
+  <div class="grid">
+    <div class="card"><span class="ichip"><i class="fa-duotone fa-solid fa-building"></i></span><h3 class="h3">When Workvivo is the right choice</h3><p>A 1,000-person organization that needs internal comms at scale: newsletters, leadership broadcasts, an intranet replacement, enterprise surveys and single sign-on across a global workforce. Workvivo is built for exactly that, and it is the migration path Meta offered Workplace customers.</p></div>
+    <div class="card"><span class="ichip"><i class="fa-duotone fa-solid fa-people-group"></i></span><h3 class="h3">When TeamTango fits better</h3><p>Most teams under a couple of hundred people don't need an intranet. They need the essentials to actually happen: kudos that stay visible, birthdays remembered, a read on how people feel, and time off without a spreadsheet. Instead of pairing an engagement tool with a separate leave tracker, TeamTango does both.</p></div>
+  </div>
+</div></section>
 
-    <section aria-labelledby="faq-heading">
-        <div class="prose"><h2 id="faq-heading">Common questions</h2></div>
-        <div class="faq-item">
-            <h3>Is TeamTango a good Workvivo alternative?</h3>
-            <p>For small and mid-size teams, yes — that's exactly who it's built for. If you want the culture essentials without enterprise procurement, minimum seat counts, or a long rollout, TeamTango is the lighter path. It's currently in development with a public waitlist.</p>
-        </div>
-        <div class="faq-item">
-            <h3>What does TeamTango have that Workvivo doesn't focus on?</h3>
-            <p>Built-in time-off management: leave requests and approvals, per-person allowances and balances, half-days, public holidays for 250+ countries, and a team availability calendar. Workvivo focuses on communications and employee experience; PTO typically lives in a separate HR system.</p>
-        </div>
-    </section>
+<section class="faq"><div class="wrap grid">
+  <div class="intro">
+    <h2 class="h2">Common questions</h2>
+    <p>Still deciding? <a href="mailto:contact@webarch.ro?subject=TeamTango%20Workvivo">Write to us</a> and a person answers.</p>
+    <p>For everything else, see the <a href="/#faq">main FAQ</a>.</p>
+  </div>
+  <div class="card">
+    <details open><summary>Is TeamTango a good Workvivo alternative?<i class="fa-light fa-chevron-down"></i></summary><p>For small and mid-size teams, yes, because that is who it is built for. If you want a team wall, kudos, celebrations, a pulse and time off without enterprise procurement or a long rollout, TeamTango is the lighter path. It is in development with a public waitlist.</p></details>
+    <details><summary>What does TeamTango have that Workvivo doesn't focus on?<i class="fa-light fa-chevron-down"></i></summary><p>Time off: leave requests and approvals, allowances and balances per leave type, half days, and public holidays from each person's own country and region. Workvivo focuses on communications and employee experience, and leave usually lives in a separate HR system.</p></details>
+    <details><summary>What does Workvivo do that TeamTango doesn't?<i class="fa-light fa-chevron-down"></i></summary><p>Enterprise internal comms: newsletters, podcasts, leadership broadcasts and an intranet. TeamTango keeps to the team wall and doesn't try to be an intranet.</p></details>
+  </div>
+</div></section>
 
-    <section class="join-card card" id="join">
-  <h2 class="h2">The lightweight way to build team culture</h2>
-  <p>Join the waitlist for early access when TeamTango launches.</p>
-  <form class="waitlist" data-source="close" novalidate>
-    <div class="field"><input class="input" type="email" name="email" placeholder="Work email" aria-label="Work email" autocomplete="email" required><button class="btn btn-primary" type="submit">Join the waitlist</button></div>
-    <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-    <p class="msg" role="status" aria-live="polite"></p>
-  </form>
-</section>
+<section class="related"><div class="wrap">
+  <h2 class="h2">Keep reading</h2>
+  <div class="grid">
+    <a class="card hover" href="/vs/slack"><span class="ichip"><i class="fa-duotone fa-solid fa-scale-balanced"></i></span><h3 class="h3">TeamTango and Slack</h3><p>What chat doesn't keep, and how the two work together.</p><span class="more">Read the comparison <i class="fa-light fa-arrow-right"></i></span></a>
+    <a class="card hover" href="/features/time-off"><span class="ichip"><i class="fa-duotone fa-solid fa-umbrella-beach"></i></span><h3 class="h3">Time off</h3><p>Leave requests, approvals, balances and public holidays by country.</p><span class="more">See time off <i class="fa-light fa-arrow-right"></i></span></a>
+    <a class="card hover" href="/features/team-pulse"><span class="ichip"><i class="fa-duotone fa-solid fa-heart-pulse"></i></span><h3 class="h3">Team Pulse</h3><p>A short anonymous question every few days, with results once three people answer.</p><span class="more">See Team Pulse <i class="fa-light fa-arrow-right"></i></span></a>
+  </div>
+</div></section>
 
-    <p class="fine-print">Workvivo is a trademark of its respective owner. This comparison reflects publicly available information as of June 2026.</p>
-</div></main>
+<section class="close" id="join"><div class="wrap">
+  <div class="card">
+    <div><h2 class="h2">The lightweight way to build team culture.</h2><p>Join the waitlist for early access when TeamTango launches.</p>
+    <form class="waitlist" data-source="close" novalidate>
+      <div class="field"><input class="input" type="email" name="email" placeholder="Work email" aria-label="Work email" autocomplete="email" required><button class="btn btn-primary" type="submit">Join the waitlist</button></div>
+      <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <p class="msg" role="status" aria-live="polite"></p>
+    </form></div>
+    <ol class="next" aria-label="What TeamTango covers">
+      <li><span class="ichip"><i class="fa-duotone fa-solid fa-hands-clapping"></i></span><div><b>Recognition</b><small>Kudos, values awards and group cards.</small></div></li>
+      <li><span class="ichip"><i class="fa-duotone fa-solid fa-umbrella-beach"></i></span><div><b>Time off and events</b><small>Requests, approvals, RSVPs and a calendar feed.</small></div></li>
+      <li><span class="ichip"><i class="fa-duotone fa-solid fa-heart-pulse"></i></span><div><b>Team Pulse and Insights</b><small>An anonymous check-in and the trend behind it.</small></div></li>
+    </ol>
+  </div>
+</div></section>
+</main>
 
 <!-- shell:footer -->
 <footer class="footer"><div class="wrap">
   <div class="cols cols-6">
     <div><a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a><p style="margin-top:12px;max-width:260px">The team wall for kudos, time off, events and a weekly pulse.</p></div>
-    <div><h4>Recognize</h4><ul><li><a href="/features/kudos">Kudos and values</a></li><li><a href="/#values-awards">Values awards</a></li><li><a href="/features/kudos#points">Rewards</a></li><li><a href="/#group-cards">Group cards</a></li></ul></div>
-    <div><h4>Plan</h4><ul><li><a href="/#time-off">Time off</a></li><li><a href="/#holidays">Public holidays</a></li><li><a href="/#events">Events</a></li></ul></div>
-    <div><h4>Understand</h4><ul><li><a href="/#team-pulse">Team Pulse</a></li><li><a href="/#more">Insights</a></li><li><a href="/#manager-moments">Manager moments</a></li></ul></div>
-    <div><h4>Connect</h4><ul><li><a href="/#team-wall">Team wall</a></li><li><a href="/#welcome-week">Welcome week</a></li><li><a href="/#more">Rituals and clubs</a></li><li><a href="/#more">People and org chart</a></li></ul></div>
+    <div><h4>Recognize</h4><ul><li><a href="/features/kudos">Kudos and values</a></li><li><a href="/features/values-awards">Values awards</a></li><li><a href="/features/kudos#points">Rewards</a></li><li><a href="/features/group-cards">Group cards</a></li></ul></div>
+    <div><h4>Plan</h4><ul><li><a href="/features/time-off">Time off</a></li><li><a href="/#holidays">Public holidays</a></li><li><a href="/features/events">Events</a></li></ul></div>
+    <div><h4>Understand</h4><ul><li><a href="/features/team-pulse">Team Pulse</a></li><li><a href="/#more">Insights</a></li><li><a href="/features/manager-moments">Manager moments</a></li></ul></div>
+    <div><h4>Connect</h4><ul><li><a href="/features/team-wall">Team wall</a></li><li><a href="/features/welcome-week">Welcome week</a></li><li><a href="/#more">Rituals and clubs</a></li><li><a href="/#more">People and org chart</a></li></ul></div>
     <div><h4>Learn</h4><ul><li><a href="/changelog">Changelog</a></li><li><a href="/vs/workvivo">TeamTango or Workvivo</a></li><li><a href="/vs/slack">TeamTango and Slack</a></li><li><a href="/#holidays">Public holidays</a></li></ul></div>
   </div>
   <div class="legal"><span>&copy; 2026 TeamTango</span><span><a href="/privacy">Privacy</a> &nbsp; <a href="/terms">Terms</a> &nbsp; <a href="/sitemap.xml">Sitemap</a> &nbsp; <a href="/llms.txt">llms.txt</a></span></div>

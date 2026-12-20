@@ -55,6 +55,14 @@ curl -s -X POST "https://api.indexnow.org/indexnow" \
       \"https://teamtango.io/changelog\",
       \"https://teamtango.io/vs/workvivo\",
       \"https://teamtango.io/vs/slack\",
-      \"https://teamtango.io/features/kudos\"
+      \"https://teamtango.io/features/kudos\",
+      \"https://teamtango.io/features/values-awards\",
+      \"https://teamtango.io/features/group-cards\",
+      \"https://teamtango.io/features/time-off\",
+      \"https://teamtango.io/features/events\",
+      \"https://teamtango.io/features/team-pulse\",
+      \"https://teamtango.io/features/manager-moments\",
+      \"https://teamtango.io/features/team-wall\",
+      \"https://teamtango.io/features/welcome-week\"
     ]
   }" -o /dev/null -w "IndexNow HTTP %{http_code}\n"

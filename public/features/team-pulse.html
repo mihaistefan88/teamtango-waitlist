@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anonymous pulse survey for teams | TeamTango</title>
+<meta name="description" content="Team Pulse asks one short anonymous question on the team wall every three days. Results appear only once three people have answered, and nobody can see who answered what.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f8fcff">
+<link rel="canonical" href="https://teamtango.io/features/team-pulse">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://teamtango.io/features/team-pulse">
+<meta property="og:site_name" content="TeamTango">
+<meta property="og:title" content="A pulse check that takes five seconds">
+<meta property="og:description" content="Team Pulse asks one short anonymous question on the team wall every three days. Results appear only once three people have answered, and nobody can see who answered what.">
+<meta property="og:image" content="https://teamtango.io/og-image.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://teamtango.io/og-image.png?v=3">
+
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/9d720d09b4.js" crossorigin="anonymous" defer></script>
+<script defer src="https://analytics.webarch.ro/script.js" data-website-id="ed2d1e4b-2423-433c-a028-f5c64a91d345"></script>
+<link rel="stylesheet" href="/assets/site.css?v=4">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://teamtango.io/features/team-pulse#webpage",
+      "url": "https://teamtango.io/features/team-pulse",
+      "name": "Anonymous pulse survey",
+      "description": "Team Pulse is an anonymous pulse survey in TeamTango: a new question every three days, with results shown only once three people have answered.",
+      "dateModified": "2026-12-20",
+      "isPartOf": {
+        "@id": "https://teamtango.io/#website"
+      },
+      "about": {
+        "@id": "https://teamtango.io/#software"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://teamtango.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Understand",
+          "item": "https://teamtango.io/#understand"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Team Pulse",
+          "item": "https://teamtango.io/features/team-pulse"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Team Pulse really anonymous?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Answers are stored only to keep your streak and stop double answers. Nobody, including admins, can see who answered what, and no results show until three people have answered."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often is there a new question?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every three days. On a question's last day, people who haven't answered yet get a gentle reminder in the app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who sees the results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Everyone who has answered sees the results for the whole workspace. Results are not split by team, and an admin can limit Insights to admins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What kind of questions are they?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Short questions that rotate across different parts of work, answered with a scale, a slider, yes or no, or one word."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body data-source="team-pulse">
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- shell:header -->
+<div class="topbar-shell">
+  <header class="topbar">
+    <a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a>
+    <nav class="topnav" aria-label="Main">
+      <button aria-expanded="false" aria-controls="m-product">Product <i class="fa-light fa-chevron-down"></i></button>
+      <button aria-expanded="false" aria-controls="m-compare">Compare <i class="fa-light fa-chevron-down"></i></button>
+      <a href="/changelog">Changelog</a>
+    </nav>
+    <div class="spacer"></div>
+    <a class="btn btn-primary btn-sm" href="#join">Join the waitlist</a>
+    <button class="burger" aria-label="Open menu" aria-controls="mnav" aria-expanded="false"><i class="fa-light fa-bars"></i></button>
+  </header>
+  <div class="menu card overlay cols-5" id="m-product" hidden>
+    <div><h4>Recognize</h4>
+      <a class="it" href="/features/kudos"><b><i class="fa-light fa-hands-clapping"></i>Kudos and values</b><span>Public thanks, tagged to a value</span></a>
+      <a class="it" href="/features/values-awards"><b><i class="fa-light fa-trophy"></i>Values awards</b><span>Colleagues nominate, by value</span></a>
+      <a class="it" href="/features/kudos#points"><b><i class="fa-light fa-gift"></i>Rewards</b><span>Optional points and a catalog</span></a>
+      <a class="it" href="/features/group-cards"><b><i class="fa-light fa-envelope-open-text"></i>Group cards</b><span>Everyone signs, one card</span></a>
+    </div>
+    <div><h4>Plan</h4>
+      <a class="it" href="/features/time-off"><b><i class="fa-light fa-umbrella-beach"></i>Time off</b><span>Requests and approvals</span></a>
+      <a class="it" href="/#holidays"><b><i class="fa-light fa-calendar-star"></i>Public holidays</b><span>Per person, by country</span></a>
+      <a class="it" href="/features/events"><b><i class="fa-light fa-calendar"></i>Events</b><span>RSVPs and gift funds</span></a>
+    </div>
+    <div><h4>Understand</h4>
+      <a class="it" href="/features/team-pulse"><b><i class="fa-light fa-heart-pulse"></i>Team Pulse</b><span>A quick anonymous check-in</span></a>
+      <a class="it" href="/#more"><b><i class="fa-light fa-chart-line"></i>Insights</b><span>Trends for HR and leads</span></a>
+      <a class="it" href="/features/manager-moments"><b><i class="fa-light fa-user-group"></i>Manager moments</b><span>Who to check on this week</span></a>
+    </div>
+    <div><h4>Connect</h4>
+      <a class="it" href="/features/team-wall"><b><i class="fa-light fa-newspaper"></i>Team wall</b><span>Posts, wins and polls</span></a>
+      <a class="it" href="/features/welcome-week"><b><i class="fa-light fa-hand-wave"></i>Welcome week</b><span>Intro, buddy and check-ins</span></a>
+      <a class="it" href="/#more"><b><i class="fa-light fa-mug-hot"></i>Rituals and clubs</b><span>Friday wins, coffee pairing</span></a>
+      <a class="it" href="/#more"><b><i class="fa-light fa-sitemap"></i>People and org chart</b><span>Who does what</span></a>
+    </div>
+    <div class="aside"><p><b>What shipped this week</b><br>Every release in plain words, also as an RSS feed.</p><a class="btn btn-outline btn-sm" href="/changelog">Read the changelog</a></div>
+  </div>
+  <div class="menu card overlay cols-3" id="m-compare" hidden>
+    <div><h4>Alternatives</h4>
+      <a class="it" href="/vs/workvivo"><b><i class="fa-light fa-scale-balanced"></i>TeamTango or Workvivo</b><span>For a team that isn&rsquo;t an enterprise</span></a>
+    </div>
+    <div><h4>Alongside</h4>
+      <a class="it" href="/vs/slack"><b><i class="fa-light fa-scale-balanced"></i>TeamTango and Slack</b><span>What chat doesn&rsquo;t keep</span></a>
+    </div>
+    <div class="aside"><p><b>Asked an assistant?</b><br>Each comparison opens with the question buyers type into ChatGPT, and gives a straight answer.</p><a class="btn btn-outline btn-sm" href="/#compare">See the questions</a></div>
+  </div>
+</div>
+<div class="mnav" id="mnav" hidden><div class="card overlay sheet">
+  <div class="head"><a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a><button class="burger" aria-label="Close menu" data-close><i class="fa-light fa-xmark"></i></button></div>
+  <details><summary>Product <i class="fa-light fa-chevron-down"></i></summary>
+    <a href="/features/kudos">Kudos and values</a><a href="/features/values-awards">Values awards</a><a href="/features/kudos#points">Rewards</a><a href="/features/group-cards">Group cards</a>
+    <a href="/features/time-off">Time off</a><a href="/#holidays">Public holidays</a><a href="/features/events">Events</a>
+    <a href="/features/team-pulse">Team Pulse</a><a href="/#more">Insights</a><a href="/features/manager-moments">Manager moments</a>
+    <a href="/features/team-wall">Team wall</a><a href="/features/welcome-week">Welcome week</a><a href="/#more">Rituals and clubs</a><a href="/#more">People and org chart</a>
+  </details>
+  <details><summary>Compare <i class="fa-light fa-chevron-down"></i></summary><a href="/vs/workvivo">TeamTango or Workvivo</a><a href="/vs/slack">TeamTango and Slack</a></details>
+  <details><summary>Resources <i class="fa-light fa-chevron-down"></i></summary><a href="/changelog">Changelog</a><a href="/#holidays">Public holidays</a></details>
+  <a class="btn btn-primary" href="#join">Join the waitlist</a>
+</div></div>
+<!-- /shell:header -->
+<main id="main" class="lp">
+<nav class="wrap crumbs" aria-label="Breadcrumb"><a href="/">Home</a><i class="fa-light fa-chevron-right"></i><a href="/#understand">Understand</a><i class="fa-light fa-chevron-right"></i><span>Team Pulse</span></nav>
+
+<section class="hero"><div class="wrap grid">
+  <div>
+    <h1>A pulse check that takes five seconds.</h1>
+    <p class="lead">One short, anonymous question on the wall every three days. The results only appear once three people have answered, so no answer can be traced back to anyone.</p>
+    <div class="ctas"><a class="btn btn-primary btn-lg" href="#join">Join the waitlist</a><a class="btn btn-outline btn-lg" href="/#team-pulse">See it on the wall</a></div>
+    <p class="define">Team Pulse is an anonymous pulse survey in TeamTango: a new question every three days, with results shown only once three people have answered.</p>
+  </div>
+  <div class="pile">
+    <article class="post">
+      <div class="who"><span class="ichip"><i class="fa-duotone fa-solid fa-heart-pulse"></i></span><b>Team Pulse</b><span class="chip" style="margin-left:auto"><i class="fa-light fa-fire"></i>8 in a row</span></div>
+      <h3 class="h3" style="margin-top:1rem">Lately, work has felt more like…</h3>
+      <div class="pulse-track"><b style="left:68%"></b></div>
+      <div class="pulse-ends"><span>ticking boxes</span><span>meaningful stuff</span></div>
+      <p class="small muted" style="margin-top:.75rem"><i class="fa-light fa-lock"></i> Anonymous. Results appear once three people have answered.</p>
+    </article>
+    <div class="pair">
+      <div class="card" aria-hidden="true">
+        <div class="row"><b>Results</b><span>14 answered</span></div><div class="meter"><i style="width:64%"></i></div><p>Leaning towards meaningful stuff.</p>
+      </div>
+      <div class="card" aria-hidden="true">
+        <div class="row"><b>Who answered what</b><span>Nobody</span></div><p>Not managers, not admins. Only the totals are shown.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="before"><div class="wrap">
+  <h2 class="h2">What changes with a pulse instead of a survey</h2>
+  <div class="card"><table>
+    <tr><th scope="col">Today</th><th scope="col">With TeamTango</th></tr>
+    <tr><td>A long survey once a year, with results months later.</td><td>One question every three days, with results as soon as you answer.</td></tr>
+    <tr><td>Half the team skips it because it takes twenty minutes.</td><td>It takes five seconds on the wall, and a streak counts the questions you answer in a row.</td></tr>
+    <tr><td>People hold back because they think they can be identified.</td><td>Nothing is shown until three people have answered, and no screen shows who answered what.</td></tr>
+  </table></div>
+</div></section>
+
+<section class="flow"><div class="wrap">
+  <h2 class="h2">From a question to a trend</h2>
+  <ol>
+    <li>
+      <div class="card" aria-hidden="true">
+        <div class="mock-row"><span>Format</span><b>Scale, slider, yes or no, one word</b></div><div class="mock-row"><span>Takes</span><b>About five seconds</b></div><div class="mock-row"><span>New question</span><b>Every three days</b></div>
+      </div>
+      <p><b>Answer on the wall.</b> The question appears on your dashboard. Questions rotate through different parts of work.</p>
+    </li>
+    <li>
+      <div class="card" aria-hidden="true">
+        <div class="mock-row"><span>Answered</span><b>14</b></div><div class="mock-row"><span>Average</span><b>Leaning meaningful</b></div><div class="mock-row"><span>Shown when</span><b>3 or more answers</b></div>
+      </div>
+      <p><b>See the results.</b> You see the team's results after you answer, and only once at least three people have answered.</p>
+    </li>
+    <li>
+      <div class="card" aria-hidden="true">
+        <div class="mock-row"><span>Last 6 questions</span><b>Steady</b></div><div class="mock-row"><span>History</span><b>Same three-answer rule</b></div><div class="mock-row"><span>Visible to</span><b>Everyone, or admins only</b></div>
+      </div>
+      <p><b>Watch the trend.</b> Insights keeps the history under the same three-answer rule. An admin can limit Insights to admins.</p>
+    </li>
+  </ol>
+</div></section>
+
+<section class="faq"><div class="wrap grid">
+  <div class="intro">
+    <h2 class="h2">Questions about Team Pulse</h2>
+    <p>Still have a question? <a href="mailto:contact@webarch.ro?subject=TeamTango%20Team%20Pulse">Write to us</a> and a person answers.</p>
+    <p>For everything else, see the <a href="/#faq">main FAQ</a>.</p>
+  </div>
+  <div class="card">
+    <details open><summary>Is Team Pulse really anonymous?<i class="fa-light fa-chevron-down"></i></summary><p>Yes. Answers are stored only to keep your streak and stop double answers. Nobody, including admins, can see who answered what, and no results show until three people have answered.</p></details>
+    <details><summary>How often is there a new question?<i class="fa-light fa-chevron-down"></i></summary><p>Every three days. On a question's last day, people who haven't answered yet get a gentle reminder in the app.</p></details>
+    <details><summary>Who sees the results?<i class="fa-light fa-chevron-down"></i></summary><p>Everyone who has answered sees the results for the whole workspace. Results are not split by team, and an admin can limit Insights to admins.</p></details>
+    <details><summary>What kind of questions are they?<i class="fa-light fa-chevron-down"></i></summary><p>Short questions that rotate across different parts of work, answered with a scale, a slider, yes or no, or one word.</p></details>
+  </div>
+</div></section>
+
+<section class="related"><div class="wrap">
+  <h2 class="h2">More in Understand</h2>
+  <div class="grid">
+    <a class="card hover" href="/features/manager-moments"><span class="ichip"><i class="fa-duotone fa-solid fa-user-group"></i></span><h3 class="h3">Manager moments</h3><p>A Monday list for managers of who could use a word from them.</p><span class="more">See manager moments <i class="fa-light fa-arrow-right"></i></span></a>
+    <a class="card hover" href="/#more"><span class="ichip"><i class="fa-duotone fa-solid fa-chart-line"></i></span><h3 class="h3">Insights</h3><p>Engagement trends, top contributors and the values your kudos go to.</p><span class="more">See Insights <i class="fa-light fa-arrow-right"></i></span></a>
+    <a class="card hover" href="/features/kudos"><span class="ichip"><i class="fa-duotone fa-solid fa-hands-clapping"></i></span><h3 class="h3">Kudos and values</h3><p>Public thanks tagged to a company value, kept on the person's profile.</p><span class="more">See kudos <i class="fa-light fa-arrow-right"></i></span></a>
+  </div>
+</div></section>
+
+<section class="close" id="join"><div class="wrap">
+  <div class="card">
+    <div><h2 class="h2">Notice a tired team before someone quits.</h2><p>Join the waitlist and we'll email you when your workspace is ready.</p>
+    <form class="waitlist" data-source="close" novalidate>
+      <div class="field"><input class="input" type="email" name="email" placeholder="Work email" aria-label="Work email" autocomplete="email" required><button class="btn btn-primary" type="submit">Join the waitlist</button></div>
+      <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <p class="msg" role="status" aria-live="polite"></p>
+    </form></div>
+    <ol class="next" aria-label="A good order to set things up">
+      <li><span class="ichip"><i class="fa-duotone fa-solid fa-heart-pulse"></i></span><div><b>Turn on Team Pulse</b><small>The first question appears on the wall.</small></div></li>
+      <li><span class="ichip"><i class="fa-duotone fa-solid fa-chart-line"></i></span><div><b>Read the trend in Insights</b><small>Once three people have answered.</small></div></li>
+      <li><span class="ichip"><i class="fa-duotone fa-solid fa-hands-clapping"></i></span><div><b>Act on it with kudos</b><small>Recognition is the quickest lever you have.</small></div></li>
+    </ol>
+  </div>
+</div></section>
+</main>
+
+<!-- shell:footer -->
+<footer class="footer"><div class="wrap">
+  <div class="cols cols-6">
+    <div><a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a><p style="margin-top:12px;max-width:260px">The team wall for kudos, time off, events and a weekly pulse.</p></div>
+    <div><h4>Recognize</h4><ul><li><a href="/features/kudos">Kudos and values</a></li><li><a href="/features/values-awards">Values awards</a></li><li><a href="/features/kudos#points">Rewards</a></li><li><a href="/features/group-cards">Group cards</a></li></ul></div>
+    <div><h4>Plan</h4><ul><li><a href="/features/time-off">Time off</a></li><li><a href="/#holidays">Public holidays</a></li><li><a href="/features/events">Events</a></li></ul></div>
+    <div><h4>Understand</h4><ul><li><a href="/features/team-pulse">Team Pulse</a></li><li><a href="/#more">Insights</a></li><li><a href="/features/manager-moments">Manager moments</a></li></ul></div>
+    <div><h4>Connect</h4><ul><li><a href="/features/team-wall">Team wall</a></li><li><a href="/features/welcome-week">Welcome week</a></li><li><a href="/#more">Rituals and clubs</a></li><li><a href="/#more">People and org chart</a></li></ul></div>
+    <div><h4>Learn</h4><ul><li><a href="/changelog">Changelog</a></li><li><a href="/vs/workvivo">TeamTango or Workvivo</a></li><li><a href="/vs/slack">TeamTango and Slack</a></li><li><a href="/#holidays">Public holidays</a></li></ul></div>
+  </div>
+  <div class="legal"><span>&copy; 2026 TeamTango</span><span><a href="/privacy">Privacy</a> &nbsp; <a href="/terms">Terms</a> &nbsp; <a href="/sitemap.xml">Sitemap</a> &nbsp; <a href="/llms.txt">llms.txt</a></span></div>
+</div></footer>
+<!-- /shell:footer -->
+
+<script src="/assets/site.js?v=2"></script>
+</body>
+</html>

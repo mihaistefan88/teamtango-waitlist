@@ -33,7 +33,7 @@
 <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700&display=swap" rel="stylesheet">
 <script src="https://kit.fontawesome.com/9d720d09b4.js" crossorigin="anonymous" defer></script>
 <script defer src="https://analytics.webarch.ro/script.js" data-website-id="ed2d1e4b-2423-433c-a028-f5c64a91d345"></script>
-<link rel="stylesheet" href="/assets/site.css?v=2">
+<link rel="stylesheet" href="/assets/site.css?v=4">
 
 <script type="application/ld+json">
 {
@@ -91,7 +91,7 @@
       "dateModified": "2026-12-20",
       "mainEntity": [
         {"@type": "Question", "name": "What is TeamTango?", "acceptedAnswer": {"@type": "Answer", "text": "TeamTango is the team wall for kudos, time off, events and a weekly pulse. It sits next to Slack or Teams, and works the same on a phone."}},
-        {"@type": "Question", "name": "Is Team Pulse really anonymous?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Managers see the team's trend, never a single answer, and the breakdown only appears once three people have answered."}},
+        {"@type": "Question", "name": "Is Team Pulse really anonymous?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Nobody, including admins, can see who answered what, and results only appear once three people have answered."}},
         {"@type": "Question", "name": "Do we have to use points and rewards?", "acceptedAnswer": {"@type": "Answer", "text": "No. The rewards economy is off by default. Kudos work without it."}},
         {"@type": "Question", "name": "Does it work with Slack and Microsoft Teams?", "acceptedAnswer": {"@type": "Answer", "text": "Kudos and announcements can be posted to a Slack, Teams or Mattermost channel you choose."}},
         {"@type": "Question", "name": "Can people export or delete their data?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Anyone can download their data or delete their account from their settings."}},
@@ -151,32 +151,6 @@
   .note a, a.more { display: inline-flex; align-items: center; gap: .375rem; margin-top: .75rem; color: var(--orange-500); font-weight: 500; }
   .note a i, a.more i { font-size: .75rem; transition: transform .2s; }
   .note a:hover i, a.more:hover i { transform: translateX(3px); }
-  .sys { display: flex; gap: .875rem; align-items: center; }
-  .sys .ichip { width: 2.25rem; height: 2.25rem; }
-  .sys b { color: var(--slate-800); font-weight: 600; }
-  .mini-cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-top: 1rem; font-size: .75rem; text-align: center; color: var(--slate-500); }
-  .mini-cal span { padding: 6px 0; border-radius: 8px; }
-  .mini-cal .off { background: var(--orange-100); color: var(--orange-700); font-weight: 600; }
-  .mini-cal .hol { background: var(--slate-200); color: var(--slate-700); }
-  .event { display: flex; gap: 1rem; margin-top: .75rem; }
-  .event .date { width: 3.25rem; flex: none; text-align: center; border: 1px solid var(--slate-200); border-radius: 12px; padding: 6px 0; }
-  .event .date b { display: block; font-size: 1.25rem; color: var(--slate-800); }
-  .event .date small { font-size: .6875rem; color: var(--orange-500); font-weight: 600; }
-  .rsvp { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1rem; flex-wrap: wrap; }
-  .award { display: flex; gap: 1rem; align-items: center; margin-top: 1rem; padding: 1rem; background: var(--orange-50); border-radius: 14px; }
-  .award .av { width: 3rem; height: 3rem; }
-  .award b { color: var(--slate-800); }
-  .quote { margin-top: .75rem; padding-left: .875rem; border-left: 2px solid var(--slate-200); color: var(--slate-600); font-size: .9375rem; }
-  .card-sign { margin-top: 1rem; border: 1px solid var(--slate-200); border-radius: 14px; padding: 1rem 1.125rem; background: linear-gradient(to bottom, #fff, var(--orange-50)); }
-  .card-sign .sig { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-top: .75rem; font-size: .875rem; color: var(--slate-600); font-style: italic; }
-  .mm li { display: flex; align-items: center; gap: .75rem; padding: .75rem 0; border-top: 1px solid var(--slate-200); }
-  .mm li:first-child { border-top: 0; }
-  .mm li > div:not(.av) { flex: 1; min-width: 0; }
-  .mm li b { color: var(--slate-800); font-weight: 600; display: block; }
-  .mm li small { color: var(--slate-500); font-size: .8125rem; }
-  .welcome { display: grid; grid-template-columns: auto 1fr; gap: .25rem 1rem; margin-top: 1rem; font-size: .875rem; }
-  .welcome dt { color: var(--slate-500); }
-  .welcome dd { color: var(--slate-800); }
 
   /* After the wall, every section takes the same top padding and no bottom padding,
      so the gap between any two sections is one --section. */
@@ -278,23 +252,23 @@
   <div class="menu card overlay cols-5" id="m-product" hidden>
     <div><h4>Recognize</h4>
       <a class="it" href="/features/kudos"><b><i class="fa-light fa-hands-clapping"></i>Kudos and values</b><span>Public thanks, tagged to a value</span></a>
-      <a class="it" href="/#values-awards"><b><i class="fa-light fa-trophy"></i>Values awards</b><span>Monthly peer nominations</span></a>
+      <a class="it" href="/features/values-awards"><b><i class="fa-light fa-trophy"></i>Values awards</b><span>Colleagues nominate, by value</span></a>
       <a class="it" href="/features/kudos#points"><b><i class="fa-light fa-gift"></i>Rewards</b><span>Optional points and a catalog</span></a>
-      <a class="it" href="/#group-cards"><b><i class="fa-light fa-envelope-open-text"></i>Group cards</b><span>Everyone signs, one card</span></a>
+      <a class="it" href="/features/group-cards"><b><i class="fa-light fa-envelope-open-text"></i>Group cards</b><span>Everyone signs, one card</span></a>
     </div>
     <div><h4>Plan</h4>
-      <a class="it" href="/#time-off"><b><i class="fa-light fa-umbrella-beach"></i>Time off</b><span>Requests and approvals</span></a>
+      <a class="it" href="/features/time-off"><b><i class="fa-light fa-umbrella-beach"></i>Time off</b><span>Requests and approvals</span></a>
       <a class="it" href="/#holidays"><b><i class="fa-light fa-calendar-star"></i>Public holidays</b><span>Per person, by country</span></a>
-      <a class="it" href="/#events"><b><i class="fa-light fa-calendar"></i>Events</b><span>RSVPs and gift funds</span></a>
+      <a class="it" href="/features/events"><b><i class="fa-light fa-calendar"></i>Events</b><span>RSVPs and gift funds</span></a>
     </div>
     <div><h4>Understand</h4>
-      <a class="it" href="/#team-pulse"><b><i class="fa-light fa-heart-pulse"></i>Team Pulse</b><span>One question a week</span></a>
+      <a class="it" href="/features/team-pulse"><b><i class="fa-light fa-heart-pulse"></i>Team Pulse</b><span>A quick anonymous check-in</span></a>
       <a class="it" href="/#more"><b><i class="fa-light fa-chart-line"></i>Insights</b><span>Trends for HR and leads</span></a>
-      <a class="it" href="/#manager-moments"><b><i class="fa-light fa-user-group"></i>Manager moments</b><span>Who to check on this week</span></a>
+      <a class="it" href="/features/manager-moments"><b><i class="fa-light fa-user-group"></i>Manager moments</b><span>Who to check on this week</span></a>
     </div>
     <div><h4>Connect</h4>
-      <a class="it" href="/#team-wall"><b><i class="fa-light fa-newspaper"></i>Team wall</b><span>Posts, wins and polls</span></a>
-      <a class="it" href="/#welcome-week"><b><i class="fa-light fa-hand-wave"></i>Welcome week</b><span>Intro, buddy and check-ins</span></a>
+      <a class="it" href="/features/team-wall"><b><i class="fa-light fa-newspaper"></i>Team wall</b><span>Posts, wins and polls</span></a>
+      <a class="it" href="/features/welcome-week"><b><i class="fa-light fa-hand-wave"></i>Welcome week</b><span>Intro, buddy and check-ins</span></a>
       <a class="it" href="/#more"><b><i class="fa-light fa-mug-hot"></i>Rituals and clubs</b><span>Friday wins, coffee pairing</span></a>
       <a class="it" href="/#more"><b><i class="fa-light fa-sitemap"></i>People and org chart</b><span>Who does what</span></a>
     </div>
@@ -313,10 +287,10 @@
 <div class="mnav" id="mnav" hidden><div class="card overlay sheet">
   <div class="head"><a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a><button class="burger" aria-label="Close menu" data-close><i class="fa-light fa-xmark"></i></button></div>
   <details><summary>Product <i class="fa-light fa-chevron-down"></i></summary>
-    <a href="/features/kudos">Kudos and values</a><a href="/#values-awards">Values awards</a><a href="/features/kudos#points">Rewards</a><a href="/#group-cards">Group cards</a>
-    <a href="/#time-off">Time off</a><a href="/#holidays">Public holidays</a><a href="/#events">Events</a>
-    <a href="/#team-pulse">Team Pulse</a><a href="/#more">Insights</a><a href="/#manager-moments">Manager moments</a>
-    <a href="/#team-wall">Team wall</a><a href="/#welcome-week">Welcome week</a><a href="/#more">Rituals and clubs</a><a href="/#more">People and org chart</a>
+    <a href="/features/kudos">Kudos and values</a><a href="/features/values-awards">Values awards</a><a href="/features/kudos#points">Rewards</a><a href="/features/group-cards">Group cards</a>
+    <a href="/features/time-off">Time off</a><a href="/#holidays">Public holidays</a><a href="/features/events">Events</a>
+    <a href="/features/team-pulse">Team Pulse</a><a href="/#more">Insights</a><a href="/features/manager-moments">Manager moments</a>
+    <a href="/features/team-wall">Team wall</a><a href="/features/welcome-week">Welcome week</a><a href="/#more">Rituals and clubs</a><a href="/#more">People and org chart</a>
   </details>
   <details><summary>Compare <i class="fa-light fa-chevron-down"></i></summary><a href="/vs/workvivo">TeamTango or Workvivo</a><a href="/vs/slack">TeamTango and Slack</a></details>
   <details><summary>Resources <i class="fa-light fa-chevron-down"></i></summary><a href="/changelog">Changelog</a><a href="/#holidays">Public holidays</a></details>
@@ -402,7 +376,8 @@
       </article>
       <div class="note">
         <h3>Values that mean something because colleagues do the nominating.</h3>
-        <p>Each month anyone can nominate a colleague for a value in one sentence, and a small panel picks the winner. The award post carries every nomination the winner got, and a badge lands on their profile.</p>
+        <p>When an admin opens a monthly round, anyone can nominate a colleague for a value in one sentence, and the judges pick the winner. The award post carries every nomination the winner got, and a badge lands on their profile.</p>
+        <a href="/features/values-awards">Explore values awards <i class="fa-light fa-arrow-right"></i></a>
       </div>
     </div>
 
@@ -417,6 +392,7 @@
       <div class="note">
         <h3>One card the whole team signs.</h3>
         <p>For a farewell, a new baby or a work anniversary. It stays hidden from the person until the day it's delivered.</p>
+        <a href="/features/group-cards">Explore group cards <i class="fa-light fa-arrow-right"></i></a>
       </div>
     </div>
   </div>
@@ -433,7 +409,8 @@
       </article>
       <div class="note">
         <h3>Time off without the spreadsheet.</h3>
-        <p>People request leave from their phone, managers approve from the notification, and each person's public holidays come from their own country.</p>
+        <p>People request leave from their phone, an admin approves it in the Planner, and each person's public holidays come from their own country.</p>
+        <a href="/features/time-off">Explore time off <i class="fa-light fa-arrow-right"></i></a>
       </div>
     </div>
 
@@ -446,6 +423,7 @@
       <div class="note">
         <h3>Events people actually show up to.</h3>
         <p>RSVPs, reminders and a gift fund for birthdays or farewells, on the same wall. Events and approved time off also land in one calendar feed for Google or Outlook.</p>
+        <a href="/features/events">Explore events <i class="fa-light fa-arrow-right"></i></a>
       </div>
     </div>
   </div>
@@ -455,15 +433,16 @@
 
     <div class="row" id="team-pulse">
       <article class="post">
-        <div class="who"><span class="ichip"><i class="fa-duotone fa-solid fa-heart-pulse"></i></span><b>Team Pulse</b><span class="chip" style="margin-left:auto"><i class="fa-light fa-fire"></i>8 weeks in a row</span></div>
-        <h3 class="h3" style="margin-top:1rem">This week, work felt more like…</h3>
+        <div class="who"><span class="ichip"><i class="fa-duotone fa-solid fa-heart-pulse"></i></span><b>Team Pulse</b><span class="chip" style="margin-left:auto"><i class="fa-light fa-fire"></i>8 in a row</span></div>
+        <h3 class="h3" style="margin-top:1rem">Lately, work has felt more like…</h3>
         <div class="pulse-track"><b style="left:68%"></b></div>
         <div class="pulse-ends"><span>ticking boxes</span><span>meaningful stuff</span></div>
-        <p class="small muted" style="margin-top:.75rem"><i class="fa-light fa-lock"></i> Anonymous. Your manager sees the team's trend, not your answer.</p>
+        <p class="small muted" style="margin-top:.75rem"><i class="fa-light fa-lock"></i> Anonymous. Results appear once three people have answered.</p>
       </article>
       <div class="note">
-        <h3>One question a week instead of a yearly survey.</h3>
+        <h3>A short question every few days instead of a yearly survey.</h3>
         <p>It takes five seconds on the wall. The team breakdown only appears once three people have answered, so nobody can be singled out.</p>
+        <a href="/features/team-pulse">Explore Team Pulse <i class="fa-light fa-arrow-right"></i></a>
       </div>
     </div>
 
@@ -479,6 +458,7 @@
       <div class="note">
         <h3>A short list of who to check on.</h3>
         <p>Every Monday, each manager gets up to five of their own people with one reason and one action: back from leave, a birthday, an anniversary, a new joiner, or no kudos in a while.</p>
+        <a href="/features/manager-moments">Explore manager moments <i class="fa-light fa-arrow-right"></i></a>
       </div>
     </div>
   </div>
@@ -497,6 +477,7 @@
       <div class="note">
         <h3>Polls, announcements and wins in one place.</h3>
         <p>The wall replaces the #general channel nobody reads. Posts are sorted into highlights, kudos and challenges so the important ones don't get buried.</p>
+        <a href="/features/team-wall">Explore the team wall <i class="fa-light fa-arrow-right"></i></a>
       </div>
     </div>
 
@@ -514,6 +495,7 @@
       <div class="note">
         <h3>A first week that isn't one automated post.</h3>
         <p>New joiners introduce themselves, get a buddy, and get a quiet check-in on day 7 and day 30 that only their manager reads.</p>
+        <a href="/features/welcome-week">Explore welcome week <i class="fa-light fa-arrow-right"></i></a>
       </div>
     </div>
   </div>
@@ -602,7 +584,7 @@
     <div id="faq-panels">
       <div class="card" data-panel="product">
         <details open><summary>What is TeamTango? <i class="fa-light fa-chevron-down"></i></summary><p>TeamTango is the team wall for kudos, time off, events and a weekly pulse. It sits next to Slack or Teams, and works the same on a phone.</p></details>
-        <details><summary>Is Team Pulse really anonymous? <i class="fa-light fa-chevron-down"></i></summary><p>Yes. Managers see the team's trend, never a single answer, and the breakdown only appears once three people have answered.</p></details>
+        <details><summary>Is Team Pulse really anonymous? <i class="fa-light fa-chevron-down"></i></summary><p>Yes. Nobody, including admins, can see who answered what, and results only appear once three people have answered.</p></details>
         <details><summary>Do we have to use points and rewards? <i class="fa-light fa-chevron-down"></i></summary><p>No. The rewards economy is off by default. Kudos work without it.</p></details>
         <details><summary>Does it work with Slack and Microsoft Teams? <i class="fa-light fa-chevron-down"></i></summary><p>Kudos and announcements can be posted to a Slack, Teams or Mattermost channel you choose.</p></details>
       </div>
@@ -646,10 +628,10 @@
 <footer class="footer"><div class="wrap">
   <div class="cols cols-6">
     <div><a class="brand" href="/"><img src="/teamtango-logo.png" alt="" width="40" height="40"><span>TeamTango</span></a><p style="margin-top:12px;max-width:260px">The team wall for kudos, time off, events and a weekly pulse.</p></div>
-    <div><h4>Recognize</h4><ul><li><a href="/features/kudos">Kudos and values</a></li><li><a href="/#values-awards">Values awards</a></li><li><a href="/features/kudos#points">Rewards</a></li><li><a href="/#group-cards">Group cards</a></li></ul></div>
-    <div><h4>Plan</h4><ul><li><a href="/#time-off">Time off</a></li><li><a href="/#holidays">Public holidays</a></li><li><a href="/#events">Events</a></li></ul></div>
-    <div><h4>Understand</h4><ul><li><a href="/#team-pulse">Team Pulse</a></li><li><a href="/#more">Insights</a></li><li><a href="/#manager-moments">Manager moments</a></li></ul></div>
-    <div><h4>Connect</h4><ul><li><a href="/#team-wall">Team wall</a></li><li><a href="/#welcome-week">Welcome week</a></li><li><a href="/#more">Rituals and clubs</a></li><li><a href="/#more">People and org chart</a></li></ul></div>
+    <div><h4>Recognize</h4><ul><li><a href="/features/kudos">Kudos and values</a></li><li><a href="/features/values-awards">Values awards</a></li><li><a href="/features/kudos#points">Rewards</a></li><li><a href="/features/group-cards">Group cards</a></li></ul></div>
+    <div><h4>Plan</h4><ul><li><a href="/features/time-off">Time off</a></li><li><a href="/#holidays">Public holidays</a></li><li><a href="/features/events">Events</a></li></ul></div>
+    <div><h4>Understand</h4><ul><li><a href="/features/team-pulse">Team Pulse</a></li><li><a href="/#more">Insights</a></li><li><a href="/features/manager-moments">Manager moments</a></li></ul></div>
+    <div><h4>Connect</h4><ul><li><a href="/features/team-wall">Team wall</a></li><li><a href="/features/welcome-week">Welcome week</a></li><li><a href="/#more">Rituals and clubs</a></li><li><a href="/#more">People and org chart</a></li></ul></div>
     <div><h4>Learn</h4><ul><li><a href="/changelog">Changelog</a></li><li><a href="/vs/workvivo">TeamTango or Workvivo</a></li><li><a href="/vs/slack">TeamTango and Slack</a></li><li><a href="/#holidays">Public holidays</a></li></ul></div>
   </div>
   <div class="legal"><span>&copy; 2026 TeamTango</span><span><a href="/privacy">Privacy</a> &nbsp; <a href="/terms">Terms</a> &nbsp; <a href="/sitemap.xml">Sitemap</a> &nbsp; <a href="/llms.txt">llms.txt</a></span></div>

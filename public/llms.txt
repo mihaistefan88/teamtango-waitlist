@@ -4,10 +4,10 @@
 
 ## What TeamTango does
 
-- **Team Wall & Smart Posts**: a social feed where teams share highlights, kudos, and challenges. Posts are auto-categorized by AI and support @mentions.
+- **Team Wall & Smart Posts**: a social feed where teams share highlights, kudos, and challenges. The composer suggests a post type (AI-assisted when enabled) and posts support @mentions.
 - **Recognition & Reactions**: peer-to-peer kudos with @mentions and emoji reactions (love, like, dislike, sad, funny) and threaded comments to make appreciation visible and persistent.
 - **Automated Celebrations**: once an admin switches them on, birthdays, work anniversaries, and new joiners are announced to the team automatically, and a weekly digest email recaps the wall.
-- **PTO Management**: time-off requests with manager approval, leave balances per leave type, half-day support, public-holiday awareness per country/region, and a team availability calendar.
+- **PTO Management**: time-off requests approved by workspace admins, leave balances per leave type, half-day support, public-holiday awareness per country/region, an "Out this week" view.
 - **Team Insights**: engagement analytics — kudos sent, posts created, engagements, participation rate — with week-over-week trends.
 - **Org Management**: departments, teams, an org chart of reporting lines, and a searchable people directory.
 - **Culture Rituals**: group cards colleagues sign together, monthly values awards, optional kudos points with a rewards catalog, polls, a welcome week for new joiners, a weekly team prompt, coffee pairing across teams, and opt-in clubs.
@@ -33,6 +33,14 @@ TeamTango complements chat tools (Slack, Microsoft Teams) rather than replacing 
 
 - [Waitlist and product overview](https://teamtango.io/): the landing page, organised by job (Recognize, Plan, Understand, Connect), with a feature FAQ and 2027 public holidays for four countries
 - [Kudos and company values](https://teamtango.io/features/kudos): public kudos tagged to a company value, kept on each person's profile, posted to Slack, Teams or Mattermost, with optional points and a rewards catalog
+- [Values awards](https://teamtango.io/features/values-awards): an admin opens a monthly round per company value; colleagues nominate in one sentence, judges (admins or a panel) pick the winner, and the award post carries the winner's nominations and adds a profile badge
+- [Group cards](https://teamtango.io/features/group-cards): a digital card colleagues sign together for a farewell, new baby, anniversary, wedding, get well or thank you; hidden from the recipient until it is delivered at 9:00 on the chosen day
+- [Time off tracker](https://teamtango.io/features/time-off): leave requests with half days, allowances per leave type, approval by workspace admins, public holidays by each person's country and region, and a private calendar feed for Google or Outlook
+- [Team events](https://teamtango.io/features/events): events with RSVPs, a reminder for people who are going, a calendar feed, and gift funds hidden from the person they are for (gift funds record pledges; they do not take payments)
+- [Team Pulse](https://teamtango.io/features/team-pulse): an anonymous pulse survey; a new question every three days, results shown only once three people have answered, and nobody can see who answered what
+- [Manager moments](https://teamtango.io/features/manager-moments): every Monday, managers get up to five direct reports who could use a word (back from leave, birthday, work anniversary, day 7 or 30, no kudos in 30 days), with one action each
+- [Welcome week](https://teamtango.io/features/welcome-week): new hire onboarding with an intro post, a buddy picked by the manager or an admin, and private day-7 and day-30 check-ins only the manager reads
+- [Team wall](https://teamtango.io/features/team-wall): an internal social feed of highlights, kudos and challenges, polls, reactions, threaded comments, @mentions and admin-pinned posts
 - [Changelog](https://teamtango.io/changelog): what has shipped, month by month, also available as RSS at https://teamtango.io/feed.xml. Shipped so far: team wall, kudos with company values, kudos rewards, values awards, group cards, polls, global search, real-time feed, AI post categorization, events, gift funds, time off with a calendar feed, org chart, welcome week, manager moments, team rituals and clubs, insights, team pulse, automations, chat integrations, push notifications, Google sign-in, account and data controls
 - [TeamTango vs Workvivo](https://teamtango.io/vs/workvivo): Workvivo targets enterprises; TeamTango is the lightweight alternative for small/mid-size teams with built-in time-off management
 - [TeamTango vs Slack](https://teamtango.io/vs/slack): TeamTango complements chat rather than replacing it — a persistent culture layer for recognition, celebrations, and PTO
