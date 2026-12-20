@@ -4,10 +4,10 @@
 
 ## What TeamTango does
 
-- **Team Wall & Smart Posts**: a social feed where teams share highlights, kudos, and challenges. Posts are auto-categorized by AI and support @mentions.
+- **Team Wall & Smart Posts**: a social feed where teams share highlights, kudos, and challenges. The composer suggests a post type (AI-assisted when enabled) and posts support @mentions.
 - **Recognition & Reactions**: peer-to-peer kudos with @mentions and emoji reactions (love, like, dislike, sad, funny) and threaded comments to make appreciation visible and persistent.
 - **Automated Celebrations**: once an admin switches them on, birthdays, work anniversaries, and new joiners are announced to the team automatically, and a weekly digest email recaps the wall.
-- **PTO Management**: time-off requests with manager approval, leave balances per leave type, half-day support, public-holiday awareness per country/region, and a team availability calendar.
+- **PTO Management**: time-off requests approved by workspace admins, leave balances per leave type, half-day support, public-holiday awareness per country/region, an "Out this week" view.
 - **Team Insights**: engagement analytics — kudos sent, posts created, engagements, participation rate — with week-over-week trends.
 - **Org Management**: departments, teams, an org chart of reporting lines, and a searchable people directory.
 - **Culture Rituals**: group cards colleagues sign together, monthly values awards, optional kudos points with a rewards catalog, polls, a welcome week for new joiners, a weekly team prompt, coffee pairing across teams, and opt-in clubs.

@@ -50,7 +50,7 @@ three-column comparison with `.before.cmp`), `section.flow` (three steps),
 Sections share one top gap (`--section`) and no bottom padding. Only privacy and terms
 stay narrow legal documents, `<main class="doc-page"><div class="wrap narrow">`.
 
-A feature page has: one target keyword (in `<title>`, H1 and the `.define` sentence;
+A feature page has: one target keyword (in `<title>` and the `.define` sentence;
 see the table in the WEBA-235 PR), FAQPage JSON-LD that repeats the visible FAQ word for
 word, `body[data-source]` set to its slug, and a "See it on the wall" link to its
 homepage row (`/#<slug>`). Every claim must match what the app does; check the app
