@@ -10,7 +10,7 @@
 - **PTO Management**: time-off requests approved by workspace admins, leave balances per leave type, half-day support, public-holiday awareness per country/region, an "Out this week" view.
 - **Team Insights**: engagement analytics — kudos sent, posts created, engagements, participation rate — with week-over-week trends.
 - **Org Management**: departments, teams, an org chart of reporting lines, and a searchable people directory.
-- **Culture Rituals**: group cards colleagues sign together, monthly values awards, optional kudos points with a rewards catalog, polls, a welcome week for new joiners, a weekly team prompt, coffee pairing across teams, and opt-in clubs.
+- **Culture Rituals**: group cards colleagues sign together, monthly values awards, optional kudos points with a rewards catalog, polls, a welcome week for new joiners, a weekly team prompt, coffee pairing across teams, opt-in clubs, and a farewell flow for leavers with an opt-in alumni list.
 - **Events & Gift Funds**: team events with RSVPs, and gift funds for birthdays and farewells, kept hidden from the person they're for.
 - **Team Pulse**: rotating anonymous check-in questions; no breakdown is shown until at least three people have answered.
 - **Notifications & Integrations**: live in-app notifications, email for important events, and posts into Slack, Microsoft Teams, or Mattermost channels, plus signed webhooks for anything else.
