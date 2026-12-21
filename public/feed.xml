@@ -5,7 +5,7 @@
   <link>https://teamtango.io/changelog</link>
   <description>What we've shipped in TeamTango, the team engagement platform.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 19 Dec 2026 22:50:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 07:00:00 +0000</lastBuildDate>
   <atom:link href="https://teamtango.io/feed.xml" rel="self" type="application/rss+xml"/>
 
   <item>
@@ -13,7 +13,7 @@
     <link>https://teamtango.io/changelog#this-week</link>
     <guid isPermaLink="false">teamtango-changelog-2026-W51</guid>
     <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
-    <description>Culture rituals, richer kudos, polls, search, an org chart and Google sign-in. Group cards and clubs: sign a card together, join interest groups. Kudos: value tags, recognition history, monthly values awards and optional reward points. Team rituals, welcome week and manager moments: prompts, coffee pairing, buddies, weekly nudges. Polls, Cmd+K search and an org chart showing who reports to whom. Sign in with Google, push notifications and one card-style design for every email. Your account: download or delete your data, add a workspace logo, quicker setup.</description>
+    <description>Culture rituals, farewells, richer kudos, polls, search, an org chart and Google sign-in. Group cards, clubs and farewells: sign cards, join groups, opt-in alumni list. Kudos: value tags, recognition history, monthly values awards and optional reward points. Team rituals, welcome week and manager moments: prompts, coffee pairing, buddies, weekly nudges. Polls, Cmd+K search and an org chart showing who reports to whom. Sign in with Google, push notifications and one card-style design for every email. Your account: download or delete your data, add a workspace logo, quicker setup.</description>
   </item>
   <item>
     <title>October 2026</title>
