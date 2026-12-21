@@ -146,9 +146,16 @@ crash-loops silently. Served at https://teamtango.io behind nginx.
 
 ## Product screenshots
 
-`public/img/*.webp` (hero + "Inside the app") and `public/og-image.png` are
-built from a seeded local copy of the app. Sources, raw screenshots and the
-seed/shoot/compose scripts live in `marketing-assets/` (not deployed).
+`public/img/*.webp` ("Inside the app") are built from a seeded local copy of
+the app. Sources, raw screenshots and the seed/shoot/compose scripts live in
+`marketing-assets/` (not deployed). `public/og-image.png` is rendered from
+`marketing-assets/og-image.html`, which uses `public/assets/site.css`: re-render
+it whenever the post card styles change, and bump `?v=` on its URLs.
+
+No side accent bars, drop shadows on resting surfaces, gradient cards or
+glass/blur on the site. Shadows are for overlays (menus, the phone sheet) and
+focus rings only. The old composed `feature-*.webp` visuals in
+`marketing-assets/visuals/` have baked-in shadows; don't put them back on a page.
 
 ## Bot protection (added 2026-06-10)
 
