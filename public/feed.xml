@@ -5,15 +5,22 @@
   <link>https://teamtango.io/changelog</link>
   <description>What we've shipped in TeamTango, the team engagement platform.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 21 Dec 2026 07:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 07:00:00 +0000</lastBuildDate>
   <atom:link href="https://teamtango.io/feed.xml" rel="self" type="application/rss+xml"/>
 
   <item>
-    <title>This week · W51 (Dec 14–20, 2026)</title>
+    <title>This week · W52 (Dec 21–27, 2026)</title>
     <link>https://teamtango.io/changelog#this-week</link>
-    <guid isPermaLink="false">teamtango-changelog-2026-W51</guid>
-    <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
-    <description>Culture rituals, farewells, richer kudos, polls, search, an org chart and Google sign-in. Group cards, clubs and farewells: sign cards, join groups, opt-in alumni list. Kudos: value tags, recognition history, monthly values awards and optional reward points. Team rituals, welcome week and manager moments: prompts, coffee pairing, buddies, weekly nudges. Polls, Cmd+K search and an org chart showing who reports to whom. Sign in with Google, push notifications and one card-style design for every email. Your account: download or delete your data, add a workspace logo, quicker setup.</description>
+    <guid isPermaLink="false">teamtango-changelog-2026-W52</guid>
+    <pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate>
+    <description>Reports for admins, a My team page for managers and milestone anniversaries. Reports: admins see recognition, wellbeing, time off and participation by department. People data: spot missing managers, missing departments and oversized teams. My team: managers see recognition gaps, leave left and new joiners. Milestone anniversaries (opt-in): a group card to sign, plus a recap. CSV export: download leave balances and requests, recorded in the audit log. Fixes and polish: accurate participation rates, leave across New Year, simpler team wall.</description>
+  </item>
+  <item>
+    <title>December 2026</title>
+    <link>https://teamtango.io/changelog#2026-12</link>
+    <guid isPermaLink="true">https://teamtango.io/changelog#2026-12</guid>
+    <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Culture rituals, richer kudos, polls, search and Google sign-in. Group cards, clubs, welcome week, and farewells with an opt-in alumni list. Kudos value tags, recognition history, monthly values awards and optional reward points. Weekly team prompts, coffee pairing, and manager moments with weekly nudges. Polls, Cmd+K search, an org chart, Google sign-in and push notifications. Data download and deletion, workspace logos, quicker setup and redesigned emails.</description>
   </item>
   <item>
     <title>October 2026</title>
